@@ -16,6 +16,7 @@
   <script src="../../ai-key-manager.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
+  <script src="brain-r2.js"></script>
   <script src="../../error-handler/link-checker.js"></script>
   <style>
     .file-selector {
@@ -1258,7 +1259,7 @@
       const fileInfo = availableFiles[selectedFileIndex];
       currentFilePath = fileInfo.path; // track for bookmarks
       try {
-        const response = await fetch(fileInfo.path);
+        const response = await brainFetch(fileInfo.path);
         if (!response.ok) throw new Error('Failed to load file');
         const data = await response.json();
         // Process quiz data normally first
@@ -1551,7 +1552,7 @@
         
         for (const jsonPath of directJsonPaths) {
           try {
-            const response = await fetch(jsonPath);
+            const response = await brainFetch(jsonPath);
             if (response.ok) {
               const displayName = folderName || jsonPath.split('/').pop().replace('.json', '').replace(/_/g, ' ');
               availableFiles = [{ name: displayName, path: jsonPath }];
@@ -1584,7 +1585,7 @@
       for (const fileName of knownFiles) {
         try {
           const fullPath = basePath + fileName;
-          const response = await fetch(fullPath, { method: 'HEAD' });
+          const response = await brainFetch(fullPath, { method: 'HEAD' });
           if (response.ok) {
             files.push({ name: fileName, path: fullPath });
           }
@@ -1706,7 +1707,7 @@
     async function loadQuizFromFile(fileInfo) {
       currentFilePath = fileInfo.path; // track active file for bookmarks
       try {
-        const response = await fetch(fileInfo.path);
+        const response = await brainFetch(fileInfo.path);
         if (!response.ok) {
           throw new Error('Failed to load file');
         }
@@ -1792,6 +1793,33 @@
           explanation_image: extractImageFromHtml(q.solution) || (q.explanation_images && q.explanation_images[0]) || null,
           tags: q.tags || [],
           difficulty: q.difficulty_level || 'intermediate'
+        };
+      }
+
+      // NEET SS / Some New Q banks format:
+      // options = [{label: "A", text, correct: true/false}], correct_answer = "C. answer text"
+      if (q.options && Array.isArray(q.options) && q.options.some(opt => opt && typeof opt === 'object' && 'label' in opt && !('id' in opt))) {
+        const options = {};
+        let correctAnswer = '';
+        q.options.forEach((opt, i) => {
+          const label = String((opt && opt.label) || String.fromCharCode(65 + i)).trim();
+          options[label] = (opt && opt.text) || '';
+          if (opt && opt.correct === true && !correctAnswer) correctAnswer = label;
+        });
+        if (!correctAnswer && typeof q.correct_answer === 'string') {
+          const m = q.correct_answer.trim().match(/^([A-Za-z])(?:[.):\s]|$)/);
+          if (m && options[m[1].toUpperCase()] !== undefined) correctAnswer = m[1].toUpperCase();
+        }
+        return {
+          q_no: index + 1,
+          question: q.text || q.raw_text || '',
+          options: options,
+          correct_answer: correctAnswer,
+          explanation: q.explanation || '',
+          image: (q.question_images && q.question_images[0]) || null,
+          explanation_image: (q.explanation_images && q.explanation_images[0]) || null,
+          tags: q.tags || [],
+          difficulty: q.difficulty || 'intermediate'
         };
       }
 
