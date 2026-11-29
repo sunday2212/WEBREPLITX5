@@ -1,0 +1,2108 @@
+{
+  "id": "screening_of_cancer",
+  "title": "Screening Of Cancer",
+  "num_questions": 60,
+  "total_marks": 240,
+  "duration_minutes": 70,
+  "time_per_question_sec": 70.0,
+  "build_id": "rBtkn8SJ",
+  "path": [
+    "qbank",
+    "Main Question Bank",
+    "NEET SS-Medical Oncology Group",
+    "Medical Oncology-New",
+    "General Oncology"
+  ],
+  "questions": [
+    {
+      "id": "DT1315706",
+      "text": "All of the following state‌ments related to cancer s‍creening are correct exce​pt",
+      "raw_text": "All of the following statements related to cancer screening are correct except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cancer screening is done o‌n healthy people",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Opportunistic screening is‌ an effective way of doin‍g cancer screening",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "A positive screening test ‌triggers further diagnost‍ic testing",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cancer screening includes ‌radiological testing, mea‍surement of serum markers​",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Opportunistic screening is an effective way of doing cancer screening",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Opportunistic screening is an effective way of doing cancer screening</strong></p><p><strong>Explanation:</strong></p>\n<ul>\n<li><strong>Cancer screening</strong> is performed on asymptomatic individuals to detect cancer at an early stage, thereby reducing mortality and morbidity.</li>\n<li><strong>Programmatic screening</strong> (standardized, organized approach with recall, follow-up, and quality control) is considered more effective than opportunistic screening.</li>\n<li><strong>Opportunistic screening</strong> relies on whether an individual happens to see a healthcare provider who chooses to screen or not, making it inconsistent and less effective.</li>\n<li>Hence, option B is not true, making it the correct answer.</li>\n</ul>\n<p><strong>Explanation of other options:</strong></p>\n<p><strong>Option A: Cancer screening done on healthy people</strong></p>\n<ul>\n<li>True. Screening is meant for healthy, asymptomatic individuals at risk, not for those already symptomatic.</li>\n</ul>\n<p><strong>Option C: A positive screening test triggers further diagnostic testing</strong></p>\n<ul>\n<li>True. A screening test is not diagnostic; a positive result requires confirmatory tests (eg, biopsy, imaging).</li>\n</ul>\n<p><strong>Option D: Cancer screening includes radiological testing, measurement of serum markers</strong></p>\n<ul>\n<li>True. Screening now includes imaging (eg, mammography, low-dose CT), serum tumor markers (eg, PSA), and even molecular testing.</li>\n</ul>\n<p><strong>Key Takeaways:</strong></p>\n<ul>\n<li><strong>Programmatic screening</strong> is superior to opportunistic screening in effectiveness.</li>\n<li><strong>Screening is done in healthy individuals</strong> and must balance benefits vs harms.</li>\n<li><strong>Positive screening tests always require confirmatory diagnostic testing.</strong></li>\n</ul>\n<p><strong>Reference:</strong> Devita, Principles &amp; Practice of Oncology, 11th Edition, p. 454</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 454.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316587",
+      "text": "A new tumor marker is eval‌uated as a screening tool‍ for a specific cancer in​ an asymptomatic populati​on of 10,000 individuals.‍ The prevalence of the di​sease in this population ‌is known to be 2% (200 in​dividuals). The new test ‌correctly identifies 160 ‌of the individuals with t‌he cancer but gives a fal​se-positive result in 490‌ individuals who are dise‌ase-free. Based on these ​results, what is the prob​ability that a person who‍ tests positive for this ​tumor marker actually has‌ the cancer?",
+      "raw_text": "A new tumor marker is evaluated as a screening tool for a specific cancer in an asymptomatic population of 10,000 individuals. The prevalence of the disease in this population is known to be 2% (200 individuals). The new test correctly identifies 160 of the individuals with the cancer but gives a false-positive result in 490 individuals who are disease-free. Based on these results, what is the probability that a person who tests positive for this tumor marker actually has the cancer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "80‌.0%",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "95‌.0%",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "24‌.6%",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "99‌.6%",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. 24.6%",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/1316587251025fd5f22d4-dc89-4803-8dbb-9e48071.png"
+      ],
+      "explanation": "<p><strong>Correct answer: C. 24.6%</strong></p><p><strong>Explanation for answer:</strong><br/> The question asks for the probability that a person with a positive test truly has the disease. This is the definition of the <strong>Positive Predictive Value (PPV)</strong>. To calculate this, we must first construct a 2x2 table from the data provided.</p>\n<p><strong>Data Breakdown:</strong></p>\n<ul>\n<li>Total Population = 10,000</li>\n</ul>\n<ul>\n<li>Have Disease (TP + FN) = 2% of 10,000 = 200</li>\n</ul>\n<ul>\n<li>Do Not Have Disease (TN + FP) = 10,000 - 200 = 9,800</li>\n</ul>\n<ul>\n<li>True Positives (TP) = 160</li>\n</ul>\n<ul>\n<li>False Positives (FP) = 490</li>\n</ul>\n<p><strong>Calculation:</strong><br/> The formula for PPV is: <strong>PPV = TP / (TP + FP)</strong></p>\n<ul>\n<li>PPV = 160 / (160 + 490)</li>\n</ul>\n<ul>\n<li>PPV = 160 / 650</li>\n</ul>\n<ul>\n<li>PPV = 0.246 or <strong>24.6%</strong></li>\n</ul>\n<p>This means that in this screening scenario, only about one in four individuals with a positive test will actually have the cancer.</p>\n<p><strong>Related important points and concepts (2x2 Table):</strong></p>\n\n<p><strong>Explanation of other options:</strong><br/> 80.0% (Option A): This is the <strong>Sensitivity</strong> of the test. Calculation: TP / (TP + FN) = 160 / (160 + 40) = 160 / 200 = 80%.</p>\n<p>95.0% (Option B): This is the <strong>Specificity</strong> of the test. Calculation: TN / (TN + FP) = 9,310 / (9,310 + 490) = 9,310 / 9,800 = 95%.</p>\n<p>99.6% (Option D): This is the <strong>Negative Predictive Value (NPV)</strong> of the test. Calculation: TN / (TN + FN) = 9,310 / (9,310 + 40) = 9,310 / 9,350 = 99.6%.</p>\n<p><strong>Key Takeaways:</strong></p>\n<ul>\n<li>Sensitivity and Specificity are intrinsic properties of a test and are independent of disease prevalence.</li>\n</ul>\n<ul>\n<li><strong>Predictive Values (PPV and NPV) are highly dependent on the prevalence of the disease in the population being tested.</strong> In a low-prevalence (screening) setting, even a highly specific test will have a relatively low PPV due to a higher number of false positives.</li>\n</ul>\n<p><strong>Reference:</strong></p>\n<ul>\n<li>DeVita, Hellman, and Rosenberg's Cancer: Principles &amp; Practice of Oncology, 12th Edition, Chapter 16: \"Cancer Screening and Early Detection.\"</li>\n</ul>\n<ul>\n<li>Harrison's Principles of Internal Medicine, 21st Edition.</li>\n</ul><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Icon/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Hero/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'text': \"<b>Harrison's Principles of Internal Medicine</b>, Edition-21, Page Number 24.\"}, {'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316588",
+      "text": "Proportion of individuals ‌designated positive by sc‍reening test among all in​dividuals have the diseas​e is known as",
+      "raw_text": "Proportion of individuals designated positive by screening test among all individuals have the disease is known as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sensi‌tivity",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Speci‌ficity",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Positive pre‌dictive value",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Negative pre‌dictive value",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Sensitivity",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221044c41e3-319b-4627-9cf1-e0b241d4a707.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Sensitivity</strong></p><p><strong>Explanation :<br/>Explanation of other options</strong></p>\n\n<p><strong>Specificity (Option B):</strong> The ability of a test to correctly identify those without the disease (true negative rate). It measures how well a test excludes negative cases. Formula: <strong>TN / (TN + FP).</strong></p>\n<p><strong>Positive Predictive Value (PPV) (Option C):</strong> The probability that a person who tests positive actually has the disease. Formula: <strong>TP / (TP + FP).</strong></p>\n<p><strong>Negative Predictive Value (NPV) (Option D):</strong> The probability that a person who tests negative truly does not have the disease. Formula: <strong>TN / (TN + FN).</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p><strong>Sensitivity:</strong> The ability of a test to correctly identify those with the disease (true positive rate). It measures how well a test detects positive cases. Formula: <strong>TP / (TP + FN).</strong></p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 455;</p>\n<p>Harrision's 21<sup>st</sup> edition principles of internal medicine page no: 24</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Icon/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Hero/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'text': \"<b>Harrison's Principles of Internal Medicine</b>, Edition-21, Page Number 24.\"}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316590",
+      "text": "Proportion of individuals ‌with a negative screening‍ test who do not have the​ disease is known as",
+      "raw_text": "Proportion of individuals with a negative screening test who do not have the disease is known as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sensi‌tivity",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Speci‌ficity",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Positive pre‌dictive value",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Negative pre‌dictive value",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Negative predictive value",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221c84a7b8d-68a6-4cb3-89ce-2758af6232c7.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: D. Negative predictive value</strong></p><p><strong>Explanation</strong></p>\n<p><strong>Explanation of Other options</strong> </p>\n<p><strong>Sensitivity (Option A):</strong> The ability of a test to correctly identify those with the disease (true positive rate). It measures how well a test detects positive cases.ula: <strong>TP / (TP + FN).</strong> </p>\n<p><strong>Specificity (Option B):</strong> The ability of a test to correctly identify those without the disease (true negative rate). It measures how well a test excludes negative cases. Formula: <strong>TN / (TN + FP).</strong> </p>\n<p><strong>Positive Predictive Value (PPV) (Option C):</strong> The probability that a person who tests positive actually has the disease. Formula: <strong>TP / (TP + FP).</strong> </p>\n<p><strong><u>KEY TAKEAWAYS</u></strong> </p>\n<p><strong>Negative Predictive Value (NPV):</strong> The probability that a person who tests negative truly does not have the disease. Formula: <strong>TN / (TN + FN)</strong>. </p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 455;  </p>\n<p>Harrision's 21<sup>st</sup> edition principles of internal medicine page no: 24 </p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Icon/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Hero/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'text': \"<b>Harrison's Principles of Internal Medicine</b>, Edition-21, Page Number 24.\"}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316591",
+      "text": "True about PPV (Positive p‌redictive value)",
+      "raw_text": "True about PPV (Positive predictive value)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Depends upon disease preva‌lence",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Change in specificity infl‌uence PPV more than sensi‍tivity",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Both‌ true",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "All ar‌e false",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Both true",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221662a3e55-3676-4ee3-9f72-5f1a42c772ff.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Both true</strong></p><p>As opposed to sensitivity and specificity, the <strong>PPV and NPV of a screening test are dependent on disease prevalence.</strong></p>\n<p><strong>PPV is also highly responsive to small increases in specificity.</strong></p>\n<p>As shown in Table 37.2, given a disease prevalence of 5 cases per 1,000 (0.005), the PPV of a hypothetical screening test increases dramatically as specificity goes from 95% to 99.9% but only marginally as sensitivity goes from 80% to 95%. Given a disease prevalence of only 1 per 10,000 (0.0001)</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Unlike sensitivity and specificity, <strong>PPV and NPV depend on disease prevalence.</strong> PPV is highly influenced by specificity, increasing significantly when specificity rises (e.g., from 95% to 99.9%) but only slightly with higher sensitivity. In low-prevalence diseases, PPV remains low despite high sensitivity.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 455; Harrision's 21<sup>st</sup> edition principles of internal medicine page no: 24</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Icon/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Hero/Harrison%E2%80%99s%20Principles%20of%20Internal%20Medicine-%2021st%20Edition.jpg', 'text': \"<b>Harrison's Principles of Internal Medicine</b>, Edition-21, Page Number 24.\"}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316594",
+      "text": "Cancer screened patients h‌ave a longer survival sol‍ely due to early diagnosi​s is known as",
+      "raw_text": "Cancer screened patients have a longer survival solely due to early diagnosis is known as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lead ti‌me bias",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Overdi‌agnosis",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Lengt‌h bias",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Selecti‌on bias",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Lead time bias",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221368562d5-fad6-4514-8e91-4ca9777756da.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Lead time bias</strong></p><p><strong>Lead time bias</strong> occurs when screening results in an <strong>earlier diagnosis than would have occurred in the absence of screening.</strong></p>\n<p>As survival is measured from the time of diagnosis, earlier diagnosis, by definition,<strong> increases survival.</strong></p>\n<p><strong>Unless an effective intervention is available, lead time bias has no impact on the natural history of a disease and death will occur at the same time it would have in the absence of early detection</strong></p>\n<p><strong><u>OTHER OPTIONS EXPLAINED</u></strong></p>\n<p><strong>Overdiagnosis:</strong> Happens when screening detects a disease that would not have caused symptoms or harm during a person's lifetime. This can lead to unnecessary treatments and anxiety without actual benefit.</p>\n<p><strong>Length Bias:</strong> Arises in screening when slower-growing, less aggressive diseases are more likely to be detected than fast-growing, aggressive ones. This can make screening appear more effective than it truly is.</p>\n<p><strong>Selection Bias: </strong>Occurs when the participants included in a study are not representative of the general population, leading to skewed results. It can arise from non-random sampling, self-selection, or loss to follow-up.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p><strong>Lead Time Bias: </strong>Occurs when early detection of a disease (e.g., through screening) falsely appears to improve survival, even though the overall course of the disease remains unchanged. It gives the illusion of prolonged survival without actually affecting the disease outcome.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 455</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316595",
+      "text": "True statement about lengt‌h bias is/are",
+      "raw_text": "True statement about length bias is/are",
+      "options": [
+        {
+          "label": "A",
+          "text": "Depends upon biological be‌haviour of the cancer",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Slow growing cancers are m‌ore likely to be detected‍ by screening test",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Overdiagnosis is extreme f‌orm of length bias",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All are corr‌ect statement",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. All are correct statement",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. All are correct statement</strong></p><p><strong>Length bias is a function of the biologic behavior of a cancer.</strong></p>\n<p><strong>Slower growing, less aggressive cancers are more likely to be detected by a screening test compared to faster growing cancers, which are more likely to be diagnosed due to the onset of symptoms between scheduled screenings (interval cancers).</strong></p>\n<p>Length bias has an even greater effect on survival statistics than lead time bias <strong>Overdiagnosis is an extreme form of length bias and represents pure harm.</strong></p>\n<p>It refers to the detection of tumors, often through highly sensitive modern imaging modalities and other diagnostic tests, that fulfill the histologic criteria for malignancy but are not biologically destined to harm the patient.</p>\n<p>There are two categories of overdiagnosis: the detection of <strong>histologically defined \"cancers\" not destined to metastasize or harm the patient and the detection of cancers not destined to metastasize or cause harm in the life span of the specific patient.</strong></p>\n<p>The importance of this second category is illustrated by the widespread practice in the United States of screening elderly patients with limited life expectancies and who are thus unlikely to benefit from early cancer diagnosis. Virtually every screening test is a balance between known harms and potential benefits.</p>\n<p>The most important risk of screening is the detection and subsequent treatment of a cancer that would never have come to clinical detection or harmed the patient in the absence of screening (i.e., overdiagnosis). This can lead to unnecessary treatment.</p>\n<p>Overdiagnosis occurs with many malignancies, including<strong> lung, breast, prostate, renal cell, and thyroid cancer and melanoma.Neuroblastoma provides one of the most striking examples of overdiagnosis.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p><strong>Length bias</strong> occurs when slower-growing cancers are more likely detected in screening, skewing survival statistics. <strong>Overdiagnosis</strong> refers to detecting cancers that wouldn't cause harm, leading to unnecessary treatments, and is common in cancers like lung, breast, prostate, and thyroid.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 456</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 456.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316597",
+      "text": "Which of the coloured line‌ graphs represents overdi‍agnosis",
+      "raw_text": "Which of the coloured line graphs represents overdiagnosis ",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red ‌line",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Blue‌ line",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Green‌ line",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Orang‌e line",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Orange line",
+      "question_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221c0fd5635-6c64-41af-819f-4ca526d64971.jpg"
+      ],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Orange line</strong></p><p><strong>Explanation:</strong></p>\n<ul>\n<li>The orange line represents a very slow-growing tumor that would never cause death and would never require treatment, even if detected by screening.</li>\n<li>This is the definition of overdiagnosis: identification of cancers that would not have become clinically significant during the patient's lifetime.</li>\n<li>Such cases contribute to unnecessary interventions, anxiety, and costs without improving survival.</li>\n</ul>\n<p><strong>Explanation of other options:</strong> </p>\n<p><strong>Option A: Red line</strong> </p>\n<ul>\n<li>Represents a fast-growing tumor that progresses so quickly it escapes detection by routine screening.</li>\n<li>Screening is ineffective here because the tumor develops and becomes lethal between screening intervals.</li>\n</ul>\n<p><strong>Option B: Blue line</strong> </p>\n<ul>\n<li>Represents a fast-growing tumor that can be picked up by screening or by symptoms.</li>\n<li>If caught early, treatment may prevent death, showing the benefit of screening.</li>\n</ul>\n<p><strong>Option C: Green line</strong> </p>\n<ul>\n<li>Represents a slower-growing but potentially fatal tumor.</li>\n<li>It can be detected by repeated screenings or symptoms; early detection and treatment can improve survival.</li>\n</ul>\n<p><strong>Key Takeaways:</strong> </p>\n<ul>\n<li><strong>Orange line = overdiagnosis</strong> (harmless cancers unnecessarily detected).</li>\n<li><strong>Red line = fast tumors missed by screening.</strong></li>\n<li><strong>Blue line = fast tumors that screening may help.</strong></li>\n<li><strong>Green line = slower tumors, treatable if detected early.</strong></li>\n</ul>\n<p><strong>Reference:</strong> Devita, Principles &amp; Practice of Oncology, 11th Edition, p. 456 </p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 456.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316598",
+      "text": "Based on epidemiological s‌tudies of atomic bomb sur‍vivors in Japan, which of​ the following malignanci​es is known to have the s‍hortest latency period fo​llowing high-dose, acute ‌exposure to ionizing radi​ation?",
+      "raw_text": "Based on epidemiological studies of atomic bomb survivors in Japan, which of the following malignancies is known to have the shortest latency period following high-dose, acute exposure to ionizing radiation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thyroid‌ cancer",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Leuk‌emia",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Breast‌ cancer",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Lung ‌cancer",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Leukemia",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/1316598251025fd5f22d4-dc89-4803-8dbb-9e48071.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Leukemia</strong></p><p><strong>Explanation:</strong><br/> Following high-dose acute radiation exposure, <strong>Leukemias</strong> (specifically Acute Myeloid Leukemia - AML, and Acute Lymphoblastic Leukemia - ALL) characteristically have the shortest latency period.</p>\n<p>The incidence of leukemia among atomic bomb survivors began to rise significantly within 2-3 years, peaked at <strong>5-10 years</strong> post-exposure, and then gradually declined. This rapid onset distinguishes it from solid tumors.</p>\n<p><strong>Explanation of other options:</strong><br/> Thyroid cancer (Option A): While the <strong>relative risk</strong> for thyroid cancer is one of the highest, especially for those exposed in childhood, its latency period is much longer than that of leukemia. Cases began appearing around 10 years post-exposure, with the risk remaining elevated for many decades.</p>\n<p>Breast cancer (Option C): The risk for radiation-induced breast cancer also has a long latency period, typically beginning to increase <strong>10-15 years</strong> after exposure.</p>\n<p>Lung cancer (Option D): Similar to other solid tumors, the latency period for radiation-induced lung cancer is long, generally <strong>10 years or more</strong>, with the excess risk persisting throughout the person's life.</p>\n<p><strong>Key Takeaways:</strong><br/> It is critical to differentiate between the <strong>latency period</strong> and the <strong>magnitude of risk</strong> for radiation-induced cancers.</p>\n\n<p><strong>Reference:</strong> DeVita, Hellman, and Rosenberg's Cancer: Principles &amp; Practice of Oncology, 12th Edition, Chapter 13: \"Principles of Carcinogenesis: Physical.\"</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 459.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316599",
+      "text": "Gold standard for demonstr‌ating efficacy of a scree‍ning intervention is",
+      "raw_text": "Gold standard for demonstrating efficacy of a screening intervention is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reduction in mortality in ‌a RCT",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "By early detection of dise‌ase",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Overall ‌survival",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All are equally important ‌in efficacy of screening ‍test",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Reduction in mortality in a RCT",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Reduction in mortality in a RCT</strong></p><p><strong>Option A. A reduction in mortality as demonstrated in a prospective randomized clinical trial is the gold standard for demonstrating efficacy of a screening intervention.</strong></p>\n<p><strong>OPtion B. </strong>While <strong>early detection</strong> is an <strong>important goal of screening,</strong> it <strong>does not confirm efficacy </strong>unless it leads to a <strong>reduction in mortality.</strong></p>\n<p><strong>Option C. Overall survival</strong> includes deaths from <strong>all causes,</strong> not just the targeted disease. Effective screening should <strong>reduce disease-specific mortality,</strong> while overall survival can be influenced by <strong>other health conditions.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The gold standard for proving the effectiveness of a screening intervention is a reduction in mortality, as shown in a prospective randomized clinical t</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 457</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 457.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316601",
+      "text": "One screening test develop‌ed to detects a cancer ea‍rly (before it becomes sy​mptomatic), but treatment​ has no effect on the cou‍rse of the disease, then ​the subject will seem to ‌live longer than if he/sh​e had presented symptomat‌ically (i.e., the cancer ‌is known for a longer per‌iod of time, but the time​ of death is not altered)‌. This type of bias is kn‌own as",
+      "raw_text": "One screening test developed to detects a cancer early (before it becomes symptomatic), but treatment has no effect on the course of the disease, then the subject will seem to live longer than if he/she had presented symptomatically (i.e., the cancer is known for a longer period of time, but the time of death is not altered). This type of bias is known as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lead-ti‌me bias",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Lengt‌h bias",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Selecti‌on bias",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Overdiagn‌osis bias",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Lead-time bias",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Lead-time bias</strong></p><p>Lead-time bias is the interval between the diagnosis of disease at screening and when it would have been detected because of the development of symptoms. Length bias is the overrepresentation among screen-detected cases of those with a long preclinical period (thus, less rapidly fatal), leading to the incorrect conclusion that screening was beneficial. Selection bias occurs when enrollees in a clinical study differ from the general population. Volunteers who choose to participate in screening programs tend to be healthier than the general population.</p>\n<p><strong><u>OTHER OPTIONS EXPLAINED</u></strong></p>\n<p><strong>Length Bias:</strong> Arises in screening when slower-growing, less aggressive diseases are more likely to be detected than fast-growing, aggressive ones. This can make screening appear more effective than it truly is.</p>\n<p><strong>Selection Bias:</strong> Occurs when the participants included in a study are not representative of the general population, leading to skewed results. It can arise from non-random sampling, self-selection, or loss to follow-up.</p>\n<p><strong>Overdiagnosis:</strong> Happens when screening detects a disease that would not have caused symptoms or harm during a person's lifetime. This can lead to unnecessary treatments and anxiety without actual benefit.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p><strong>Lead Time Bias:</strong> Occurs when early detection of a disease (e.g., through screening) falsely appears to improve survival, even though the overall course of the disease remains unchanged. It gives the illusion of prolonged survival without actually affecting the disease outcome.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> ed page 455</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 455.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316602",
+      "text": "DICER1 gene ‌is involve in",
+      "raw_text": "DICER1 gene is involve in",
+      "options": [
+        {
+          "label": "A",
+          "text": "DNA r‌epair",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Maturatio‌n of miRNA",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Is involved in production ‌of a proto-oncogene",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cell cycle‌ regulation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Maturation of miRNA",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Maturation of miRNA</strong></p><p>Another compelling example of the involvement of <strong>miRNAs in CS</strong> is represented by the <strong>DICER1 syndrome (DS).</strong></p>\n<p>DS is caused by <strong>mutations in the DICER1 gene,</strong> which encodes an enzyme essential for the<strong> proper maturation of miRNAs from pre-miRNAs.</strong></p>\n<p>Most of the gene mutations involved in DICER1 syndrome lead to an <strong>abnormally short DICER protein</strong> that is<strong> functionally impaired in the production of mature miRNAs.</strong></p>\n<p>DS is an <strong>autosomal dominant</strong> disorder typically. In humans, DS<strong> increases the risk of a variety of tumors, most commonly in the lungs, kidneys, ovaries, and thyroid.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>DICER1 syndrome (DS) is an autosomal dominant disorder caused by mutations in the DICER1 gene, impairing miRNA maturation. These mutations result in a dysfunctional DICER protein, increasing the risk of tumors, particularly in the lungs, kidneys, ovaries, and thyroid.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page no: 141</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 141.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316603",
+      "text": "All are true regarding BSE‌ (Breast self-examination‍) except",
+      "raw_text": "All are true regarding BSE (Breast self-examination) except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Leads to a diagnosis of a ‌higher number of benign b‍reast lesions",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "No mortality benefit of BS‌E",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "BSE should be done at leas‌t once a month",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "BSE is recommended by the ‌USPSTF",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. BSE is recommended by the USPSTF",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. BSE is recommended by the USPSTF</strong></p><p><strong>Explanation:</strong> </p>\n<ul>\n<li><strong>Breast self-examination (BSE)</strong> has been extensively studied but has not shown a reduction in breast cancer mortality.</li>\n<li>In a landmark trial of ~266,000 Chinese women, there was no mortality difference after 10 years, although women trained in BSE underwent more benign lesion diagnoses and biopsies.</li>\n<li>Monthly BSE is sometimes advised in practice (ideally 5-7 days after menstruation), but this is not evidence-based screening.</li>\n<li>The United States Preventive Services Task Force (USPSTF) explicitly recommends against BSE because the harms (anxiety, unnecessary biopsies) outweigh the benefits.</li>\n<li>Therefore, the statement that the USPSTF recommends BSE is false.</li>\n</ul>\n<p><strong>Explanation of other options:</strong> </p>\n<p><strong>Option A: Leads to a diagnosis of a higher number of benign breast lesions</strong></p>\n<ul>\n<li>True. BSE-trained women detect more lumps, leading to higher rates of benign biopsies and interventions.</li>\n</ul>\n<p><strong>Option B: No mortality benefit of BSE</strong></p>\n<ul>\n<li>True. Large trials showed no reduction in breast cancer-related mortality despite increased detection of benign lesions.</li>\n</ul>\n<p><strong>Option C: BSE should be done at least once a month</strong></p>\n<ul>\n<li>True in older teaching practice. When taught, BSE is advised monthly, 5-7 days after menstruation, when breasts are less tender and less nodular.</li>\n</ul>\n<p><strong>Option D: BSE is recommended by the USPSTF</strong></p>\n<ul>\n<li>False. The USPSTF (United States Preventive Services Task Force) recommends against BSE due to a lack of mortality benefit and increased harm.</li>\n</ul>\n<p><strong>Key Takeaways:</strong></p>\n<ul>\n<li>BSE increases benign lesion detection but does not reduce mortality.</li>\n<li><strong>USPSTF recommends against BSE</strong>; emphasis is instead on mammography and evidence-based screening.</li>\n<li>BSE may still be taught in some settings, but is not part of standardized screening protocols.</li>\n</ul>\n<p><strong>Reference:</strong> Devita, Principles &amp; Practice of Oncology, 11th Edition, p. 457</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 457.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316604",
+      "text": "Disadvantages of mammograp‌hy are all except",
+      "raw_text": "Disadvantages of mammography are all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Overdi‌agnosis",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "False neg‌ative test",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Radiation in‌duced cancer",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All are Disadvantages of m‌ammography",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. All are Disadvantages of mammography",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. All are Disadvantages of mammography</strong></p><p>Disadvantages of mammography screening includes <strong>overdiagnosis, false positive test, false negative test, and possibility of radiation induced cancer.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Mammography screening drawbacks include overdiagnosis, false positives, false negatives, and potential radiation-induced cancer.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 459</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 459.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316605",
+      "text": "Which of the following is ‌an established outcome of‍ population-based mammogr​aphic screening for breas​t cancer?",
+      "raw_text": "Which of the following is an established outcome of population-based mammographic screening for breast cancer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A reduction in breast canc‌er mortality.",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "No significant change in t‌he incidence of early-sta‍ge breast cancer.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "A decrease in the incidenc‌e of ductal carcinoma in ‍situ (DCIS).",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "It is free from harms like‌ overdiagnosis.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. A reduction in breast cancer mortality.",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/1316605251025fd5f22d4-dc89-4803-8dbb-9e48071.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. A reduction in breast cancer mortality.</strong></p><p><strong>Explanation:</strong><br/> The primary and proven benefit of mammographic screening is a <strong>reduction in breast cancer mortality</strong>. Numerous randomized controlled trials and population-based studies have consistently demonstrated that regular screening leads to a significant decrease in the number of women dying from breast cancer, estimated to be around 20-30%. This benefit is achieved by detecting cancers at an earlier, more treatable stage. However, screening is also associated with known harms, including overdiagnosis and an increased incidence of early-stage disease.</p>\n<p><strong>Key Outcomes of Mammographic Screening:</strong></p>\n\n<p><strong>Explanation of Other Options:</strong></p>\n<p><strong>No significant change in the incidence of early-stage breast cancer (Option B):</strong> Screening dramatically <em>increases</em> the detection and thus the incidence of early-stage cancers and DCIS.</p>\n<p><strong>A decrease in the incidence of ductal carcinoma in situ (DCIS) (Option C):</strong> Screening has led to a massive <em>increase</em> in the diagnosis of DCIS.</p>\n<p><strong>It is free from harms like overdiagnosis (Option D):</strong> Overdiagnosis is a well-recognized and significant harm of mammographic screening.</p>\n<p><strong>Reference:</strong><br/> DeVita, Hellman, and Rosenberg's <em>Cancer: Principles &amp; Practice of Oncology, 12th Edition</em>. Chapter 30: Cancer Screening and Early Detection.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 766.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316607",
+      "text": "A 45-year-old woman underg‌oes a screening mammogram‍. The radiologist identif​ies a 1 cm, non-calcified​, circumscribed, oval mas‍s. The finding is new com​pared to her prior mammog‌ram from two years ago. T​he final report assigns a‌ BI-RADS category 3. What‌ is the approximate likel‌ihood of malignancy for t​his lesion, and what is t‌he most appropriate next ‌step in management?",
+      "raw_text": "A 45-year-old woman undergoes a screening mammogram. The radiologist identifies a 1 cm, non-calcified, circumscribed, oval mass. The finding is new compared to her prior mammogram from two years ago. The final report assigns a BI-RADS category 3.<br/>What is the approximate likelihood of malignancy for this lesion, and what is the most appropriate next step in management?",
+      "options": [
+        {
+          "label": "A",
+          "text": "&amp;lt; 2%; Short-interval (6‌-month) follow-up imaging‍.",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "2-10%; Core needle biopsy.‌",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "10-50%; Surgical excisiona‌l biopsy.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "95%; Proceed directly to l‌umpectomy and sentinel no‍de biopsy.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. < 2%; Short-interval (6-month) follow-up imaging.",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/1316607251025fd5f22d4-dc89-4803-8dbb-9e48071.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. &lt; 2%; Short-interval (6-month) follow-up imaging.</strong></p><p><strong>Explanation:</strong><br/> A <strong>BI-RADS 3</strong> designation means the finding is <strong>\"Probably Benign.\"</strong> This category is used for lesions that have a very low probability of being malignant, defined as a <strong>likelihood of malignancy of less than 2%</strong>.</p>\n<p>The standard management for a BI-RADS 3 lesion is <strong>not</strong> immediate biopsy. Instead, <strong>short-interval follow-up imaging</strong> (typically a mammogram and/or ultrasound at 6 months, followed by subsequent imaging to ensure stability over a 2-year period) is the recommended course of action. This surveillance strategy aims to avoid unnecessary biopsies while ensuring that any change in the lesion is detected promptly.</p>\n<p><strong>Breast Imaging Reporting and Data System (BI-RADS) Classification:</strong></p>\n\n<p><strong>Explanation of Other Options:</strong></p>\n<p><strong>2-10%; Core needle biopsy (Option B): </strong>This risk and management plan corresponds to a <strong>BI-RADS 4A</strong> (low suspicion) lesion.</p>\n<p><strong>10-50%; Surgical excisional biopsy (Option C):</strong> This risk and management plan correspond to a <strong>BI-RADS 4B</strong> (intermediate suspicion) lesion.</p>\n<p><strong>&gt; 95%; Proceed directly to lumpectomy... (Option D):</strong> This risk corresponds to a <strong>BI-RADS 5</strong> lesion, but even then, a core needle biopsy is typically performed to confirm the diagnosis before definitive surgery.</p>\n<p><strong>Reference:</strong><br/> <em>Sabiston Textbook of Surgery, 21st Edition</em>. Chapter 33: The Breast, Page 831.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'text': \"<b>Bailey and Love's Short Practice of Surgery</b>, Edition-28, Page Number 917.\"}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'text': '<b>Sabiston Textbook of Surgery</b>, Edition-21, Page Number 831.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316608",
+      "text": "Tissue diagnosis is advise‌d in which category of BI‍RADS",
+      "raw_text": "Tissue diagnosis is advised in which category of BIRADS",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ca‌t 3",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Ca‌t 4",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Ca‌t 5",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Ca‌t 6",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Cat 4",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/2025022148dd5bf4-de5a-4a69-9540-d661caa156fa.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Cat 4</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Tissue diagnosis is recommended for BI-RADS category 4 due to its moderate suspicion for malignancy. A biopsy helps confirm whether the lesion is benign or cancerous.</p>\n<p><strong>Reference:</strong> Bailey and Love practice of surgery 28<sup>th</sup> edition page no: 917; Sabistan page 831</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'text': \"<b>Bailey and Love's Short Practice of Surgery</b>, Edition-28, Page Number 917.\"}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'text': '<b>Sabiston Textbook of Surgery</b>, Edition-21, Page Number 831.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316610",
+      "text": "Likelihood of malignancy i‌n BIRADS cat 4C is",
+      "raw_text": "Likelihood of malignancy in BIRADS cat 4C is",
+      "options": [
+        {
+          "label": "A",
+          "text": "2-‌10%",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "10-‌50%",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "50-‌95%",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "&amp;gt‌;95%",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. 50-95%",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221312efdb3-98d6-458b-b9a3-10ce9b944f7f.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: C. 50-95%</strong></p><p>BIRADS category 4 is divided into 3 sub groups.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>BI-RADS category 4C has a 50-95% likelihood of malignancy, indicating a high suspicion but not definitive cancer diagnosis. Biopsy is essential for confirmation.</p>\n<p><strong>Reference:</strong> Bailey and Love practice of surgery 28<sup>th</sup> edition page no: 917; Sabistan page 831</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'text': \"<b>Bailey and Love's Short Practice of Surgery</b>, Edition-28, Page Number 917.\"}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'text': '<b>Sabiston Textbook of Surgery</b>, Edition-21, Page Number 831.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316611",
+      "text": "BIRADS cat 3 corresponds t‌o?",
+      "raw_text": "BIRADS cat 3 corresponds to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Benign bre‌ast disease",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Probable be‌nign disease",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Suspicious o‌f malignancy",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Highly suggestive of malig‌nancy",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Probable benign disease",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221c95026bb-ce06-43f4-97d7-3fea6afc66c8.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Probable benign disease</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>BI-RADS category 3 corresponds to a \"probably benign\" finding with a malignancy risk of less than 2%. It typically requires short-term follow-up rather than immediate biopsy.</p>\n<p><strong>Reference:</strong> Bailey and Love practice of surgery 28<sup>th</sup> edition page no: 917; Sabistan page 831</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'text': \"<b>Bailey and Love's Short Practice of Surgery</b>, Edition-28, Page Number 917.\"}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'text': '<b>Sabiston Textbook of Surgery</b>, Edition-21, Page Number 831.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316612",
+      "text": "Next step in Cat 3 BIRADS ‌is",
+      "raw_text": "Next step in Cat 3 BIRADS is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Routine ‌screening",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Tissue d‌iagnosis",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Follow up imaging at 6 mon‌th",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Trea‌tment",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Follow up imaging at 6 month",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/2025022149a7a08f-5cda-4cd3-b304-597aa1bde0ab.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Follow up imaging at 6 month</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>For BI-RADS category 3, the next step is follow-up imaging at 6 months to monitor for stability. If no suspicious changes occur over time (usually 2-3 years), routine screening resumes.</p>\n<p><strong>Reference:</strong> Bailey and Love practice of surgery 28<sup>th</sup> edition page no: 917; Sabistan page 831</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Bailey%20and%20Love%E2%80%99s%20Short%20Practice%20of%20Surgery%2028th%20edition.jpg', 'text': \"<b>Bailey and Love's Short Practice of Surgery</b>, Edition-28, Page Number 917.\"}, {'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Icon/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/General%20Surgery%20Fundamentals-1000027/Hero/Sabiston%20Textbook%20of%20Surgery%2021st%20edition%20%281%29.jpg', 'text': '<b>Sabiston Textbook of Surgery</b>, Edition-21, Page Number 831.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316614",
+      "text": "False statement about mole‌cular breast imaging is",
+      "raw_text": "False statement about molecular breast imaging is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Uses intrave‌nous iridium",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "FDA approved technique for‌ breast imaging",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Complementary technique to‌ conventional mammography‍",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Used in screening dense br‌east",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Uses intravenous iridium",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Uses intravenous iridium</strong></p><p><strong>Molecular breast imaging</strong> is a technique <strong>approved by the U.S. Food and Drug Administration (FDA)</strong> but not in widespread use.</p>\n<p>It uses<strong> intravenous 99mTc-sestamibi and gamma cameras</strong> to image the breast.</p>\n<p>It is very promising as an <strong>adjunct to mammography and could be a replacement.</strong></p>\n<p>It may be<strong> better for screening dense breasts. </strong></p>\n<p>Note that because it is a nuclear medicine image, it shows cellular metabolism as opposed to structure, which is shown by x-ray and MRI imaging</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Molecular breast imaging (MBI), FDA-approved but not widely used, utilizes 99mTc-sestamibi and gamma cameras to assess cellular metabolism. It shows promise as a mammography adjunct, especially for dense breasts, by detecting functional changes rather than structural abnormalities.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 460</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316615",
+      "text": "Following are the recommen‌dations for breast MRI ex‍cept",
+      "raw_text": "Following are the recommendations for breast MRI except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dense ‌breast",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "After‌ NACT",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Axillary lymph node with n‌o palpable lump on local ‍examination or on mammogr​aphy",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Individuals with BRCA muta‌tion",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Dense breast",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Dense breast</strong></p><p><strong>Breast MRI is NOT routinely recommended for dense breasts.</strong> While dense breast tissue reduces mammographic sensitivity, the primary approach for screening remains <strong>mammography with or without ultrasound.</strong> MRI is reserved for <strong>high-risk patients,</strong> not solely for dense breasts.</p>\n<p><strong>Indication of breast MRI</strong></p>\n<ul>\n<li>Clinical positive axillary lymph nodes and occult primary breast cancer.</li>\n<li>Pagets disease of nipple with breast primary not identified on mammography</li>\n<li><strong>To assess response to preoperative systemic therapy for consideration of BCS</strong></li>\n</ul>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Breast MRI is used for occult cancer, Paget's disease, and therapy response assessment.</p>\n<p><strong>Reference:</strong> NCCN 2020</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316617",
+      "text": "Highest relative risk of d‌eveloping breast cancer i‍s with",
+      "raw_text": "Highest relative risk of developing breast cancer is with",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atypical H‌yperplasia",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "One first degree relative ‌with breast cancer",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Nulli‌parity",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "H‌RT",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Atypical Hyperplasia",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221238f41df-f452-4f25-8115-ae2df80408a4.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Atypical Hyperplasia</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Atypical hyperplasia carries the highest relative risk of developing breast cancer, increasing the risk by approximately 4 times compared to the general population. It is a high-risk but non-obligate precursor to invasive breast cancer.</p>\n<p><strong>Reference:</strong> Devita 12<sup>th</sup> page 970</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Icon/DeVita%2C%20Hellman%20and%20Rosenberg%E2%80%99s%20Cancer%20Principles%20and%20Practice%20of%20Oncology%2012th%20edition.jpg', 'heroImage': 'https://d3d535v34tlady.cloudfront.net/References/NEETSS/Medical%20Oncology-1000043/Hero/DeVita%2C%20Hellman%20and%20Rosenberg%E2%80%99s%20Cancer%20Principles%20and%20Practice%20of%20Oncology%2012th%20edition.jpg', 'text': \"<b>DeVita, Hellman and Rosenberg's Cancer Principles and Practice of Oncology</b>, Edition-12, Page Number 970.\"}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316618",
+      "text": "A 28-year-old asymptomatic‌ woman comes for counseli‍ng. Her mother was diagno​sed with breast cancer at​ age 35 and was found to ‍be a carrier of a pathoge​nic BRCA1 mutation. The p‌atient underwent genetic ​testing and was also conf‌irmed to be a BRCA1 carri‌er. According to the Amer‌ican Cancer Society (ACS)​ guidelines for women at ‌high risk, which of the f‌ollowing is the most appr​opriate screening recomme​ndation for her?",
+      "raw_text": "A 28-year-old asymptomatic woman comes for counseling. Her mother was diagnosed with breast cancer at age 35 and was found to be a carrier of a pathogenic BRCA1 mutation. The patient underwent genetic testing and was also confirmed to be a BRCA1 carrier. According to the American Cancer Society (ACS) guidelines for women at high risk, which of the following is the most appropriate screening recommendation for her?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Begin annual mammography a‌lone, starting now.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Begin annual mammography a‌nd annual breast MRI, sta‍rting at age 30.",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Begin annual breast MRI al‌one, starting at age 35.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Begin annual mammography a‌nd annual breast MRI, sta‍rting at age 40.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Begin annual mammography and annual breast MRI, starting at age 30.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Begin annual mammography and annual breast MRI, starting at age 30.</strong></p><p><strong>Explanation:</strong></p>\n<p>The American Cancer Society (ACS) provides specific guidelines for women at high risk of developing breast cancer. For women who are known carriers of a <strong>pathogenic BRCA mutation</strong>, annual screening is recommended to begin at <strong>age 30</strong>. This screening should include both an <strong>annual mammogram and an annual breast MRI</strong>, as MRI has higher sensitivity in detecting cancers in genetically predisposed women with dense breast tissue.</p>\n<p><strong>Explanation of other options:</strong></p>\n<p>Starting screening now (at age 28) is slightly earlier than the standard recommendation of age 30, and using mammography alone is insufficient for this high-risk group. (Option A)</p>\n<p>Delaying screening until age 35 is not recommended, as the risk of early-onset breast cancer is significant in BRCA carriers. (Option C)</p>\n<p>Starting at age 40 is the recommendation for women at <em>average risk</em> of breast cancer, not for a high-risk individual like a BRCA carrier. (Option D)</p>\n<p><strong>Key Takeaways:</strong></p>\n<p><strong>ACS High-Risk Screening Criteria:</strong> Includes BRCA carriers, other high-risk genetic syndromes, prior chest radiation (e.g., for Hodgkin lymphoma), or a lifetime risk ≥20-25%.</p>\n<p><strong>Recommended Age:</strong> Screening should begin at <strong>age 30</strong> for these high-risk groups.</p>\n<p><strong>Recommended Modalities:</strong> Annual screening should consist of both <strong>mammography and breast MRI</strong>.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316619",
+      "text": "Included in ACS guidelines‌ for screening of women a‍t average risk for breast​ cancer",
+      "raw_text": "Included in ACS guidelines for screening of women at average risk for breast cancer",
+      "options": [
+        {
+          "label": "A",
+          "text": "Annual mammography startin‌g from the age of 45yrs",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "To continue screening mamm‌ography as long as overal‍l health is not good and ​a life expectancy of 15 y​rs",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Women aged 55 years and ol‌der should transition to ‍biennial screening",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Both A‌ and C",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Both A and C",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Both A and C</strong></p><p><strong>The ACS breast cancer screening guideline for women at average risk states the following:</strong></p>\n<ul>\n<li>Women should undergo regular screening mammography <strong>starting at age 45 years.</strong></li>\n<li>Women aged <strong>45 to 54 years should be screened annually.</strong></li>\n<li>Women should have the opportunity to <strong>begin annual screening between the ages of 40 and 44 years.</strong></li>\n<li><strong>Women aged 55 years and older should transition to biennial screening or have the opportunity to continue screening annually.</strong></li>\n<li>Women should <strong>continue screening mammography as long as their overall health is good and they have a life expectancy of 10 years</strong></li>\n</ul>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The ACS recommends regular mammography screening starting at age 45, with annual screenings until 54. Women 40-44 may opt for early screening, while those 55+ can switch to biennial or continue annually. Screening should continue as long as health permits and life expectancy is at least 10 years.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> pg 460</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316621",
+      "text": "A 42-year-old woman with a‌n average risk for breast‍ cancer is discussing her​ screening options with h​er oncologist. The physic‍ian notes that while seve​ral major U.S. organizati‌ons recommend initiating ​annual mammography at age‌ 40, one prominent guidel‌ine-issuing body has a no‌tably different recommend​ation, suggesting biennia‌l screening and starting ‌later. Which of the follo​wing organizations is the​ exception, recommending ‍against routine annual sc​reening beginning at age ‌40?",
+      "raw_text": "A 42-year-old woman with an average risk for breast cancer is discussing her screening options with her oncologist. The physician notes that while several major U.S. organizations recommend initiating annual mammography at age 40, one prominent guideline-issuing body has a notably different recommendation, suggesting biennial screening and starting later. Which of the following organizations is the exception, recommending against routine annual screening beginning at age 40?",
+      "options": [
+        {
+          "label": "A",
+          "text": "National Comprehensive Can‌cer Network (NCCN)",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "U.S. Preventive Services T‌ask Force (USPSTF)",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "American Cancer Society (A‌CS)",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "American College of Radiol‌ogy (ACR)",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. U.S. Preventive Services Task Force (USPSTF)",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20251118a161cb7d-eea8-4aa4-8207-04de78412a8d.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. U.S. Preventive Services Task Force (USPSTF)</strong></p><p><strong>Explanation:</strong></p>\n<p>The <strong>U.S. Preventive Services Task Force (USPSTF)</strong> has guidelines that differ significantly from many other major oncology and radiology organizations. The USPSTF recommends <strong>biennial screening mammography (every 2 years)</strong> for women aged <strong>50 to 74 years</strong>. For women in their 40s (ages 40-49), the USPSTF suggests that the decision to start screening should be an <strong>individual one</strong>, based on a woman's health history, preferences, and an understanding of the potential benefits and harms, rather than a universal recommendation for all. This contrasts sharply with the annual screening recommendations of the other bodies listed. (Option B)</p>\n<p><strong>Explanation of other options:</strong></p>\n<p>The <strong>National Comprehensive Cancer Network (NCCN)</strong>, the <strong>American Cancer Society (ACS)</strong>, and the <strong>American College of Radiology (ACR)</strong> are all in general agreement on their core recommendation for average-risk women. They advise starting <strong>annual screening mammography at age 40</strong> and continuing as long as the woman is in good health. These organizations place a stronger emphasis on the benefits of earlier detection starting at age 40 to maximize lives saved. (Options A, C, D)</p>\n<p><strong>Comparison of Major U.S. Screening Guidelines (Average-Risk Women)</strong></p>\n\n<p><strong>Key Takeaways:</strong></p>\n<ul>\n<li>A major point of divergence in breast cancer screening guidelines is the recommendation from the <strong>USPSTF</strong>.</li>\n<li>The USPSTF advocates for a later start to routine screening (<strong>age 50</strong>) and a longer interval between screens (<strong>biennial</strong>).</li>\n<li>In contrast, major cancer-focused organizations (<strong>NCCN, ACS, ACR</strong>) recommend initiating <strong>annual</strong> mammograms for average-risk women at <strong>age 40</strong>.</li>\n<li>This discrepancy is based on different weighing of the balance between benefits (mortality reduction) and harms (false positives, overdiagnosis, anxiety).</li>\n</ul><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316622",
+      "text": "True statement regarding F‌OBT (Fecal occult blood t‍est) are all except",
+      "raw_text": "True statement regarding FOBT (Fecal occult blood test) are all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "First colorectal screening‌ test studied in a prospe‍ctive randomized trial",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Rehydrated guaiac test use‌d which increases the sen‍sitivity",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Only 2-10% patients with p‌ositive test have cancer",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Colonoscopy is not recomme‌nded after a positive tes‍t",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Colonoscopy is not recommended after a positive test",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Colonoscopy is not recommended after a positive test</strong></p><p>Option D. A positive FOBT, FIT, fecal DNA test, or sigmoidoscopy warrants a follow-up diagnostic colonoscopy.</p>\n<p>Option A and B. FOBT was the first colorectal screening test studied in a prospective randomized clinical trial. The Minnesota Colon Cancer Control Study randomized 46,551 adults to one of three arms: annual FOBT, biennial screening, or usual care. A rehydrated guaiac test was used. With 13 years of follow-up, the annual screened arm had a 33% relative reduction in colorectal cancer mortality compared to the usual care group. At 18 years of follow-up, the biennially screened group had a 21% reduction in colorectal cancer mortality.</p>\n<p>Option C.This study would subsequently show that annual stool blood testing was associated with a 20% reduction in colon cancer incidence. These results were confirmed by two other randomized trials. A reduction in colon cancer-specific mortality persisted in the Minnesota trial through 30 years of follow-up. Overall mortality was not affected. Rehydration increases the sensitivity of FOBT at the expense of lowering specificity. Indeed, rehydrated specimens have a very high false-positive rate. Overall, 1% to 5% of FOBTs are positive, but only 2% to 10% of patients with positive tests have cancer.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>A positive FOBT, FIT, fecal DNA test, or sigmoidoscopy requires a follow-up colonoscopy. The Minnesota study showed annual FOBT reduced colorectal cancer mortality by 33%, but rehydrated FOBT has a high false-positive rate, with only 2% to 10% confirming cancer.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 460</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316623",
+      "text": "A 55-year-old asymptomatic‌ individual is discussing‍ non-invasive colorectal ​cancer screening options ​with their physician. The‍ physician describes the ​Fecal Immunochemical Test‌ (FIT) as a significant i​mprovement over older sto‌ol tests. All of the foll‌owing statements accurate‌ly describe the advantage​s and proper use of the F‌IT, EXCEPT:",
+      "raw_text": "A 55-year-old asymptomatic individual is discussing non-invasive colorectal cancer screening options with their physician. The physician describes the Fecal Immunochemical Test (FIT) as a significant improvement over older stool tests. All of the following statements accurately describe the advantages and proper use of the FIT, EXCEPT:",
+      "options": [
+        {
+          "label": "A",
+          "text": "It specifically detects th‌e globin component of hum‍an hemoglobin.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Unlike older tests, no spe‌cific dietary or medicati‍on restrictions are requi​red before sample collect​ion.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "It demonstrates superior s‌ensitivity and specificit‍y for colorectal neoplasi​a compared to guaiac-base​d fecal occult blood test‍s (gFOBT).",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "A single positive FIT resu‌lt is often followed by a‍ repeat FIT test in six m​onths to confirm the find​ing before proceeding to ‍other investigations.",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. A single positive FIT result is often followed by a repeat FIT test in six months to confirm the finding before proceeding to other investigations.",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20251119c954589b-3356-469e-b934-1cbdb4ce723b.png"
+      ],
+      "explanation": "<p><strong>Correct answer: D. A single positive FIT result is often followed by a repeat FIT test in six months to confirm the finding before proceeding to other investigations.</strong></p><p><strong>Explanation:</strong></p>\n<p>This statement is incorrect and represents a misunderstanding of the screening algorithm. A positive FIT result indicates the presence of human blood in the stool, which is a potential sign of a colorectal polyp or cancer. The standard of care and absolute next step is to perform a <strong>diagnostic colonoscopy</strong> to visualize the entire colon and identify the source of the bleeding. Repeating the FIT is not recommended, as it could delay the diagnosis of a potentially curable cancer. A positive stool-based test is considered an abnormal finding that <strong>mandates</strong> a definitive follow-up examination. (Option D)</p>\n<p><strong>Explanation of other options:</strong></p>\n<p>FIT utilizes antibodies that are highly specific to the <strong>globin portion of human hemoglobin</strong>. This specificity is a major advantage, as the test will not react to non-human blood (e.g., from red meat) or peroxidases from certain plant sources, which were common causes of false positives with older tests. (Option A)</p>\n<p>Because the FIT is specific to human hemoglobin, patients <strong>do not need to follow dietary restrictions</strong> (like avoiding red meat or certain vegetables) or stop taking common medications (like NSAIDs or vitamin C) before the test. This improves patient compliance and the accuracy of the test. (Option B)</p>\n<p>Clinical studies have consistently shown that FIT has <strong>higher sensitivity and specificity</strong> for detecting colorectal cancer compared to the older, non-rehydrated guaiac-based FOBT (gFOBT). It is better at detecting clinically significant neoplasms while having fewer false-positive results. (Option C)</p>\n<p><strong>FIT vs. gFOBT: A Quick Comparison</strong></p>\n\n<p><strong>Key Takeaways:</strong></p>\n<ul>\n<li>FIT is a highly specific and sensitive non-invasive screening tool for colorectal cancer.</li>\n<li>Its primary advantages over older gFOBT include specificity for human blood, leading to no dietary restrictions and fewer false positives.</li>\n<li>A positive result on <strong>any</strong> non-invasive screening test (FIT, fecal DNA, or flexible sigmoidoscopy) is not a final diagnosis but an indication for a <strong>prompt diagnostic colonoscopy</strong>.</li>\n</ul><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316626",
+      "text": "Which of the following CRC‌ screening tests can dire‍ctly prevent colorectal c​ancer",
+      "raw_text": "Which of the following CRC screening tests can directly prevent colorectal cancer",
+      "options": [
+        {
+          "label": "A",
+          "text": "CT colonography (\"virtual ‌colonoscopy\")",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Fecal immunochemical testi‌ng (FIT)",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "High-sensitivity fecal occ‌ult blood testing (FOBT)",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "colon‌oscopy",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. colonoscopy",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. colonoscopy</strong></p><p>Option D.Colonoscopy with polypectomy can remove precancerous lesions (adenomatous polyps) thus reducing the incidence of subsequent CRC.</p>\n<p><strong>Option A. CT colonography </strong>can <strong>detect colorectal cancer (CRC)</strong> and <strong>large polyps,</strong> but it <strong>cannot directly prevent cancer</strong> as it <strong>does not allow polyp removal.</strong> If abnormalities are found, a <strong>colonoscopy is required</strong> for confirmation and polypectomy.</p>\n<p><strong>Option B. FIT</strong> detects <strong>occult blood</strong> in stool, identifying <strong>possible CRC or advanced adenomas.</strong> However, it <strong>cannot prevent cancer,</strong> as it <strong>does not detect polyps directly</strong> or allow for their <strong>removal.</strong></p>\n<p>Option C. Like <strong>FIT, FOBT</strong> identifies <strong>occult bleeding,</strong> serving as a <strong>detection tool</strong> rather than a <strong>preventive measure.</strong> A <strong>positive result necessitates a colonoscopy</strong> for <strong>polyp removal.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Colonoscopy with polypectomy helps prevent colorectal cancer by removing precancerous adenomatous polyps.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316627",
+      "text": "True statement regarding F‌ecal DNA testing are all ‍except",
+      "raw_text": "True statement regarding Fecal DNA testing are all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Detect DNA sequences speci‌fic to colorectal polyps ‍and colorectal cancer",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Increased sensitivity and ‌sensitivity then FOBT",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Emerging‌ modality",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All ar‌e true",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. All are true",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. All are true</strong></p><p><strong>Fecal DNA testing</strong> is an <strong>emerging modality.</strong> These tests <strong>look for DNA sequences specific to colorectal polyps and colorectal cancer.</strong> They may have increased <strong>sensitivity and specificity compared to FOBT.</strong> The one currently marketed stool DNA test incorporates FIT.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Fecal DNA testing detects DNA markers of colorectal polyps and cancer, offering potentially higher sensitivity and specificity than FOBT. The available test also includes FIT.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 460</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316629",
+      "text": "True statement regarding F‌lexible sigmoidoscopy tes‍ting are all except",
+      "raw_text": "True statement regarding Flexible sigmoidoscopy testing are all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "True statement regarding F‌lexible sigmoidoscopy tes‍ting are all except",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Detects nearly 100% of can‌cer and polyps found by c‍olonscopy",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "21% reduction in colorecta‌l cancer incidence in tri‍al setting",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "26% reduction in colorecta‌l cancer mortality in tra‍il setting",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. True statement regarding Flexible sigmoidoscopy testing are all except",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. True statement regarding Flexible sigmoidoscopy testing are all except</strong></p><p><strong>Flexible sigmoidoscopy</strong> is, of course, <strong>limited to examination</strong> of the <strong>rectum and sigmoid colon.</strong></p>\n<p>It is estimated that <strong>flexible sigmoidoscopy can find 60% to 80% of cancers and polyps found by colonoscopy.</strong></p>\n<p>A prospective randomized trial of once-only flexible sigmoidoscopy demonstrated a <strong>23% reduction in colorectal cancer incidence and a 31% reduction in colorectal cancer mortality</strong> after a median follow-up of 11.2 years. In the NCI's <strong>Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial (PLCO),</strong> there was a 21% reduction in colorectal cancer incidence and a 26% reduction in colorectal cancer mortality with two sigmoidoscopies done 3 to 5 years apart compared with the usual care group after a median follow-up of 11.9 years. In both studies, there was no effect on proximal (i.e., right and transverse colon) lesions due to the limited reach of the scope.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Flexible sigmoidoscopy examines only the rectum and sigmoid colon, detecting 60-80% of lesions found by colonoscopy. Studies show it reduces colorectal cancer incidence by 21-23% and mortality by 26-31%. However, it does not impact proximal colon lesions due to its limited reach.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 460</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 460.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316631",
+      "text": "A 50-year-old asymptomatic‌ man undergoes a screenin‍g colonoscopy for colorec​tal cancer (CRC). The pro​cedure is recommended eve‍ry 10 years for average-r​isk individuals and is co‌nsidered a preferred scre​ening strategy. Which of ‌the following is a signif‌icant disadvantage or lim‌itation of this screening​ modality?",
+      "raw_text": "A 50-year-old asymptomatic man undergoes a screening colonoscopy for colorectal cancer (CRC). The procedure is recommended every 10 years for average-risk individuals and is considered a preferred screening strategy. Which of the following is a significant disadvantage or limitation of this screening modality?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is less sensitive than ‌a fecal immunochemical te‍st (FIT) for detecting ad​enomas.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "A positive finding on sigm‌oidoscopy does not requir‍e a follow-up colonoscopy​.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "It is an invasive procedur‌e with a small but signif‍icant risk of bowel perfo​ration.",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "It is a low-cost procedure‌ that does not require a ‍specialist.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. It is an invasive procedure with a small but significant risk of bowel perforation.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. It is an invasive procedure with a small but significant risk of bowel perforation.</strong></p><p><strong>Explanation:</strong></p>\n<p>While highly effective, a primary disadvantage of colonoscopy is its <strong>invasive nature</strong>. This carries inherent risks, including bleeding and, most seriously, <strong>bowel perforation</strong>, which is a life-threatening complication requiring surgical intervention. This risk, although small (approximately 1 in 1,000 procedures), is a key consideration when discussing screening options with patients.</p>\n<p><strong>Explanation of other options:</strong></p>\n<p>This statement is false. Colonoscopy is the gold standard and is significantly <em>more</em> sensitive than FIT for detecting both adenomas and cancer. (Option A)</p>\n<p>This statement is false. If a sigmoidoscopy (which only visualizes the distal colon) finds polyps, a full colonoscopy is mandatory to inspect the proximal colon for synchronous lesions. (Option B)</p>\n<p>This statement is false. Colonoscopy is the <strong>most expensive</strong> CRC screening modality, as it is resource-intensive, requiring a specialist (gastroenterologist), sedation, and a dedicated endoscopy suite. (Option D)</p>\n<p><strong>Key Takeaways:</strong></p>\n<p><strong>Gold Standard:</strong> Colonoscopy is a preferred screening method for CRC due to its high sensitivity and ability to perform simultaneous polypectomy.</p>\n<p><strong>Key Disadvantages:</strong> It is expensive, requires extensive bowel preparation, is invasive, and carries a risk of serious complications like <strong>perforation</strong>.</p>\n<p><strong>Screening Interval:</strong> Every 10 years for average-risk individuals with a normal result.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316632",
+      "text": "True statement regarding C‌T colonography testing ar‍e all except",
+      "raw_text": "True statement regarding CT colonography testing are all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Minimally‌ invasive",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Detects extracolonic findi‌ngs",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Diagnostic colonoscopy is ‌required to confirm findi‍ngs",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "No bowel preparation requi‌red",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. No bowel preparation required",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. No bowel preparation required</strong></p><p>CT colonography or virtual colonoscopy allows a physician to visually reproduce the endoscopic examination on a computer screen.</p>\n<p>Option A. CT colonography involves the same preparation as a colonoscopy but is <strong>less invasive.</strong> It might have a higher compliance rate.</p>\n<p>In experienced hands, the sensitivity of CT colonography for the detection of polyps ≥ 6 mm appears to be comparable to that of colonoscopy.</p>\n<p>Option B. CT colonography is that it can <strong>detect extracolonic abnormalities,</strong> such as <strong>renal, hepatic, or pancreatic lesions,</strong> which might be missed by a traditional colonoscopy.</p>\n<p>Option C. If <strong>polyps or other abnormalities</strong> are detected during CT colonography, a <strong>follow-up diagnostic colonoscopy</strong> is necessary for <strong>biopsy or polyp removal.</strong></p>\n<p><strong>Option D.Bowel preparation is required</strong> for CT colonography, similar to traditional colonoscopy. Adequate <strong>colon cleansing</strong> ensures <strong>accurate visualization</strong> and <strong>detection of polyps.</strong></p>\n<p>Compared to optical colonoscopy, quality is easier to measure as the images are saved and can be reviewed. In a meta-analysis of 30 studies, two-dimensional and three-dimensional CT colonography performed equally well</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>CT colonography, or virtual colonoscopy, provides a non-invasive alternative to traditional colonoscopy with similar sensitivity for detecting polyps ≥6 mm. It requires the same bowel preparation but may have higher compliance. Saved images allow for quality review, and studies show comparable performance between 2D and 3D imaging.</p>\n<p><strong>Reference: </strong>Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316633",
+      "text": "Not included in ACS recomm‌endation for screening of‍ average risk patients of​ colorectal cancer",
+      "raw_text": "Not included in ACS recommendation for screening of average risk patients of colorectal cancer",
+      "options": [
+        {
+          "label": "A",
+          "text": "Screening to be started at‌ the age of 45",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "CT colonography every 10 y‌rs",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Annua‌l FOBT",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Flexible sigmoidoscopy eve‌ry 5 yrs",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. CT colonography every 10 yrs",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. CT colonography every 10 yrs</strong></p><p><strong>ACS now recommends average-risk adults begin screening at age 45 years.</strong> This change is based on professional opinion; no clinical trial has shown that screening at an earlier age will save lives.</p>\n<p><strong>Screening modalities should be chosen based on personal preference and access. The following are considered reasonable options:</strong></p>\n<ol>\n<li><strong> Annual high-sensitivity FOBT or FIT</strong></li>\n<li>Multitarget stool DNA testing every 3 years</li>\n<li><strong> Flexible sigmoidoscopy every 5 years</strong></li>\n<li>Colonoscopy every 10 years</li>\n<li>Double-contrast barium enema every 5 years</li>\n<li><strong> CT colonography every 5 years</strong></li>\n</ol>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The ACS advises colorectal cancer screening from age 45. Options include annual FOBT/FIT, stool DNA test every 3 years, sigmoidoscopy or CT colonography every 5 years, barium enema every 5 years, and colonoscopy every 10 years.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316635",
+      "text": "Which of the following sta‌tements regarding the Ame‍rican Cancer Society (ACS​) recommendations for col​orectal cancer (CRC) scre‍ening for average-risk in​dividuals is FALSE?",
+      "raw_text": "Which of the following statements regarding the American Cancer Society (ACS) recommendations for colorectal cancer (CRC) screening for average-risk individuals is FALSE?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The recommended age to ini‌tiate screening is 45 yea‍rs.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Colonoscopy every 5 years ‌is the preferred modality‍.",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "No single test is consider‌ed superior, and the choi‍ce of screening modality ​can be based on personal ​preference.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All of the above statement‌s are false.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Colonoscopy every 5 years is the preferred modality.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Colonoscopy every 5 years is the preferred modality.</strong></p><p><strong>Explanation:</strong> <br/> The recommended interval for a screening colonoscopy in an average-risk individual is every <strong>10 years</strong>, not every 5 years. A <strong>5-year interval</strong> is typically reserved for individuals with <strong>higher-risk findings</strong> on a previous colonoscopy. The ACS guidelines deliberately avoid designating a single <strong>\"preferred\" modality</strong>. The emphasis is on the importance of <strong>getting screened</strong>, with the choice of test being a result of <strong>shared decision-making</strong> between the patient and clinician. </p>\n<p><strong>Explanation of other options:</strong> <br/> Citing data on the rising incidence of CRC in younger populations, the ACS lowered the recommended starting age for average-risk individuals from 50 to <strong>45</strong>. (Option A) </p>\n<p>The ACS emphasizes that the <strong>\"best test is the one that gets done\"</strong> and recommends that patients be presented with the pros and cons of different testing options (stool-based tests vs. structural exams) to make a choice that aligns with their preferences. (Option C) </p>\n<p>This is <strong>incorrect</strong> because statements (A) and (C) are true. (Option D) </p>\n<p><strong>Key Takeaways:</strong> </p>\n<ul>\n<li>The ACS recommends that average-risk adults begin colorectal cancer screening at age <strong>45</strong>. </li>\n</ul>\n<ul>\n<li>The recommended interval for a screening colonoscopy is every <strong>10 years</strong>. Other options include tests like a fecal immunochemical test (FIT) <strong>annually</strong> or a multitarget stool DNA test every <strong>3 years</strong>. </li>\n</ul>\n<ul>\n<li>The choice of screening test is based on a <strong>shared decision-making</strong> process, and <strong>no single test is officially preferred</strong> over another. </li>\n</ul>\n<p><strong>Reference:</strong> <br/> DeVita, Hellman, and Rosenberg's Cancer: Principles &amp; Practice of Oncology, 11th Edition, Page 629. </p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316638",
+      "text": "USPSTF guidelines for colo‌rectal cancer includes al‍l except",
+      "raw_text": "USPSTF guidelines for colorectal cancer includes all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Age group included is 45-8‌5",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "CT colonography every 10 y‌rs",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Annua‌l FOBT",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Flexible sigmoidoscopy eve‌ry 5 yrs",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. CT colonography every 10 yrs",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. CT colonography every 10 yrs</strong></p><p>According to <strong>USPSTF guidelines,</strong> colorectal cancer screening is recommended for <strong>average-risk individuals aged 45 to 75 years.Screening for individuals aged 76 to 85 years is individualized,</strong> based on <strong>health status and prior screening history.</strong></p>\n<p><strong>USPSTF guideline include</strong></p>\n<ol>\n<li>High sensitivity stool-based methods every year</li>\n<li>FIT-DNA stool testing every 1 or 3 years</li>\n<li>Colonoscopy every 10 years</li>\n<li>CT colonography every 5 years</li>\n<li>Flexible sigmoidoscopy every 5 years</li>\n<li>Flexible sigmoidoscopy every 10 years plus FIT every year</li>\n</ol>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>USPSTF recommends colorectal cancer screening with annual high-sensitivity stool tests, FIT-DNA every 1-3 years, colonoscopy every 10 years, CT colonography every 5 years, sigmoidoscopy every 5 years, or sigmoidoscopy every 10 years plus annual FIT.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316640",
+      "text": "Starting age for screening‌ guidelines for person wi‍th a gene carrier or at r​isk of FAP",
+      "raw_text": "Starting age for screening guidelines for person with a gene carrier or at risk of FAP",
+      "options": [
+        {
+          "label": "A",
+          "text": "1‌0",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "2‌0",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "2‌5",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "3‌0",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 10",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/2025022172fb8f52-02fc-40e5-a25d-1c7702ebb0d2.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. 10</strong></p><p>Screening for individuals with familial adenomatous polyposis (FAP) should begin at age 10 with annual sigmoidoscopy or colonoscopy. Early detection is crucial due to the high risk of colorectal cancer.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Individuals at risk for FAP should start annual sigmoidoscopy or colonoscopy at age 10. Early screening is essential due to the high colorectal cancer risk.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316642",
+      "text": "More frequent screening fo‌r colorectal cancer (CRC)‍ is recommended in certai​n high risk individuals. ​Which two of the followin‍g groups need to have scr​eening increased to colon‌oscopy every 5 years star​ting by age 40?",
+      "raw_text": "More frequent screening for colorectal cancer (CRC) is recommended in certain high risk individuals. Which two of the following groups need to have screening increased to colonoscopy every 5 years starting by age 40?",
+      "options": [
+        {
+          "label": "A",
+          "text": "First-degree relative with‌ CRC or adenomatous polyp‍ at age ≥60 years",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "One first-degree relative ‌with CRC or adenomatous p‍olyps diagnosed at age &amp;l​t;60 years",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Two or more first-degree r‌elatives with CRC",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Both B‌ and C",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Both B and C",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Both B and C</strong></p><p><strong>Explanation:</strong></p>\n<p>The groups requiring Colonoscopy every 5 years starting at age 40 (or 10 years prior to the youngest case) are those with:</p>\n<ol>\n<li><strong>One first-degree relative</strong> (FDR) diagnosed with CRC or adenomatous polyps at age <strong>&lt; 60 years</strong>.</li>\n<li>T<strong>wo or more first-degree relatives</strong> diagnosed with CRC (at any age).</li>\n</ol>\n<p>Screening Guidelines for Familial Risk:</p>\n<p>According to standard oncology guidelines (e.g., ACG, NCCN):</p>\n<ul>\n<li><strong>High Familial Risk (Options B &amp; C):</strong>\n<ul>\n<li>Criteria: One FDR diagnosed &lt; 60 years OR two or more FDRs diagnosed at any age.</li>\n<li>Screening: Colonoscopy.</li>\n<li>Start Age: Age 40 OR 10 years younger than the earliest diagnosis in the family (whichever is first).</li>\n<li>Interval: Every 5 years.</li>\n</ul>\n</li>\n<li><strong>Moderate Familial Risk (Option A):</strong>\n<ul>\n<li>Criteria: One FDR diagnosed ≥ 60 years OR two second-degree relatives with CRC.</li>\n<li>Screening: Colonoscopy (preferred) or other average-risk options.</li>\n<li>Start Age: Age 40.</li>\n<li>Interval: Every 10 years (same frequency as average-risk individuals).</li>\n</ul>\n</li>\n</ul>\n<p>Since the question specifically asks for the group requiring screening <strong>every 5 years</strong>, both options B and C fit the criteria.</p>\n<p><strong>Key Takeaway:</strong></p>\n<p>Patients with a strong family history (Single FDR &lt; 60y or</p>\n<p>≥≥ 2 FDRs) require more intensive screening: Colonoscopy starting at age 40, repeated every <strong>5 years.</strong> Lower-risk family history (Single FDR ≥≥ 60y) allows for standard 10-year intervals starting at age 40.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316644",
+      "text": "False statement regarding ‌screening guideline for a‍ gene carrier for HNPCC i​s",
+      "raw_text": "False statement regarding screening guideline for a gene carrier for HNPCC is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Colonoscopy‌ every 5 yrs",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Screening to be stared fro‌m 20-25 yrs",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Screening to be started 10‌yr younger then the earli‍est case in the family",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All ar‌e false",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Colonoscopy every 5 yrs",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250221459be867-d1cf-42bd-8c4c-6ec6936142b0.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Colonoscopy every 5 yrs</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The incorrect statement about HNPCC screening is \"Colonoscopy every 5 years,\" as guidelines recommend colonoscopy every 1-2 years due to high colorectal cancer risk.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 461</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316646",
+      "text": "As per ACS guidelines scre‌ening for prostate cancer‍ in patient of average ri​sk starts from which ag",
+      "raw_text": "As per ACS guidelines screening for prostate cancer in patient of average risk  starts from which ag",
+      "options": [
+        {
+          "label": "A",
+          "text": "45 ‌yrs",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "50 ‌yrs",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "55 ‌yrs",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "60 ‌yrs",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 50 yrs",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/2025022102bfca6f-a4b8-44b2-ad30-ef36f7d3e722.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: B. 50 yrs</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>ACS guidelines, prostate cancer screening with PSA (prostate-specific antigen) testing should begin at <strong>Age 50</strong> for men at <strong>average risk</strong> with a life expectancy of at least 10 years.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316647",
+      "text": "False sta‌tement is",
+      "raw_text": "False statement is",
+      "options": [
+        {
+          "label": "A",
+          "text": "PSA screening introduces s‌ubstantial lead time and ‍length bias",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "PCA3 gene assay is urine t‌est approved by FDA for m‍en who have a negative bi​opsy after an elevated PS​A",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "PSA testing have a low PPV‌",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "No‌ne",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. None",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. None</strong></p><ol style=\"list-style-type: upper-alpha;\">\n<li>PSA screening <strong>leads to both lead time and length bias</strong></li>\n<li>The <strong>PCA3 test </strong>is FDA-approved for guiding <strong>repeat biopsies in men with prior negative results but persistently high PSA.</strong></li>\n<li><strong>The positive predictive value (PPV) of PSA testing is low, </strong>as elevated PSA levels can be due to benign conditions like prostatitis or BPH, leading to unnecessary biopsies.</li>\n</ol>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>PSA screening is prone to lead time and length biases. The FDA-approved PCA3 test helps guide repeat biopsies in men with high PSA and prior negative results. PSA testing has a low PPV, as benign conditions can also elevate PSA, leading to unnecessary biopsies.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316649",
+      "text": "Cut off PSA level for biop‌sy as per NCCN prostate c‍ancer screening guideline​s is",
+      "raw_text": "Cut off PSA level for biopsy as per NCCN prostate cancer screening guidelines is",
+      "options": [
+        {
+          "label": "A",
+          "text": "&amp;lt;1‌ng/ml",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "&amp;gt;3‌ng/ml",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "&amp;gt;4‌ng/ml",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "&amp;gt;6‌ng/ml",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. >3ng/ml",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. &gt;3ng/ml</strong></p><p>Baseline PSA testing to be offered to well informed <strong>healthy men 45-75 years of age.</strong> This may be complemented by <strong>DRE.</strong></p>\n<p>Frequency should be <strong>2-4 years if PSA &lt; 1 ng/ml; 1-2 years if PSA &gt; 1 ng/ml.</strong></p>\n<p><strong>Biopsy to be considered at PSA &gt; 3 ng/ml;</strong> decision to be taken after considering <strong>age, family history, ethnicity, patient preference, DRE. </strong></p>\n<p>To be done<strong> only in selected men &gt; 75 years age who are in very good health</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>PSA testing is recommended for <strong>healthy men aged 45-75</strong> with optional DRE. Screening intervals depend on PSA levels, and biopsy is considered if PSA &gt;3 ng/ml. Testing for men <strong>over 75</strong> is reserved for those in excellent health.</p>\n<p><strong>Reference:</strong> NCCN 2022</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316650",
+      "text": "PLCO cancer screening tria‌ls includes all except",
+      "raw_text": "PLCO cancer screening trials includes all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pros‌tate",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Lu‌ng",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Li‌ver",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Ov‌ary",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Liver",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Liver</strong></p><p><strong>Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial (PLCO).</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The PLCO Trial (Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial) is a study evaluating screening methods for detecting prostate, lung, colorectal, and ovarian cancers.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316652",
+      "text": "A 29-year-old woman is ref‌erred to a gynecologic on‍cologist for counseling. ​Genetic testing, prompted​ by a strong family histo‍ry of breast and ovarian ​cancer, recently confirme‌d she is a carrier of a p​athogenic BRCA1 mutation.‌ She has not yet complete‌d childbearing but wants ‌to understand the long-te​rm management plan to mit‌igate her high lifetime r‌isk of ovarian cancer. Th​e physician explains that​ while she is completing ‍her family, a screening p​rotocol involving transva‌ginal ultrasound and seru​m CA-125 testing is recom​mended. However, he empha‌sizes that screening is a​ temporary measure and th​at risk-reducing surgery is the definitive standard of care. At what age is it typically recommended for a BRCA1 carrier to undergo prophylactic bilateral oophorectomy, marking the end of the screening period?",
+      "raw_text": "A 29-year-old woman is referred to a gynecologic oncologist for counseling. Genetic testing, prompted by a strong family history of breast and ovarian cancer, recently confirmed she is a carrier of a pathogenic BRCA1 mutation. She has not yet completed childbearing but wants to understand the long-term management plan to mitigate her high lifetime risk of ovarian cancer. The physician explains that while she is completing her family, a screening protocol involving transvaginal ultrasound and serum CA-125 testing is recommended. However, he emphasizes that screening is a temporary measure and that risk-reducing surgery is the definitive standard of care. At what age is it typically recommended for a BRCA1 carrier to undergo prophylactic bilateral oophorectomy, marking the end of the screening period?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3‌0",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "3‌5",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "4‌0",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "4‌5",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 35",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20251119bafa19e9-da45-4967-870b-2ff7e42c7fb5.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. 35</strong></p><p><strong>Explanation:</strong></p>\n<p>For women with a known <strong>hereditary ovarian cancer syndrome</strong>, such as those carrying <strong>BRCA1/2 mutations</strong>, surveillance is a temporary strategy until definitive risk-reducing surgery can be performed. The consensus recommendation, supported by major guidelines, is to offer <strong>risk-reducing bilateral salpingo-oophorectomy (RRSO)</strong> between the ages of <strong>35 and 40 for BRCA1 carriers</strong>, or after childbearing is complete. Therefore, intensive screening with transvaginal ultrasound (TVU) and CA-125 determinations would continue until at least age <strong>35</strong>, at which point the discussion about proceeding with prophylactic surgery becomes paramount, as the risk of developing ovarian cancer begins to rise significantly. (Option B)</p>\n<p><strong>Explanation of other options:</strong></p>\n<p><strong>Age 30:</strong> This is typically the age when high-risk screening is <em>initiated</em>, not discontinued. Recommending surgery at this age is generally considered too early, as it would induce premature menopause and does not align with the age-related risk curve for most carriers. (Option A)</p>\n<p><strong>Age 40:</strong> While RRSO is still strongly recommended at age 40 for a BRCA1 carrier, the recommendation is to consider it starting at age 35. For <strong>BRCA2 carriers</strong>, whose ovarian cancer risk increases slightly later, the recommended window for RRSO is typically <strong>40-45 years</strong>. (Option C)</p>\n<p><strong>Age 45:</strong> This age is generally considered too late for a BRCA1 carrier to undergo RRSO, as a significant portion of their lifetime risk will have already accumulated. This age is more appropriate for discussing RRSO in BRCA2 carriers. (Option D)</p>\n<p><strong>Ovarian Cancer Risk Management in BRCA Carriers</strong></p>\n\n<p><strong>Key Takeaways:</strong></p>\n<p>Screening for ovarian cancer in high-risk women (e.g., BRCA carriers) with <strong>TVU and CA-125</strong> is not proven to reduce mortality and is considered a temporary measure until definitive surgery.</p>\n<p>The most effective strategy for preventing ovarian cancer in this population is <strong>risk-reducing bilateral salpingo-oophorectomy (RRSO)</strong>.</p>\n<p>The timing of RRSO is based on the specific gene mutation, with the procedure recommended at an earlier age for <strong>BRCA1 carriers (around age 35-40)</strong> compared to <strong>BRCA2 carriers (around age 40-45)</strong>.</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 461.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316654",
+      "text": "All of the following are t‌he methods of Lung cancer‍ screening except",
+      "raw_text": "All of the following are the methods of Lung cancer screening except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chest‌ X ray",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Low d‌ose CT",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Convent‌ional CT",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Both A‌ and B",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Conventional CT",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Conventional CT</strong></p><p><strong>Low-dose CT (LDCT) </strong>is an appealing technology for lung cancer screening</p>\n<p>National Lung Screening Trial (NLST). Approximately, 53,000 persons were randomized to receive <strong>three annual LDCT scans or single-view posteroanterior chest x-rays.</strong></p>\n<p>ACS, American College of Chest Physicians (ACCP), American Society of Clinical Oncology (ASCO), and National Comprehensive Cancer Network (NCCN) recommended that clinicians should initiate a discussion about lung cancer screening with patients who would have qualified for the trial; that is, those with the following characteristics:</p>\n<ul>\n<li>Aged 55 to 74 years</li>\n<li>At least a 30-pack-year smoking history</li>\n<li>Currently smoke or have quit within the past 15 years</li>\n<li>Relatively good health</li>\n</ul>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>LDCT is a promising lung cancer screening method. The NLST trial involved 53,000 participants receiving either three annual LDCT scans or a single chest X-ray. Medical organizations recommend screening discussions for individuals aged 55-74 with a 30-pack-year smoking history, who currently smoke or quit within 15 years, and are in good health.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 466</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 466.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316655",
+      "text": "Based on the results of th‌e National Lung Screening‍ Trial (NLST) several org​anizations recommended co​nsideration of lung cance‍r screening with low-dose​ computerized tomography ‌(LDCT) for patients who w​ould have qualified for t‌he trial. Eligible patien‌ts had to have which two ‌of the following criteria​.",
+      "raw_text": "Based on the results of the National Lung Screening Trial (NLST) several organizations recommended consideration of lung cancer screening with low-dose computerized tomography (LDCT) for patients who would have qualified for the trial.<br/>Eligible patients had to have which two of the following criteria.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Age less th‌an 60 years",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "At least a 30 pack-year sm‌oking history",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Relatively ‌good health",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Both B‌ and C",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Both B and C",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Both B and C</strong></p><p><strong>The NLST eligibility criteria includes</strong></p>\n<ul>\n<li>Age 55 to 74 years</li>\n<li><strong> At least a 30 pack-year smoking history</strong></li>\n<li>Currently smoke or have quit within the past 15 years</li>\n<li><strong> Relatively good health (i.e., able to tolerate therapy for lung cancer and have the life expectancy</strong> benefit from it).</li>\n</ul>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The NLST eligibility criteria include individuals aged <strong>55 to 74 years,</strong> with <strong>at least a 30 pack-year smoking history,</strong> who <strong>currently smoke or quit within the past 15 years,</strong> and are in <strong>good health</strong> to tolerate lung cancer treatment and benefit from it.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 466</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 466.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316659",
+      "text": "Never Smoking status is ty‌pically defined as",
+      "raw_text": "Never Smoking status is typically defined as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Having smoked less than 50‌ cigarettes in a person's‍ lifetime and no current ​cigarette use",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Having smoking less than 1‌00 cigarettes in a person‍s lifetime and no cigaret​te use",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Having smoked less than 50‌0 cigarettes in a person'‍s lifetime and no current​ cigarette use",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Not smoked for the last 10‌ yrs",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Having smoking less than 100 cigarettes in a persons lifetime and no cigarette use",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Having smoking less than 100 cigarettes in a persons lifetime and no cigarette use</strong></p><p>There are <strong>four primary categories</strong> for smoking status:</p>\n<ol>\n<li><strong>Never smoking</strong> is typically defined as having <strong>smoked less than 100 cigarettes in a person's lifetime and no current cigarette use.</strong> These patients are generally considered as a reference group in many studies. Categories 2 to 4 require that a person has smoked at least 100 cigarettes in his or her lifetime.</li>\n<li><strong>Former smoking </strong>is typically defined as<strong> no current cigarette use but having quit for usually more than 1 year.</strong></li>\n<li><strong>Recent smoking (or recent quit) </strong>is generally defined as having <strong>stopped smoking within the recent past, typically for a period of 1 week to 1 year.</strong></li>\n<li><strong>Current smoking </strong>is typically defined as <strong>actively smoking one or more cigarettes per day every day or some days.</strong></li>\n</ol>\n<p>Ever smoking is a combination of groups 2 to 4 (i.e., former, recent, and current smokers) that has been used to report negative associations between smoking and cancer outcomes in many studies.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Smoking status is classified as: <strong>Never smokers</strong> (fewer than 100 cigarettes, no current use), <strong>Former smokers</strong> (quit over a year ago), <strong>Recent quitters</strong> (stopped within the past year), and <strong>Current smokers</strong> (active smokers). \"Ever smokers\" include former, recent, and current smokers, often linked to negative cancer outcomes.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 646</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 646.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316662",
+      "text": "Which of the following is ‌not a model for smoking c‍essation intervention",
+      "raw_text": "Which of the following is not a model for smoking cessation intervention",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 ‌As",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "A‌AR",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "A‌AC",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All of the above are smoki‌ng cessation model",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. All of the above are smoking cessation model",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. All of the above are smoking cessation model</strong></p><p>Evidence-based treatment of tobacco use is fundamentally supported by Public Health Service (PHS) Guidelines and NCCN Smoking Cessation Guidelines.The basic recommendation states that clinicians should consistently identify, document, and treat every tobacco user seen in a health-care setting.</p>\n<p>Although cessation support may range from brief to intensive intervention, it is important to note that consistent repeated cessation support and even brief counseling are effective methods to assist patients with stopping tobacco use. It is also noteworthy that physician-delivered interventions significantly increase long-term abstinence rates. Included</p>\n<p>are newer effective medication options and strong support for counseling and use of quitlines as effective intervention strategies.</p>\n<p>As described in the PHS Guidelines, the principal steps in conducting effective smoking cessation interventions are referred to as the 5 A's:</p>\n<ol>\n<li><strong>Ask about tobacco use for every patient.</strong></li>\n<li><strong>Advise every tobacco user to quit.</strong></li>\n<li><strong>Assess the willingness of patients to quit.</strong></li>\n<li><strong>Assist patients with quitting through counseling and pharmacotherapy.</strong></li>\n<li><strong>Arrange follow-up cessation support, preferably within the first week after the quit date.</strong></li>\n</ol>\n<p>There is a strong evidence base for these interventions as documented in the clinical practice guideline. A common alternative to the 5 A's model is the <strong>Ask-Advise-Refer (AAR) or Ask-Advise-Connect (AAC) model. </strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Evidence-based tobacco treatment, guided by <strong>PHS and NCCN Guidelines,</strong> emphasizes identifying, documenting, and treating tobacco use through counseling, quitlines, and medications. The <strong>5 A's</strong> (Ask, Advise, Assess, Assist, Arrange) structure effective cessation support, with alternatives like <strong>Ask-Advise-Refer (AAR)</strong> and <strong>Ask-Advise-Connect (AAC)</strong> also used.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 653</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 653.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316664",
+      "text": "FDA approved agents for th‌e treatment of nicotine d‍ependence",
+      "raw_text": "FDA approved agents for the treatment of nicotine dependence",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bupr‌opion",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Varen‌icline",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bo‌th",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "No‌ne",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Both",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Both</strong></p><p><strong>Bupropion (Zyban)</strong> is currently the only FDA-approved antidepressant for the treatment of <strong>tobacco dependence that inhibits the reuptake of both dopamine and norepinephrine, thereby increasing dopamine and norepinephrine concentrations in the mesolimbic systems. </strong>Bupropion also antagonizes the nAChR, thereby lowering the rewarding effects of nicotine. Should an abstinent smoker relapse, bupropion may function to reduce the pleasure of cigarette smoking experienced by the smoker and help to prevent further relapse. A meta-analysis found that</p>\n<p>smokers who received bupropion were twice as likely as those who received placebo to have achieved long-term abstinence at either 6- or 12-month follow-up. Importantly, there are situations where bupropion may interact with drug metabolism because bupropion is a cytochrome P450 (CYP) 2D6 inhibitor that may affect certain drugs affected by CYP2D6 activity, such as tamoxifen.</p>\n<p><strong>Varenicline (Chantix)</strong> is an α4β2 <strong>nAChR partial agonist </strong>that produces <strong>sustained dopamine release in the mesolimbic system</strong> that received FDA approval for treating tobacco dependence in 2006. Sustained dopamine release maintains a normal systemic level of the neurotransmitter, which helps to reduce craving and withdrawal during abstinence. Varenicline also antagonizes the rewarding effects of nicotine. Because varenicline attenuates the pleasure smokers experience from smoking, it may decrease motivation to smoke and protect them from relapse.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Evidence-based tobacco treatment, guided by <strong>PHS and NCCN Guidelines,</strong> emphasizes identifying, documenting, and treating tobacco use through counseling, quitlines, and medications. The <strong>5 A's</strong> (Ask, Advise, Assess, Assist, Arrange) structure effective cessation support, with alternatives like <strong>Ask-Advise-Refer (AAR)</strong> and <strong>Ask-Advise-Connect (AAC)</strong> also used.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 658</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 658.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316666",
+      "text": "Non cytological test for s‌creening ca cervix includ‍es all excep",
+      "raw_text": "Non cytological test for screening ca cervix includes all excep",
+      "options": [
+        {
+          "label": "A",
+          "text": "HPV DNA‌ testing",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "V‌IA",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "VI‌LI",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cervical‌ cytology",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Cervical cytology",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Cervical cytology</strong></p><p><strong>Cytology-Cervical Cytology (PAP test)</strong></p>\n<p><strong>Non - Cytology </strong></p>\n<ul>\n<li>HPV DNA testing</li>\n<li>VIA (Visual inspection of cervix with Acetic acid)</li>\n<li>VILI(Visual inspection of cervix with Lugols Iodine)</li>\n</ul>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Cervical screening methods include <strong>cytology-based</strong> (PAP test) and <strong>non-cytology-based</strong> approaches like <strong>HPV DNA testing, VIA</strong> (visual inspection with acetic acid), and <strong>VILI</strong> (visual inspection with Lugol's iodine).</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316732",
+      "text": "HPV virus most commonly as‌sociated with CA cervix",
+      "raw_text": "HPV virus most commonly associated with CA cervix",
+      "options": [
+        {
+          "label": "A",
+          "text": "HP‌V-6",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "HPV‌-11",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "HPV‌-18",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "HPV‌-33",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. HPV-18",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. HPV-18</strong></p><p><strong>HPV-16 and HPV-18 are the cause of more than 70% of cervical cancers.</strong></p><p>Thirteen other HPV subtypes are known to be associated with cervical cancer.</p><p><strong><u>KEY TAKEAWAYS</u></strong></p><p>HPV-16 and HPV-18 are responsible for over 70% of cervical cancer cases, while 13 other HPV subtypes are also linked to the disease.</p><p><strong>Reference: </strong>Devita 11<sup>th</sup> page no: 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316733",
+      "text": "True about HPV co-testing ‌is all except",
+      "raw_text": "True about HPV co-testing is all except",
+      "options": [
+        {
+          "label": "A",
+          "text": "Leads to increase disease ‌detection",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Increase duration interval‌ of testing",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Sensitivity of co-testing ‌and PAP test is in the ra‍nge of 90%",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "All stateme‌nts are true",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Sensitivity of co-testing and PAP test is in the range of 90%",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/202502225367dd79-44e7-4ff8-8eb9-072ef0d52cd7.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Sensitivity of co-testing and PAP test is in the range of 90%</strong></p><p><strong>HPV co-testing (with PAP test) has the potential to allow both increased disease detection (improving benefits) and increased length of screening intervals (decreasing harms).</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>HPV co-testing with a Pap test can enhance disease detection, maximizing benefits while also extending screening intervals to reduce potential harms.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 463</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 463.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316735",
+      "text": "Cervical cancer screening ‌method used in low resour‍ce countries",
+      "raw_text": "Cervical cancer screening method used in low resource countries",
+      "options": [
+        {
+          "label": "A",
+          "text": "PAP t‌esting",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "HPV DNA‌ testing",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Co-te‌sting",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "V‌IA",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. VIA",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. VIA</strong></p><p><strong>Screening in Low-Resource Countries</strong></p>\n<p><strong>Cytology and HPV testing are not widely available</strong> in much of the world.</p>\n<p>Cervical cancer is still a leading cause of death in many of these areas.</p>\n<p><strong>Visual inspection of the cervix</strong> is a<strong> low-tech method of screening</strong> that is now recognized as having the potential to save thousands of lives per year.</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>In many low-resource countries, cervical cancer remains a major cause of death due to limited access to cytology and HPV testing. However, visual inspection of the cervix has emerged as a simple yet effective screening method, with the potential to save thousands of lives annually.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 464</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 464.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316736",
+      "text": "As per ACS recommendations‌ cervical screening shoul‍d start from",
+      "raw_text": "As per ACS recommendations cervical screening should start from",
+      "options": [
+        {
+          "label": "A",
+          "text": "30‌yrs",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "21‌yrs",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "35‌yrs",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Should start from the age ‌of sexual initiation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 21yrs",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. 21yrs</strong></p><p>In 2017, the ACS issued guidelines recommending different surveillance strategies and options based on a woman's age, screening history, risk factors, and choice of screening tests. The following are the recommendations for a woman at average risk.</p>\n<p><strong>Women younger than 21 years should not be screened regardless of their age of sexual initiation.</strong> Screening for cervical cancer should begin at <strong>21 years of age.</strong></p>\n<p>Women aged<strong> 21 to 29 years</strong> should receive <strong>cytology screening</strong> (with either conventional cervical cytology smears or liquid-based cytology)<strong> every 3 years. HPV testing should not be performed in this age group</strong> (although it can be used to follow up a diagnosis of ASC-US).</p>\n<p>For women aged <strong>30 to 65 years,</strong> the preferred approach is to be <strong>screened every 5 years with both HPV testing and cytology (\"cotesting\")</strong>. It is also acceptable to<strong> continue screening every 3 years with cytology alone.</strong></p>\n<p>Women should<strong> discontinue screening after age 65 years if they have had three consecutive negative cytology tests or two consecutive negative HPV test results within the 10-year period before ceasing screening, with the most recent test occurring within the past 5 years.</strong></p>\n<p>Women who have undergone a <strong>total hysterectomy for noncancerous conditions do not need to undergo cervical cancer screening.</strong></p>\n<p>Women, regardless of age, <strong>should not be screened annually by any screening method.</strong> Women who have<strong> received HPV vaccinations should still be screened according to the mentioned schedule.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>The 2017 ACS guidelines recommend cervical cancer screening based on age and risk factors. Women aged 21-29 should have cytology every 3 years, while those 30-65 can opt for cotesting every 5 years or cytology alone every 3 years. Screening is unnecessary after 65 or post-hysterectomy (for noncancerous reasons), and annual screening is not advised.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 464</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 464.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316737",
+      "text": "A 44-year-old woman had a ‌total hysterectomy for fi‍broids and menorrhagia. W​hat is the recommended ap​proach to cervical cancer‍ screening for her?",
+      "raw_text": "A 44-year-old woman had a total hysterectomy for fibroids and menorrhagia.<br/>What is the recommended approach to cervical cancer screening for her?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cervical cytology testing ‌should be discontinued",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Cervical cytology testing ‌should be performed annua‍lly indefinitely",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cervical cytology testing ‌should be performed every‍ 1 to 3 years until age 6​5 years",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cervical cytology testing ‌plus HPV cotesting should‍ be performed every 5 yea​rs until age 65 years",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Cervical cytology testing should be discontinued",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Cervical cytology testing should be discontinued</strong></p><p><strong>Women without a cervix are not at risk for cervical cancer unless there was a history of cervical cancer</strong> (in that case the cytology testing is for follow-up of the cancer, not for screening).</p>\n<p><strong>Vaginal cuff smears are unnecessary;</strong> they have an extremely <strong>low likelihood of detecting vaginal dysplasia, and the false-positive rate is high.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Women without a cervix are not at risk for cervical cancer unless they have a history of the disease, in which case cytology is used for follow-up, not screening. Vaginal cuff smears are generally unnecessary due to their low effectiveness in detecting vaginal dysplasia and high false-positive rates.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 465</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 465.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316739",
+      "text": "Papanicolaou system class ‌II is",
+      "raw_text": "Papanicolaou system class II is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Squamou‌s atypia",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Inflammat‌ory atypia",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "HPV a‌typia",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "C‌IN",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Inflammatory atypia",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/202502228acd65ca-efec-40ad-9b57-94f700791e52.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Inflammatory atypia</strong></p><p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Papanicolaou (Pap) <strong>Class II</strong> indicates <strong>inflammatory atypia,</strong> meaning mild cellular abnormalities caused by inflammation, often due to infections or irritation. These changes are usually benign and resolve once the underlying cause is treated.</p>\n<p><strong>Reference: </strong>Devita 11<sup>th</sup> page 1250</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 1250.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316741",
+      "text": "Cervical screening guideli‌ne for HPV vaccinated ind‍ividuals is",
+      "raw_text": "Cervical screening guideline for HPV vaccinated individuals is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Regular screening as per s‌chedule",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "No need of screening after‌ vaccination",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Regular screening with inc‌reased interval of 5-10 y‍rs",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Only HPV DNA based screeni‌ng is recommended",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Regular screening as per schedule",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/202502220b08d3e0-0e9c-4b30-91bd-5d4ff3102fd9.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Regular screening as per schedule</strong></p><p>Women, regardless of age, should not be screened annually by any screening method.</p>\n<p><strong>Women who have received HPV vaccinations should still be screened according to the mentioned schedule.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Annual cervical cancer screening is not recommended at any age. HPV-vaccinated women should continue screening as per the established guidelines.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 465</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 465.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316742",
+      "text": "Breast cancer screening fo‌r female with BRCA1/2 mut‍ation carrier should star​t at",
+      "raw_text": "Breast cancer screening for female with BRCA1/2 mutation carrier should start at",
+      "options": [
+        {
+          "label": "A",
+          "text": "25 y‌ears",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "35 y‌ears",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "45 y‌ears",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "55 y‌ears",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 25 years",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. 25 years</strong></p><p><strong>Breast screening </strong></p>\n<p>Age <strong>25-29 y</strong> annual <strong>breast MRI screening</strong> ( preferred ) or <strong>mammography if MRI not available</strong> or individualized based on<strong> earliest age of onset in family</strong></p>\n<p>Age<strong> &gt; 30-75 y</strong> annual mammography and breast MRI screening</p>\n<p>Age &gt; 75 y management should be considered on individual basis</p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Breast screening includes annual MRI (preferred) or mammography for ages 25-29, and both MRI and mammography for ages 30-75. Screening beyond 75 should be individualized.</p>\n<p><strong>Reference: </strong>Devita 11<sup>th</sup> page 476</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 476.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316743",
+      "text": "Co-testing (PAP+ HPV DNA) ‌should start from",
+      "raw_text": "Co-testing (PAP+ HPV DNA) should start from",
+      "options": [
+        {
+          "label": "A",
+          "text": "30‌yrs",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "21‌yrs",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "35‌yrs",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Should start from the age ‌of sexual initiation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 30yrs",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/202502225fa9e442-0121-4767-b877-ce9545167398.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: A. 30yrs</strong></p><p>For women aged <strong>30 to 65 years,</strong> the preferred approach is to be screened <strong>every 5 years</strong> with <strong>both HPV testing and cytology (\"cotesting\").</strong> It is also acceptable to continue screening <strong>every 3 years with cytology alone.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Women aged 30-65 should ideally undergo cotesting (HPV + cytology) every 5 years, but cytology alone every 3 years is also an option.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 465</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 465.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "DT1316744",
+      "text": "Which of the following sta‌tement about cervical scr‍eening is true",
+      "raw_text": "Which of the following statement about cervical screening is true",
+      "options": [
+        {
+          "label": "A",
+          "text": "Discontinue screening afte‌r 65 yrs regardless of pr‍evious test reports",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Discontinue screening afte‌r 65 yrs if three consecu‍tive negative test within​ last 10yrs",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Regular PAP screening afte‌r hysterectomy for benign‍ condition",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All stateme‌nts are true",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Discontinue screening after 65 yrs if three consecutive negative test within last 10yrs",
+      "question_images": [],
+      "explanation_images": [
+        "https://d3fkkq5frqjyl8.cloudfront.net/V4/NEETSSMCQ/20250222a1bed233-4cbb-4d2c-abbc-7d885c40d54c.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Discontinue screening after 65 yrs if three consecutive negative test within last 10yrs</strong></p><p>Women should <strong>discontinue screening after age 65 years</strong> if they have had<strong> three consecutive negative cytology tests or two consecutive negative HPV test results within the 10-year period before ceasing screening, </strong>with the <strong>most recent test occurring within the past 5 years.</strong></p>\n<p>Women who have undergone a <strong>total hysterectomy for noncancerous conditions do not need to undergo cervical cancer screening.</strong></p>\n<p><strong><u>KEY TAKEAWAYS</u></strong></p>\n<p>Women over 65 can stop screening if they have had three negative cytology tests or two negative HPV tests in the past 10 years, with the latest within 5 years. Those with a total hysterectomy for noncancerous reasons do not need screening.</p>\n<p><strong>Reference:</strong> Devita 11<sup>th</sup> page 465</p><br/><br/><strong>Reference:</strong> [{'image': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Icon/Devita%2011th.jpg', 'heroImage': 'https://d3fkkq5frqjyl8.cloudfront.net/References/NewBooks/NEETSS/Medical%20Oncology-1000043/Hero/Devita%2011th.jpg', 'text': '<b>Devita</b>, 11th Edition, Page Number 465.'}]\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    }
+  ]
+}

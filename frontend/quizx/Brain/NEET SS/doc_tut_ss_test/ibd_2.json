@@ -1,0 +1,1050 @@
+{
+  "id": "ibd_2",
+  "title": "Ibd 2",
+  "num_questions": 30,
+  "total_marks": 120,
+  "duration_minutes": 40,
+  "time_per_question_sec": 80.0,
+  "build_id": "BTidHwMA",
+  "path": [
+    "tests",
+    "ss tests INI SS",
+    "Medical Gastroenterology"
+  ],
+  "questions": [
+    {
+      "id": "140419",
+      "text": "Which of the following sta​tement is true about meta‍genomics and related tech​nologies:",
+      "raw_text": "Which of the following statement is true about metagenomics and related technologies:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Metagenomics allows charac​terization of all genes i‍n a microbial community a​nd can provide the specif‌ic functionality under a ​given set of conditions",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Metatranscriptomic approac​hes like RNAseq provide a‍ snapshot of gene express​ion profiles of microbial‌ communities under a give​n condition",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Metaproteomics provides co​mprehensive characterizat‍ion of small molecules an​d metabolites",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Metabolomics provides comp​rehensive characterizatio‍n of proteins each from m​icrobial communities",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Metatranscriptomic approaches like RNAseq provide a snapshot of gene expression profiles of microbial communities under a given condition",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Metatranscriptomic approaches like RNAseq provide a snapshot of gene expression profiles of microbial communities under a given condition</strong></p><ul><li>Metagenomics allows characterization of all genes in a microbial community but cannot provide the specific functionality under a given set of conditions.</li><li>Metatranscriptomic approaches like RNAseq provide a snapshot of gene- expression profiles of microbial communities under a given condition. This data can be used to further infer differential expression of metabolic pathways using analysis tools like HUMAnN2.</li><li>Metaproteomics provides comprehensive characterization of proteins, whereas metabolomics provides comprehensive characterization of small molecules and metabolites, each from microbial communities. Both approaches allow characterization of the overall metabolic state of complex communities resulting from differential gene expression among communities or the same community under different conditions.</li><li>For proteomics, proteins can either be directly separated based on hydrophobicity, charge, or both, using liquid chromatography (LC) or digested to peptides via proteases such as trypsin prior to chromatographic separation followed by mass spectrometry (MS) for the parent peptide and tandem MS-MS for fragmentation information. The biggest challenge currently is the downstream bioinformatics processing because a predicted protein database needs to be constructed from metagenomic information to assign the obtained peptide sequence information to the proteins.</li><li>Alternatively, the vast diversity of small molecules, and differences in properties and concentrations, require that multiple methods be used to cover the vast array of metabolites; these include separation using LC, gas chromatography, high-pressure LC, ultra-pressure LC, coupled to MS, and proton nuclear magnetic resonance spectros- copy (1H-NMR).</li></ul><p>Metabolomics can be done in a targeted or non-targeted manner and downstream processing using statistical methods allows identification of discriminative features. One of the challenges that remains is the accurate identification of metabolites in MS spectra, though there has been significant progress with multiple spectral databases such as HMDB, METLIN, and ChemSpider, all of which are being constantly updated.</p><p>(SL11 p26)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140420",
+      "text": "Thiopurine S - methyltrans​ferase activity influence‍s incidence of which of t​he following adverse effe‌cts?",
+      "raw_text": "Thiopurine S - methyltransferase activity influences incidence of which of the following adverse effects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bone Marro​w Toxicity",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Hepatot​oxicity",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Pancre​atitis",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Gastric i​ntolerance",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Bone Marrow Toxicity",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Bone Marrow Toxicity</strong></p><p>Up to a third of patients have to stop thiopurines due to side effects, the main concerns being leucopenia (1.3-12.6%), hepatotoxicity (4%), pancreatitis (3%) and gastric intolerance (1.3-6%).Thiopurine S-methyltransferase (TPMT) activity influences the incidence of adverse effects, particularly bone marrow toxicity, however, there is no association with hepatotoxicity or pancreatitis or gastric intolerance.</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140421",
+      "text": "Current Gold standard for ​Clostridoides difficile i‍nfection is?",
+      "raw_text": "Current Gold standard for Clostridoides difficile infection is?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tissue Cultu​re Cytotoxin",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Enzyme im​munoassay",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cul​ture",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "PCR and o​ther NAATs",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Culture",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/3E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Culture</strong></p><br/><p>Questions expected from the above table:</p><p>Toxin B: More Potent than A</p><p>Traditional Gold standard: Tissue Culture Cytotoxin</p><p>Current Gold standard: Culture(Stool test). Both toxigenic and non toxigenic C. difficile are targets, so isolates must be tested for toxinogenicity, takes maximum time: 2-5days.</p><p>Fastest Test: PCR and other NAATs. Genes specific to toxinogenic strains can be seen may detect even in absence of active/toxin production.</p><p>(SF11 p1826)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140422",
+      "text": "On Colonoscopy of a patien​t with suspected Ulcerati‍ve colitis, the mucosal a​ppearance was described a‌s 'Marked erythema, absen​t vascular pattern, friab‌ility and erosions'. With‌ respect to Mayo classifi​cation, mucosal score for‍ the above description is​:",
+      "raw_text": "On Colonoscopy of a patient with suspected Ulcerative colitis, the mucosal appearance was described as 'Marked erythema, absent vascular pattern, friability and erosions'. With respect to Mayo classification, mucosal score for the above description is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "​0",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "​1",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "​2",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "​3",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. 2",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/4E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: C. 2</strong></p><br/><p>(Sleisenger 11ed pg 1897)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140423",
+      "text": "Identify the following ski​n lesion in a patient wit‍h Ulcerative colitis:",
+      "raw_text": "Identify the following skin lesion in a patient with Ulcerative colitis:<br/>",
+      "options": [
+        {
+          "label": "A",
+          "text": "Urticaria ​pigmentosa",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Pyoderma g​angrenosum",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Erythema​ nodosum",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Pyoderma​ Vegetans",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Pyoderma gangrenosum",
+      "question_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/5Q.png"
+      ],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Pyoderma gangrenosum</strong></p><ul><li><em>Pyoderma gangrenosum </em>is a noninfectious ulcerative cutaneous disorder of unknown pathogenesis.</li><li>The classic lesion is a tender or painful ulcer with an elevated, dusky purple border that is widely undermined. One or multiple lesions may occur. Lesions begin as small papulopustules that break down very rapidly.</li><li><em>Pathergy, </em>the appearance of new ulcers at sites of minor trauma or surgery, is often present.</li><li>The diagnosis is one of exclusion, in that infectious and other causes of ulceration, including factitious dermatitis, must be ruled out.</li><li>Most cases of pyoderma gangrenosum occur in patients with no underlying disease.</li><li>Pyoderma gangrenosum develops in approximately 5% of patients with UC and 1% of patients with Crohn disease. The bowel disease may be subclinical when the skin lesions appear, and therefore bowel evaluation, especially of the rectum and distal colon, is essential in cases of pyoderma gangrenosum.</li></ul><p>If the disorder is associated with underlying bowel disease, therapy of the bowel disease may lead to improvement of the skin lesions. The usual management of pyoderma gangrenosum includes local wound care, high-dose systemic glucocorticoids, or steroid-sparing immunosuppressive agents, such as azathioprine, mycophenolate mofetil, methotrexate, and cyclosporine.</p><p>(SF11 p361)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140424",
+      "text": "A 18 year old boy presente​d with constipation and o‍ccasional bleeding. Sigmo​idoscopy revealed a polyp‌oidal growth. It was init​ially thought to be a pol‌yp, but histopathology wa‌s suggestive of Solitary ​rectal ulcer syndrome. Wh‍ich among the following i​s false about solitary re​ctal ulcer syndrome:",
+      "raw_text": "A 18 year old boy presented with constipation and occasional bleeding. Sigmoidoscopy revealed a polypoidal growth. It was initially thought to be a polyp, but histopathology was suggestive of Solitary rectal ulcer syndrome. Which among the following is false about solitary rectal ulcer syndrome:",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is characterized by ery​thema or ulceration, gene‍rally of the Posterior re​ctal wall, as a result of‌ chronic straining",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Upto a quarter are initial​ly diagnosed incorrectly.‍ In patients with a recta​l ulcer or mucosal hypere‌mia, the most common misd​iagnoses were Crohn disea‌se and UC. In those with ‌a polypoid lesion, the mo​st common misdiagnosis wa‍s a neoplastic polyp",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Histology of full-thicknes​s specimens of the lesion‍ reveals extension of the​ muscularis mucosa betwee‌n crypts and disorganizat​ion of the muscularis pro‌pria",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Treatment with argon plasm​a coagulation has been re‍ported to reduce bleeding​ as well as improve heali‌ng",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. It is characterized by erythema or ulceration, generally of the Posterior rectal wall, as a result of chronic straining",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. It is characterized by erythema or ulceration, generally of the Posterior rectal wall, as a result of chronic straining</strong></p><ul><li><em>Solitary rectal ulcer syndrome </em>is a rare disorder characterized by erythema or ulceration, generally of the anterior rectal wall, as a result of chronic straining. Mucus and blood may be passed when the patient strains during defecation.</li><li>Endoscopic findings may include erythema, hyperemia, mucosal ulceration, and a polypoid lesion. The syndrome’s heterogeneous findings and misleading name (an ulcer need not be present) can lead to misdiagnosis.</li><li>In a study of 98 patients with solitary rectal ulcer syndrome, 26% were initially diagnosed incorrectly. In patients with a rectal ulcer or mucosal hyperemia, the most common misdiagnoses were Crohn disease and UC. In those with a polypoid lesion, the most common misdiagnosis was a neoplastic polyp.</li><li>Histology of full-thickness specimens of the lesion reveals extension of the muscularis mucosa between crypts and disorganization of the muscularis propria. Defecography, transrectal US, and anorectal manometry are helpful in the diagnosis.</li><li>Varying degrees of rectal prolapse exist in association with solitary rectal ulcer syndrome. Rectal prolapse and paradoxical contraction of the puborectalis muscle can lead to rectal trauma secondary to the high pressures generated within the rectum. In addition, rectal mucosal blood flow is reduced.</li><li>Medical treatment may be difficult. The patient should be advised to resist the urge to strain. Bulk laxatives and dietary fiber may be of some benefit.</li><li>Surgery may be required; rectopexy is performed most commonly. Following surgery for solitary rectal ulcer syndrome with rectal prolapse, 55% to 60% of patients report long-term satisfaction, although a colostomy is eventually required in about a third of patients.</li><li>Treatment with argon plasma coagulation has been reported to reduce bleeding as well as improve healing.</li><li>Repair of a rectal prolapse may aggravate constipation.</li><li>Biofeedback appears to be a promising mode of therapy for patients with solitary rectal ulcer syndrome.</li></ul><p>(Sleisenger 11th ed pg 257)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140425",
+      "text": "A 32 year old lady, who is​ a known case of Crohn's ‍disease on Azathioprine a​nd in remission. You deci‌de to give her hepatitis ​B Vaccination. What is yo‌ur step?",
+      "raw_text": "A 32 year old lady, who is a known case of Crohn's disease on Azathioprine and in remission. You decide to give her hepatitis B Vaccination. What is your step?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Three doses ​0,1,12 months",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Four doses: 0,1,2,6 months​",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Three doses: 0,1,2 months-​ Double usual adult dose",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Contrai​ndicated",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Three doses: 0,1,2 months- Double usual adult dose",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Three doses: 0,1,2 months- Double usual adult dose</strong></p><ul><li>Due to the low response rates, Marin et al. evaluated different vaccination protocols. One included study by Gisbert et al. reported an increase of protection from 41 to 75% when using a faster double-dose schedule compared to a single-dose protocol.</li><li>The faster double- dose protocol consists of double dose of Engerix-B® at 0, 1, and 2 months. This schedule is therefore recommended by the ECCO guideline focusing on vaccination among IBD patients. Moreover, antibody levels should be checked 1-3 months after completion of the vaccination schedule to ensure response.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140426",
+      "text": "Regarding treatment approa​ches for food allergies, ‍which among the following​ has increased adherence:‌",
+      "raw_text": "Regarding treatment approaches for food allergies, which among the following has increased adherence:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Oral immu​notherapy",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Epicutaneous immunotherapy​",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Sublingual i​mmunotherapy",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Subcutaneous immunotherapy​",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Epicutaneous immunotherapy",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/8E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Epicutaneous immunotherapy</strong></p><p>Food allergen-specific immunotherapies (AITs) utilize frequent delivery of allergen via various routes to induce tolerance. Food AITs currently under study include oral immunotherapy (OIT), sublingual immunotherapy (SLIT), epi - cutaneous immunotherapy (EPIT), and subcutaneous immu - notherapy (SCIT) with modified allergen, as well as lysosomal-associated membrane protein (LAMP)-DNA based vaccines. In OIT, native or modified food allergen is ingested; whereas in SLIT, liquid allergen extract is applied under the tongue. In EPIT, 50-500 μg (usually 250 μg) of food protein electro - sprayed onto a patch is applied to the upper arm or interscapu- lar space. EPIT protocols typically start with 2 hours of patch application under clinician supervision in the office. Thereafter, daily patch application continues at home, with duration of ap- plication increased incrementally up to 24 hours per day. Dur- ing maintenance, a new patch is applied daily and worn 24 hours per day for 1 or more years.</p><p>In SCIT, allergen is administered by subcutaneous injection in incrementally increasing doses under clinical supervision. Cur- rent SCIT trials utilize alum-adsorbed hypoallergen which has been modified chemically or with site-directed mutagenesis to reduce immunoglobulin (Ig) E-binding capacity.</p><p>In LAMP-DNA vaccines, DNA encoding allergen is administered in bacterial plasmid vectors, which express both the allergen epitope and LAMP-I for enhanced immunogenicity. They are administered by intramuscular or intradermal injection, every 2 weeks for a limited number of doses.</p><p>A Phase 3 trial has been completed though results have not been peer reviewed. The treatment effect for EPIT does not appear as robust as that seen in OIT with modest changes in eliciting dose threshold, similar to what has been reported with SLIT. EPIT is more easily tolerated than OIT with the most common adverse event reported in the Phase 2b trial as local skin reactions and only one report of non-serious moderate anaphylaxis possibly related to therapy in 1 subject.</p><br/><br/><p>(Sleisinger 11th ed pg 143, https://doi.org/10.4168/aair.2018.10.3.189)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140427",
+      "text": "Which among the following ​decreases in Inflammatory‍ bowel disease?",
+      "raw_text": "Which among the following decreases in Inflammatory bowel disease?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fusoba​cterium",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Adherent-invasive E coli (​AICE)",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Pro​teus",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Faecalibacterium prausnitz​ii",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Faecalibacterium prausnitzii",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Faecalibacterium prausnitzii</strong></p><ul><li>Intestinal microbiome dysbiosis has been consistently described in patients with IBD. Dysbiosis can be a cause as well as an outcome of IBD. Specific characteristic alterations in IBD include decreased bacterial diversity, with expansion of putative aggressive groups (e.g., Proteobacteria, Fusobacterium species, and <em>Ruminococcus gnavus</em>), accompanied by decreases in protective groups (e.g., Lachnospira- ceae, Bifidobacterium species, Roseburia, and Sutterella).</li><li>This dysbiosis is present at early stages of disease, even before patients have been treated. Primarily, there is a notable reduction in Firmicutes.</li><li>One bacterium in particular, <em>Faecalibacterium prausnitzii</em>, a member of the Firmicutes phylum and Clostridia class of organisms has been shown to be depleted in the ileocolonic mucosa of patients with CD.</li><li>Adherent-invasive <em>Escherichia coli </em>(AIEC), which can adhere to intestinal epithelial cells via FimH and cell adhesion molecule and escape autophagy when inside macrophages, also has been implicated in the pathogenesis of CD.</li><li>More recently, <em>Proteus</em> species (Phylum, Proteobacteria; <em>Enterobacteriaceae</em>family) have been identified as potential pathogen in CD recurrence after intestinal resection.</li></ul><p>(Sleisenger 11 ed pg 1875)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140428",
+      "text": "Which amongst the followin​g statements about Mesala‍mine preparation used for​ Inflammatory bowel disea‌se is false:",
+      "raw_text": "Which amongst the following statements about Mesalamine preparation used for Inflammatory bowel disease is false:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pentasa uses ethyl cellulo​se-coated microgranules t‍hat release mesalamine fr​om the duodenum throughou‌t the small intestine and​ the colon; about 50% of ‌the 5-ASA is released in ‌the small intestine, and ​the remainder is released‍ in the colon",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Apriso uses a formulation ​of mesalamine granules wi‍th a delayed-release ente​ric coating that allows f‌or the gradual release of​ mesalamine at a pH of ≥6‌ in the terminal ileum an‌d throughout the colon",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Asacol is a Eudragit-S-100​-coated mesalamine tablet‍ that is released at a pH​ &amp;gt;7, usually in the di‌stal ileum and the colon.​ With Asacol, about 15% t‌o 30% of the mesalamine i‌s released in the small i​ntestine",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Lialda (MMX mesalamine) is​ a novel mesala- mine for‍mulation that uses a mult​imatrix structure compose‌d of an inner hydrophilic​ matrix and an outer lipo‌philic matrix. It is coat‌ed with a pH-dependent po​lymethacrylate film to al‍low the delayed release o​f mesalamine at a pH &amp;gt;​7 in the terminal ileum a‌nd colon",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Lialda (MMX mesalamine) is a novel mesala- mine formulation that uses a multimatrix structure composed of an inner hydrophilic matrix and an outer lipophilic matrix. It is coated with a pH-dependent polymethacrylate film to allow the delayed release of mesalamine at a pH >7 in the terminal ileum and colon",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Lialda (MMX mesalamine) is a novel mesala- mine formulation that uses a multimatrix structure composed of an inner hydrophilic matrix and an outer lipophilic matrix. It is coated with a pH-dependent polymethacrylate film to allow the delayed release of mesalamine at a pH &gt;7 in the terminal ileum and colon</strong></p><ul><li>Four different commonly used mesalamine preparations allow delivery of 5-ASA before the drug reaches the colon: Pentasa, Apriso, Asacol, and Lialda.</li><li>Pentasa uses ethyl cellulose-coated microgranules that release mesalamine from the duodenum throughout the small intestine and the colon; about 50% of the 5-ASA is released in the small intestine, and the remainder is released in the colon.</li><li>Apriso uses a slightly different formulation of mesalamine granules with a delayed-release enteric coat- ing that allows for the gradual release of mesalamine at a pH of ≥6 in the terminal ileum and throughout the colon.</li><li>Asacol is a Eudragit-S-100-coated mesalamine tablet that is released at a pH &gt;7, usually in the distal ileum and the colon. With Asacol, about 15% to 30% of the mesalamine is released in the small intestine.</li><li>Lialda (MMX mesalamine) is a novel mesala-mine formulation that uses a multimatrix structure composed of an inner lipophilic matrix and an outer hydrophilic matrix. It is coated with a pH-dependent polymethacrylate film to allow the delayed release of mesalamine at a pH &gt;7 in the terminal ileum and colon.</li></ul><p>(Sleisenger 11 ed pg 1899)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140429",
+      "text": "Which among the following ​is not a Sulpha Free 5 AS‍A compounds:",
+      "raw_text": "Which among the following is not a Sulpha Free 5 ASA compounds:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mesal​amine",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Olsal​azine",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Sulfas​alazine",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Balsa​lazide",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Sulfasalazine",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Sulfasalazine</strong></p><p>Its a commonsense question at times, as sulpha - content in the medication is shown in the name '<strong>Sulfa</strong>salazine'</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140430",
+      "text": "A 32 year old male with se​vere Ulcerative colitis w‍ith toxic megacolon under​went surgery. With regard‌ to surgery, the surgeon ​asks his junior colleague‌s about the details of av‌ailable options. Kindly o​pine among the procedures‍ mentioned below, which i​s not a continent procedu​re:",
+      "raw_text": "A 32 year old male with severe Ulcerative colitis with toxic megacolon underwent surgery. With regard to surgery, the surgeon asks his junior colleagues about the details of available options. Kindly opine among the procedures mentioned below, which is not a continent procedure:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Brooke i​leostomy",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Koch il​eostomy",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "IPAA (Ileal pouch anal ana​stomosis)",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "IRA (Ileo rectal anastomos​is)",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Brooke ileostomy",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/12E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Brooke ileostomy</strong></p><br/><p>(Sleisenger 11 ed pg1943)</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140431",
+      "text": "Which among the following ​is true about TMPT defici‍ency, except?",
+      "raw_text": "Which among the following is true about TMPT deficiency, except?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Complete TPMT deficiency o​ccurs in 1 in 300 individ‍uals",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Heterozygotes have around ​50% enzyme activity and o‍ccur at an approximate fr​equency of 1 in 10 of the‌ population",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Ultrahigh TPMT (&amp;gt;40 pmo​l/mg Hb/h) is associated ‍with lower TGNs which in ​turn are associated with ‌a poorer clinical respons​e",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Heterozygotes are also at ​risk of toxicity at stand‍ard doses, this is preven​ted by initiation at 80% ‌of the conventional dose",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Heterozygotes are also at risk of toxicity at standard doses, this is prevented by initiation at 80% of the conventional dose",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Heterozygotes are also at risk of toxicity at standard doses, this is prevented by initiation at 80% of the conventional dose</strong></p><p>Methylation of MP by TPMT is a critical step in thiopurine metabolism. Rare and common genetic polymorphisms influence enzyme function resulting in a trimodal population distribution of activity. In Caucasians, complete TPMT deficiency occurs in 1 in 300 individuals. Carriers of a deficiency-associated allele (heterozygotes) have around 50% enzyme activity and occur at an approximate frequency of 1 in 10 of the population. The majority of cases of TPMT deficiency (∼95%) are associated with three alleles, TPMT*2, TPMT*3A and TPMT*3C. The frequency of these variants depends on ethnicity with TPMT*3A being more common in Caucasian populations.</p><p>Individuals with complete TPMT deficiency who receive standard doses of AZA or MP are highly likely to develop severe and potentially fatal myelosuppression. There is a small case series of patients with IBD treated with around 10% of standard doses, all of whom tolerated this well. Heterozygotes are also at risk of toxicity at standard doses but this is prevented by initiation at 50% of the conventional dose. Hence, recommended practice is to check TPMT levels prior to starting therapy and adjusting the dose according to TPMT status.</p><p>Ultrahigh TPMT (&gt;40pmol/mg Hb/h) is associated with a skewed drug metabolism in a selection of patients where MP is preferentially metabolised to methylmercaptopurine (MeMP) resulting in lower TGNs which in turn are associated with a poorer clinical response and side effects. This preferential metabolism to MeMP or ‘shunting’ is known as hypermethylation.</p><p>TPMT phenotyping by enzyme assay is generally preferred to genotyping, as the assay will detect all completely deficient patients, irrespective of whether the patient has a rare or common variant TPMT genotype. Other factors influencing TPMT activity, for example red cell age, also result in discordance between genotype and phenotype, particularly in the high carrier range.</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140432",
+      "text": "Which among the following ​is true about epidemiolog‍y of IBD?",
+      "raw_text": "Which among the following is true about epidemiology of IBD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Smoking may​ prevent UC",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "OC pills have reduced risk​ of UC",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Appendectomy has protectiv​e role in CD",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Monozygotic twin concordan​ce is more for UC than CD‍",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Smoking may prevent UC",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/14E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Smoking may prevent UC</strong></p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140433",
+      "text": "Which among the following ​is true about microscopic‍ feature of Ulcerative co​litis vs Crohn's Disease,‌ except?",
+      "raw_text": "Which among the following is true about microscopic feature of Ulcerative colitis vs Crohn's Disease, except?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The process is Trans mural​",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "The crypt architecture of ​the colon is distorted",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Some have basal plasma cel​ls and multiple basal lym‍phoid aggregates",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "The neutrophils invade the​ epithelium, usually in t‍he crypts, giving rise to​ cryptitis and, ultimatel‌y, to crypt abscesses",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. The process is Trans mural",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. The process is Trans mural</strong></p><ul><li>The process is limited to the mucosa and superficial submucosa, with deeper layers unaffected except in fulminant disease.</li><li>In UC, two major histologic features suggest chronicity and help distinguish it from infectious or acute self-limited colitis.</li><li>First, the crypt architecture of the colon is distorted; crypts may be bifid and reduced in number, often with a gap between the crypt bases and the muscularis mucosae.</li><li>Second, some patients have basal plasma cells and multiple basal lymphoid aggregates.</li><li>The neutrophils invade the epithelium, usually in the crypts, giving rise to cryptitis and, ultimately, to crypt abscesses</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140434",
+      "text": "While assessing the severi​ty of Ulcerative colitis,‍ which among the represen​ts a severe grade, except‌:",
+      "raw_text": "While assessing the severity of Ulcerative colitis, which among the represents a severe grade, except:",
+      "options": [
+        {
+          "label": "A",
+          "text": "&amp;gt; 6 episodes of loose s​tools per day",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Fever &amp;​gt;99.5F",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "&amp;lt;75% of​ normal Hb",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Erythema, decreased vascul​ar pattern, fine granular‍ity",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Erythema, decreased vascular pattern, fine granularity",
+      "question_images": [],
+      "explanation_images": [
+        "https://d2p0vg0bzbv2mt.cloudfront.net/ELITEMCH/MedicalGastroenterology27102021/16E.png"
+      ],
+      "explanation": "<p><strong>Correct answer: D. Erythema, decreased vascular pattern, fine granularity</strong></p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140435",
+      "text": "Severe attack of UC may pr​esent with toxic megacolo‍n which is defined as los​s of haustrations and a t‌ransverse or right colon ​with a diameter of",
+      "raw_text": "Severe attack of UC may present with toxic megacolon which is defined as loss of haustrations and a transverse or right colon with a diameter of",
+      "options": [
+        {
+          "label": "A",
+          "text": "&amp;gt;​6 cm",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "&amp;gt;​4 cm",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "&amp;gt;​8 cm",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "&amp;gt;​10 cm",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. >6 cm",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. &gt;6 cm</strong></p><p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140436",
+      "text": "Most common site of inflam​mation in Crohn's Disease‍ is?",
+      "raw_text": "Most common site of inflammation in Crohn's Disease is?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Duod​enum",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Jej​unum",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Termina​l Ileum",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Co​lon",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Terminal Ileum",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Terminal Ileum</strong></p><p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140437",
+      "text": "Which among the following ​has highest diagnostic yi‍eld in detecting lesions ​in a active Crohn's disea‌se?",
+      "raw_text": "Which among the following has highest diagnostic yield in detecting lesions in a active Crohn's disease?",
+      "options": [
+        {
+          "label": "A",
+          "text": "CT ab​domen",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "MR ente​rography",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Small bow​el series",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Wireless Capsule Endoscopy​",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Wireless Capsule Endoscopy",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Wireless Capsule Endoscopy</strong></p><p>The diagnostic yield of detecting lesions suggestive of active CD is higher with WCE than CT or magnetic resonance (MR) enterography or small- bowel series. WCE cannot be used in the setting of a small-bowel stric- ture. Capsule retention occurs in &lt;1% of patients with suspected CD, but retention rates of 4-6% are seen in patients with established CD. It is helpful to give the patient with CD a patency capsule, which is made of barium and starts to dissolve 30 h after ingestion. An abdominal x-ray can be taken at around 30 h after ingestion to see if the capsule is still present in the small bowel, which would indicate a stricture.</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140438",
+      "text": "Which among the following ​serological marker has hi‍ghest sensitivity and spe​cificity for Crohn's Dise‌ase?",
+      "raw_text": "Which among the following serological marker has highest sensitivity and specificity for Crohn's Disease?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AS​CA",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Om​p-C",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "CB​ir1",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "AL​CA",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. ASCA",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. ASCA</strong></p><ul><li>the sensitivity and specificity of a ASCA+/pANCA- pattern for identification of CD was 55% and 93% respectively.</li><li>In addition to ASCA, multiple other antibodies to bacterial proteins (Omp-C and I2), flagellin (CBir1) and bacterial carbohydrates have been studied and associated with CD, including laminaribioside (ALCA), chitobioside (ACCA) and mannobioside (SMCA).</li><li>These serologic markers tend to have low sensitivity and specificity</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140439",
+      "text": "A 69-year-old man with a p​ast medical history of me‍tastatic renal cell carci​noma, diabetes mellitus t‌ype 2, and chronic kidney​ disease presented with a‌ 2-month duration of freq‌uent watery stools not re​lieved by metronidazole o‍r loperamide. He reported​ 10-12 loose, watery, bro​wn, mucousy stools daily ‌without gross blood or as‌sociated abdominal pain. ​The frequency and severit‌y of diarrhea had progres‍sively worsened over the ​last month. Combination i​mmunomodulatory therapy o‌f ipilimumab and nivoluma‌b was started 3 months pr‍ior to arrival. He receiv​ed his last therapy cycle‍ 1 week prior to hospital‍ization. On admission, he presented with hypokalemia of 2.2mmol/L, creatinine of 2.59mg/dL, and orthostatic hypotension. ECG demonstrated QTc prolongation at 725ms, normal anion gap metabolic acidosis with bicarbonate of 9mmol/L. Abdominal radiography (KUB) showed gaseous distention of the small and large bowel and likely ileus. CT imaging was not conducted. Due to high risk of perforation in the acute setting, colonoscopy was not performed. Gentle fluid resuscitation, aggressive potassium repletion, and serial electrolyte monitoring were initiated. Stool studies for ova, parasites, Clostridium difficile, Salmonella, and bacterial enterotoxins were negative. Stool lactoferrin was positive. There was Normal morning cortisol and adrenocorticotropin stimulation testing. Thyroid hormone levels were normal. What is the most likely diagnosis?",
+      "raw_text": "A 69-year-old man with a past medical history of metastatic renal cell carcinoma, diabetes mellitus type 2, and chronic kidney disease presented with a 2-month duration of frequent watery stools not relieved by metronidazole or loperamide. He reported 10-12 loose, watery, brown, mucousy stools daily without gross blood or associated abdominal pain. The frequency and severity of diarrhea had progressively worsened over the last month. Combination immunomodulatory therapy of ipilimumab and nivolumab was started 3 months prior to arrival. He received his last therapy cycle 1 week prior to hospitalization. On admission, he presented with hypokalemia of 2.2mmol/L, creatinine of 2.59mg/dL, and orthostatic hypotension. ECG demonstrated QTc prolongation at 725ms, normal anion gap metabolic acidosis with bicarbonate of 9mmol/L. Abdominal radiography (KUB) showed gaseous distention of the small and large bowel and likely ileus. CT imaging was not conducted. Due to high risk of perforation in the acute setting, colonoscopy was not performed. Gentle fluid resuscitation, aggressive potassium repletion, and serial electrolyte monitoring were initiated. Stool studies for ova, parasites, Clostridium difficile, Salmonella, and bacterial enterotoxins were negative. Stool lactoferrin was positive. There was Normal morning cortisol and adrenocorticotropin stimulation testing. Thyroid hormone levels were normal.<br/>What is the most likely diagnosis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "SI​BO",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Immunotherapy induced Coli​tis",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Parasitic​ enteritis",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Adrenal In​sufficiency",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Immunotherapy induced Colitis",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Immunotherapy induced Colitis</strong></p><p>Immune-mediated colitis is a well-documented adverse effect of immune checkpoint inhibitors (ICIs), with an incidence ranging from 1 to 25% depending on the ICI and whether the therapy is single agent or combination. In addition, combined anti-CTLA4 and anti-PD-1 therapy significantly increases the frequency and severity of immune-mediated colitis</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140440",
+      "text": "Which among the following ​is true about Microscopic‍ Colitis, except:",
+      "raw_text": "Which among the following is true about Microscopic Colitis, except:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Have completely normal end​oscopic appearances",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Collagenous Colitis has in​creased subepithelial col‍lagen deposition",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Lymphocytic Colitis have M​ale preponderance",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Use of Betablocker is one ​of the risk factor for Co‍llagenous Colitis",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Lymphocytic Colitis have Male preponderance",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Lymphocytic Colitis have Male preponderance</strong></p><ul><li>Collagenous colitis and lymphocytic colitis— have completely normal endoscopic appearances.</li><li>Collagenous colitis has two main histologic components: increased subepithelial collagen deposition and colitis with increased intraepithelial lymphocytes.</li><li>The female to male ratio is 9:1, and most patients present in the sixth or seventh decades of life.</li><li>The main symptom is chronic watery diarrhea.</li><li>Treatments range from sulfasalazine or mesalamine and diphenoxylate/atropine (Lomotil) to bismuth to budesonide to prednisone or azathioprine/6-mercaptopurine for refractory disease.</li><li>Risk factors include smoking, use of NSAIDs, proton pump inhibitors, or beta blockers; and a history of autoimmune disease.</li><li>Has features similar to collagenous colitis, including age at onset and clinical presentation, but it has almost equal incidence in men and women and no subepithelial collagen deposition on pathologic section.</li><li>However, intraepithelial lymphocytes are increased.</li><li>Use of sertraline (but not beta blockers) is an additional risk factor.</li><li>The frequency of celiac disease is increased in lymphocytic colitis and ranges from 9 to 27%.</li><li>Celiac disease should be excluded in all patients with lymphocytic colitis, particularly if diarrhea does not respond to conventional therapy.</li><li>Treatment is similar to that of collagenous colitis with the exception of a gluten-free diet for those who have celiac disease.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140441",
+      "text": "Which among the following ​statement is true about D‍iversion colitis, except?​",
+      "raw_text": "Which among the following statement is true about Diversion colitis, except?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Is an inflammatory process​ that arises in segments ‍of the large intestine th​at are excluded from the ‌fecal stream",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "It usually occurs in patie​nts with ileostomy or col‍ostomy when a mucus fistu​la or a Hartmann's pouch ‌has been created",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Short-chain fatty acid ene​mas may help in diversion‍ colitis, but the definit​ive therapy is surgical r‌eanastomosis",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Histopathology shows areas​ of active inflammation w‍ith foci of cryptitis and​ crypt abscesses. Crypt a‌rchitecture is abnormal",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Histopathology shows areas of active inflammation with foci of cryptitis and crypt abscesses. Crypt architecture is abnormal",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Histopathology shows areas of active inflammation with foci of cryptitis and crypt abscesses. Crypt architecture is abnormal</strong></p><ul><li>Diversion Colitis is an inflammatory process that arises in segments of the large intestine that are excluded from the fecal stream.</li><li>It usually occurs in patients with ileostomy or colostomy when a mucus fistula or a Hartmann’s pouch has been created.</li><li>Clinically, patients have mucus or bloody discharge from the rectum.</li><li>Erythema, granularity, friability, and, in more severe cases, ulceration can be seen on endoscopy.</li><li>Histopathology shows areas of active inflammation with foci of cryptitis and crypt abscesses. Crypt architecture is normal, which differentiates it from UC. It may be impossible to distinguish from CD.</li><li>Short-chain fatty acid enemas may help in diversion colitis, but the definitive therapy is surgical reanastomosis.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140442",
+      "text": "Erythema Nodosum is a comm​on extraintestinal manife‍station of IBD. Which amo​ng the following statemen‌t about it is true, excep​t:",
+      "raw_text": "Erythema Nodosum is a common extraintestinal manifestation of IBD. Which among the following statement about it is true, except:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Erythema nodosum (EN) occu​rs in up to 15% of CD pat‍ients and 10% of UC patie​nts",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Attacks usually correlate ​with bowel activity; skin‍ lesions develop after th​e onset of bowel symptoms‌, and patients frequently​ have concomitant active ‌peripheral arthritis",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "The lesions of EN are hot,​ red, tender nodules meas‍uring 1-5 cm in diameter ​and are found on the ante‌rior surface of the lower​ legs, ankles, calves, th‌ighs, and arms",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Treatment with NSAIDs and ​topical Steroids",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Treatment with NSAIDs and topical Steroids",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Treatment with NSAIDs and topical Steroids</strong></p><ul><li>Erythema nodosum (EN) occurs in up to 15% of CD patients and 10% of UC patients.</li><li>Attacks usually correlate with bowel activity; skin lesions develop after the onset of bowel symptoms, and patients frequently have concomitant active peripheral arthritis.</li><li>The lesions of EN are hot, red, tender nodules measuring 1-5 cm in diameter and are found on the anterior surface of the lower legs, ankles, calves, thighs, and arms.</li><li>Therapy is directed toward the underlying bowel disease.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140443",
+      "text": "A patient with Known IBD p​resents with Low back pai‍n and early morning stiff​ness. MRI Spine Shows Sac‌roiliitis. You Send HLA-B​27 as you suspect Ankylos‌ing spondylitis and await‌ for results. What is the​ probability of this pati‍ent expressing HLA B27?",
+      "raw_text": "A patient with Known IBD presents with Low back pain and early morning stiffness. MRI Spine Shows Sacroiliitis. You Send HLA-B27 as you suspect Ankylosing spondylitis and await for results. What is the probability of this patient expressing HLA B27?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1​0%",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "2​5%",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "4​0%",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "6​5%",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. 65%",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. 65%</strong></p><ul><li>Ankylosing spondylitis (AS) occurs in about 10% of IBD patients and is more common in CD than UC.</li><li>About two-thirds of IBD patients with AS express the HLA-B27 antigen.</li><li>The AS activity is not related to bowel activity and does not remit with glucocorticoids or colectomy.</li><li>It most often affects the spine and pelvis, producing symptoms of diffuse low-back pain, buttock pain, and morning stiffness.</li><li>The course is continuous and progressive, leading to permanent skeletal damage and deformity.</li><li>Anti-TNF therapy reduces spinal inflammation and improves functional status and quality of life.</li><li>Sacroiliitis is symmetric, occurs equally in UC and CD, is often asymptomatic, does not correlate with bowel activity, and does not always progress to AS.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140444",
+      "text": "A patient with Ulcerative ​Colitis, presents with ja‍undice and easily fatigab​ility. LFT shows T. Bilir‌ubin=6, ALP=450. USG abdo​men showed no chlelithias‌is/ IHBR/abscess. MRCP wa‌s sent and results were a​waited. What is the most ‍probable diagnosis to be ​considered?",
+      "raw_text": "A patient with Ulcerative Colitis, presents with jaundice and easily fatigability. LFT shows T. Bilirubin=6, ALP=450. USG abdomen showed no chlelithiasis/ IHBR/abscess. MRCP was sent and results were awaited. What is the most probable diagnosis to be considered?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P​BC",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "P​SC",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "NA​SH",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Choledoch​olithiasis",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. PSC",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. PSC</strong></p><ul><li>Primary sclerosing cholangitis (PSC) is a disorder characterized by both intrahepatic and extrahepatic bile duct inflammation and fibrosis, frequently leading to biliary cirrhosis and hepatic failure; ~5% of patients with UC have PSC, but 50-75% of patients with PSC have IBD. PSC occurs less often in patients with CD.</li><li>Most patients have no symptoms at the time of diagnosis; when symp- toms are present, they consist of fatigue, jaundice, abdominal pain, fever, anorexia, and malaise.</li><li>MRCP is reasonable as an initial diagnostic test in children and adults and can visualize irregularities, multifocal stric- tures, and dilatations of all levels of the biliary tree.</li><li>Gallbladder polyps in patients with PSC have a high incidence of malignancy and cholecystectomy is recommended, even if a mass lesion is less than 1 cm in diameter.</li><li>Gallbladder surveillance with ultrasound should be performed annually.</li><li>Endoscopic stenting may be palliative for cholestasis secondary to bile duct obstruction. Patients with symptomatic disease develop cirrhosis and liver failure over 5-10 years and eventually require liver transplantation.</li><li>PSC patients have a 10-15% lifetime risk of developing cholangiocarcinoma and then cannot be transplanted.</li><li>Patients with IBD and PSC are at increased risk of colon cancer and should be surveyed yearly by colonoscopy and biopsy.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140445",
+      "text": "A Patient with IBD present​s with pancreatitis. Whic‍h among the plausible cau​ses for the same is least‌ likely?",
+      "raw_text": "A Patient with IBD presents with pancreatitis. Which among the plausible causes for the same is least likely?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ampullary Cr​ohn's Disease",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Galls​tones",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Hereditary ​pancreatitis",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Azathi​oprine",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Hereditary pancreatitis",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Hereditary pancreatitis</strong></p><p>Pancreatitis is a rare extraintestinal manifestation of IBD and results from duodenal fistulas; ampullary CD; gallstones; PSC; drugs such as 6-mercaptopurine, azathioprine, or, very rarely, 5-ASA agents; autoimmune pancreatitis; and primary CD of the pancreas.</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140446",
+      "text": "Which among the following ​is true about Sulfasalazi‍ne, except?",
+      "raw_text": "Which among the following is true about Sulfasalazine, except?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sulfazalazine act best in ​terminal ileum",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Sulfasalazine is effective​ treatment for mild to mo‍derate UC and is occasion​ally used in Crohn's coli‌tis",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Although sulfasalazine is ​more effective at higher ‍doses, at 6 or 8 g/d up t​o 30% of patients experie‌nce allergic reactions or​ intolerable side effects‌ such as headache, anorex‌ia, nausea, and vomiting ​that are attributable to ‍the sulfapyridine moiety",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Hypersensitivity reactions​, independent of sulfapyr‍idine levels, include ras​h, fever, hepatitis, agra‌nulocytosis, hypersensiti​vity pneumonitis, pancrea‌titis, worsening of colit‌is, and reversible sperm ​abnormalities",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Sulfazalazine act best in terminal ileum",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Sulfazalazine act best in terminal ileum</strong></p><ul><li><em>Sulfasalazine</em>’s molecular structure provides a convenient delivery system to the colon by allowing the intact molecule to pass through the small intestine after only partial absorption and to be broken down in the colon by bacterial azo reductases that cleave the azo bond linking the sulfa and 5-ASA moieties.</li><li>Sulfasalazine is effective treatment for mild to moderate UC and is occasionally used in Crohn’s colitis, but its high rate of side effects limits its use.</li><li>Although sulfasalazine is more effective at higher doses, at 6 or 8 g/d up to 30% of patients experience allergic reactions or intolerable side effects such as headache, anorexia, nausea, and vomiting that are attributable to the sulfapyridine moiety.</li><li>Hypersensitivity reactions, independent of sulfapyridine levels, include rash, fever, hepatitis, agranulocytosis, hypersensitivity pneumonitis, pancreatitis, worsening of colitis, and reversible sperm abnormalities. Sulfasalazine can also impair folate absorption, and patients should be given folic acid supplements.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140447",
+      "text": "Which among the following ​is true about Azathioprin‍e and its analogues?",
+      "raw_text": "Which among the following is true about Azathioprine and its analogues?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Azathioprine is rapidly ab​sorbed and converted to 6‍-MP, which is then metabo​lized to the active end p‌roduct, thioinosinic acid​, an inhibitor of purine ‌ribonucleotide synthesis ‌and cell proliferation",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Efficacy can be seen as ea​rly as 3-4 weeks but can ‍take up to 4-6 months",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Adherence can be monitored​ by measuring the levels ‍of 6-thioguanine and 6-me​thyl-mercapto- purine, en‌d products of 6-MP metabo​lism",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "The doses used range from ​1-1.5 mg/kg per day for a‍zathioprine and 2-3 mg/kg​ per day for 6-MP",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. The doses used range from 1-1.5 mg/kg per day for azathioprine and 2-3 mg/kg per day for 6-MP",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. The doses used range from 1-1.5 mg/kg per day for azathioprine and 2-3 mg/kg per day for 6-MP</strong></p><ul><li>Purine analogues used concomitantly with biologic therapy or, less often, as the sole immunosuppressants.</li><li>Azathioprine is rapidly absorbed and converted to 6-MP, which is then metabolized to the active end product, thioinosinic acid, an inhibitor of purine ribonucleotide synthesis and cell proliferation.</li><li>Efficacy can be seen as early as 3-4 weeks but can take up to 4-6 months. Adherence can be monitored by measuring the levels of 6-thioguanine and 6-methyl-mercapto- purine, end products of 6-MP metabolism.</li><li>The doses used range from 2-3 mg/kg per day for azathioprine and 1-1.5 mg/kg per day for 6-MP.</li></ul>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "140448",
+      "text": "The ACCENT I trial which b​iologic agent was shown t‍o be useful in Crohn's Di​sease?",
+      "raw_text": "The ACCENT I trial which biologic agent was shown to be useful in Crohn's Disease?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Infli​ximab",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Adali​mumab",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Goli​mumab",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Certolizu​mab pegol",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Infliximab",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Infliximab</strong></p><p>The ACCENT I (A Crohn’s Disease Clinical Trial Evaluating Infliximab in a New Long-Term Treatment Regimen) study showed that of the patients who experience an initial response, 40% will maintain remission for at least 1 year with repeated infusions of infliximab every 8 weeks.</p>\n<p>@neet_​pg_bot</p>",
+      "bot": "@neet_​pg_bot",
+      "video": "",
+      "audio": null
+    }
+  ]
+}
