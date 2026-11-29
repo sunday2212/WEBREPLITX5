@@ -15,6 +15,7 @@
   <script src="../../supabase-config.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
+  <script src="brain-r2.js"></script>
   <style>
     /* ── Loading ─────────────────────────────────────────────────── */
     .loading-screen {
@@ -678,7 +679,7 @@
 
       const responses = await Promise.allSettled(
         batch.map(url =>
-          fetch(url)
+          brainFetch(url)
             .then(r => {
               if (!r.ok) { group.notFound = (group.notFound || 0) + 1; return null; }
               group.found = (group.found || 0) + 1;
@@ -1045,6 +1046,32 @@
         explanation_image: extractImg(q.solution) || (q.explanation_images?.[0]) || null,
         tags: q.tags || [],
         difficulty: q.difficulty_level || 'intermediate'
+      };
+    }
+    // NEET SS / Some New Q banks format:
+    // options = [{label: "A", text, correct: true/false}], correct_answer = "C. answer text"
+    if (q.options && Array.isArray(q.options) && q.options.some(opt => opt && typeof opt === 'object' && 'label' in opt && !('id' in opt))) {
+      const options = {};
+      let correctAnswer = '';
+      q.options.forEach((opt, i) => {
+        const label = String((opt && opt.label) || String.fromCharCode(65 + i)).trim();
+        options[label] = (opt && opt.text) || '';
+        if (opt && opt.correct === true && !correctAnswer) correctAnswer = label;
+      });
+      if (!correctAnswer && typeof q.correct_answer === 'string') {
+        const m = q.correct_answer.trim().match(/^([A-Za-z])(?:[.):\s]|$)/);
+        if (m && options[m[1].toUpperCase()] !== undefined) correctAnswer = m[1].toUpperCase();
+      }
+      return {
+        q_no: index + 1,
+        question: q.text || q.raw_text || '',
+        options: options,
+        correct_answer: correctAnswer,
+        explanation: q.explanation || '',
+        image: (q.question_images && q.question_images[0]) || null,
+        explanation_image: (q.explanation_images && q.explanation_images[0]) || null,
+        tags: q.tags || [],
+        difficulty: q.difficulty || 'intermediate'
       };
     }
     // CoreBTR format: options is an array of {id: "A"/"B"/"C"/"D", text, is_correct}
