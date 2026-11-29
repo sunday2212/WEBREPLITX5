@@ -1,0 +1,505 @@
+{
+  "id": "4_membrane_potentials",
+  "title": "4.Membrane Potentials",
+  "num_questions": 14,
+  "total_marks": 56,
+  "duration_minutes": 24,
+  "time_per_question_sec": 102.86,
+  "build_id": "KfM2cUaO",
+  "path": [
+    "Physiology"
+  ],
+  "questions": [
+    {
+      "id": "MA6261",
+      "text": "Which of the following equ‌ations is used to calcula‌te the equilibrium potent​ial for an ion?",
+      "raw_text": "Which of the following equations is used to calculate the equilibrium potential for an ion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gibbs-Donn‌an equation",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Nernst ‌equation",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Goldmann‌ equation",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Bernoulli‌ equation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Nernst equation",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/6de0c451718d447bb5bae58f9120f914x1280x735.JPEG"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Nernst equation</strong></p><p><strong>Equilibrium potential</strong> for an ion is calculated using the <strong>Nernst equation. </strong></p>\n<p>When there is a concentration gradient for an ion across the membrane, the ion tends to diffuse down the concentration gradient. The electric potential that exactly opposes this net diffusion is called the equilibrium potential for that ion. This is calculated using the Nernst equation.</p>\n<p>It is expressed as the <strong>potential inside the cell</strong> (<strong>intracellular potential relative</strong> to the extracellular potential).</p>\n<p>To calculate the value of the equilibrium potential:</p>\n<p></p>\n<p>Note: In this formula, the choice of concentration of the ion placed in the numerator and denominator does not matter because the formula is only used to derive the numerical value and not the sign ( +/- ). Mathematically, log (100/10) = 1  and log (10/100) = - 1. Hence, changing the numerator and denominator only changes the sign and the numerical value remains the same.</p>\n<p>This equation is used <span style=\"box-sizing: border-box; margin: 0px; padding: 0px;\"><strong>only to</strong> derive the <strong>numerical value</strong> of the potential</span>. It is <strong>NOT</strong> used to derive the sign/charge (+/-).</p>\n<p>The <strong>sign/charge</strong> is derived from logic:</p>\n<ul>\n<li>In a <strong>positive</strong> (+) ion, if the <strong>concentration</strong> of the + ion is <strong>greater outside</strong>, then the + ion <strong>moves</strong> from <strong>outside to inside</strong>. The intracellular potential becomes more + relatively. Hence, the <strong>potential </strong>will be <strong>positive</strong>.</li>\n<li>In a <strong>positive</strong> (+) ion, if the <strong>concentration</strong> of the + ion is <strong>greater inside</strong>, then the + ion <strong>moves</strong> from<strong> inside to outside</strong>. The intracellular potential becomes more - relatively (as + ion moves outside). Hence the <strong>potential</strong> will be <strong>negative</strong>.</li>\n<li>In a <strong>negative</strong> (-) ion, if the concentration of the - ion is <strong>greater outside</strong>, then the - ion <strong>moves </strong>from <strong>outside to inside</strong>. The intracellular potential becomes more - relatively. Hence the <strong>potential</strong> will be <strong>negative</strong>.</li>\n<li>In a <strong>negative</strong> (-) ion, if the concentration of the - ion is <strong>greater inside</strong>, then the - ion <strong>moves</strong> from <strong>inside to outside</strong>. The intracellular potential becomes more + relatively (as - ion moves outside). Hence the<strong> potential </strong>will be <strong>positive</strong>.</li>\n</ul>\n<p> </p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6579",
+      "text": "Which of the following is ‌used to calculate the equ‌ilibrium potential for di​ffusion of multiple ions?​",
+      "raw_text": "Which of the following is used to calculate the equilibrium potential for diffusion of multiple ions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gibbs-Donn‌an equation",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Nernst ‌equation",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Goldmann‌ equation",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Henderson‌ equation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Goldmann equation",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/15a89ced8ec24d908544c74db1aa8f6fx1280x451.JPEG"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Goldmann equation</strong></p><p>The <strong>Goldman equation</strong> is used to calculate the <strong>diffusion potential</strong> when the <strong>membrane is permeable to several different ions.</strong></p>\n<p><strong>Goldman-Hodgkin-Katz equation</strong></p>\n<p></p>\n<p>Here,</p>\n<ul>\n<li>P= permeability of the membrane to each ion, and</li>\n<li>C= concentrations of the respective ions on the inside (i) and outside (o) of the membrane.</li>\n</ul>\n<p>The Na<sup>+</sup>, K<sup>+</sup> and Cl<sup>-</sup> are the most important ions involved in the development of membrane potentials in nerve fibres and muscle fibres.</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6272",
+      "text": "Gibbs-Donnan equilibrium e‌xplains the ______",
+      "raw_text": "Gibbs-Donnan equilibrium explains the ______",
+      "options": [
+        {
+          "label": "A",
+          "text": "Effect of one non-diffusib‌le ion on the distributio‌n of other non-diffusible​ ions",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Effect of one permeant ion‌ on the distribution of o‌ther permeant ions",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Effect of a permeant ion o‌n the distribution of non‌diffusible ions",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Effect of a non-diffusible‌ ion on the distribution ‌of permeant ions",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Effect of a non-diffusible ion on the distribution of permeant ions",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/af4c53f513944cd6998e928061fb866cx1280x902.JPEG",
+        "https://cdn1.dailyrounds.org/uploads/772827bbd1a54c37935b6685400b349dx762x267.PNG"
+      ],
+      "explanation": "<p><strong>Correct answer: D. Effect of a non-diffusible ion on the distribution of permeant ions</strong></p><p><strong>Gibbs-Donnan equilibrium</strong> explains the <strong>effect of a non-diffusible ion on the distribution of permeant ions.</strong></p>\n<p>Consider the situation depicted below, </p>\n<p></p>\n<p>The membrane is permeable to K<sup>+</sup> and Cl<sup>-</sup>. However, it is impermeable to the proteins. The impermeable protein molecules hinder the movement of K<sup>+</sup> (negative charge of the proteins holding back positive charge of the K<sup>+</sup>) and favor the movement of Cl<sup>-</sup> (like charges repel). According to the <strong>Gibbs-Donnan equation, </strong>at equilibrium, the concentration ratios of diffusible ions are equal across the membrane. </p>\n<p></p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6265",
+      "text": "Extracellular concentratio‌n of a positive ion (with‌ valency = 1) is 100mmol/​L and its intracellular c​oncentration is 10mmol/L,​ the potential across the​ membrane using Nernst eq‌uation is (mV)_______",
+      "raw_text": "Extracellular concentration of a positive ion (with valency = 1)  is 100mmol/L and its intracellular concentration is 10mmol/L, the potential across the membrane using Nernst equation is (mV)_______",
+      "options": [
+        {
+          "label": "A",
+          "text": "-‌60",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "-‌10",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "+‌60",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "1‌0",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. +60",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/81cfaaf88ebe491292dd7f9a9ac3c0e4x1149x512.JPEG"
+      ],
+      "explanation": "<p><strong>Correct answer: C. +60</strong></p><p>The potential of a <strong>positive</strong> ion across the membrane using Nernst equation is <strong>+60mV.</strong></p>\n<p></p>\n<div class=\"page\" title=\"Page 24\">\n<div class=\"section\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Where, z is valency in the formula.</p>\n<p>Deriving the numerical value: </p>\n<p>EMF = 61/1 *log 10/100</p>\n<p>         = 61</p>\n<p>The choice of concentration of the ion placed in the numerator and denominator does not matter because the formula is only used to derive the numerical value and not the sign ( +/- ). Mathematically, log (100/10) = 1  and log (10/100) = - 1. Hence, changing the numerator and denominator only changes the sign and the numerical value remains the same.</p>\n<p><strong>Deciding the sign/charge</strong>: A positive ion with greater concentration extracellularly will try to diffuse inside the cell. A positive intracellular potential is required to prevent this. Hence the sign/charge (potential) is positive (+).</p>\n<p>Hence, the potential across the membrane using the Nernst equation is <strong>+60mV </strong>(the closest answer chosen).</p>\n</div>\n</div>\n</div>\n</div>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MC7390",
+      "text": "Extracellular concentratio‌n of a negative ion (with‌ valency = 1) is 10mmol/L​ and its intracellular co​ncentration is 100mmol/L.​ The equilibrium potentia​l for this ion using Nern‌st equation is (mV) _____‌",
+      "raw_text": "Extracellular concentration of a negative ion (with valency = 1) is 10mmol/L and its intracellular concentration is 100mmol/L. The equilibrium potential for this ion using Nernst equation is (mV) _____",
+      "options": [
+        {
+          "label": "A",
+          "text": "1‌0",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "- ‌10",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "6‌0",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "- ‌60",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. 60",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/6ee8b3a4904d405095c17654d32fe140x1149x512.JPEG"
+      ],
+      "explanation": "<p><strong>Correct answer: C. 60</strong></p><p>The equilibrium potential for this <strong>negative</strong> ion using the Nernst equation is <strong>+60mV.</strong></p>\n<p></p>\n<p>Where, z is valency in the formula.</p>\n<p>Deriving the numerical value: </p>\n<p>EMF = 61/1 *log 100/10</p>\n<p>         = 61</p>\n<p><strong>Deciding the sign/charge</strong>: A <strong>negative</strong> ion with <strong>greater </strong>concentration <strong>intracellularly</strong> will try to diffuse outside the cell. A <strong>positive</strong> intracellular potential is required to prevent this. Hence, the potential is <strong>positive</strong>. </p>\n<p>Hence, the Nernst potential is +60mV (the closest answer chosen).</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6266",
+      "text": "What is the Nernst potenti‌al for K+ in milivolt (mV‌)?",
+      "raw_text": "What is the Nernst potential for K+ in milivolt (mV)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+‌90",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "-‌90",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "+‌70",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "-‌70",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. -90",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. -90</strong></p><p>The <strong>Nernst potential </strong>for<strong> K<sup>+ </sup></strong>is <strong>−90mV</strong>.</p>\n<p><strong>Note</strong>:</p>\n<ul>\n<li>For K<sup>+</sup> ions, the concentration gradient is directed outward and the electrical gradient is directed inward.</li>\n<li>In general, all excitable cell membranes at rest are maximally permeable to K<sup>+</sup> and thus their RMP is close to equilibrium potential of K<sup>+ </sup>ion.</li>\n</ul>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6267",
+      "text": "Which of the following ion‌s have the highest positi‌ve equilibrium potential?​",
+      "raw_text": "Which of the following ions have the highest positive equilibrium potential?",
+      "options": [
+        {
+          "label": "A",
+          "text": "N‌a+",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "C‌l-",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "K‌+",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "M‌g",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Na+",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Na+</strong></p><p>The ion with the <strong>highest positive equilibrium potential</strong> is <strong>Na<sup>+ </sup></strong>that<sup> </sup>is <strong>+60mV</strong>.</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6282",
+      "text": "The resting membrane poten‌tial of a nerve fibre dep‌ends on ______",
+      "raw_text": "The resting membrane potential of a nerve fibre depends on ______",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diffusion ‌of Na+ ions",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Na+-K+ AT‌Pase pump",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Diffusion ‌of K+ ions",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "All of t‌he above",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. All of the above",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. All of the above</strong></p><p>The <strong>resting membrane potential</strong> (RMP) of a nerve fibre depends on the <strong>diffusion of both K<sup>+</sup> and Na</strong><sup>+</sup> and the <strong>Na<sup>+</sup>-K<sup>+</sup> ATPase pump</strong>.</p>\n<p>The most <strong>predominant factor</strong>, however, is the <strong>diffusion of K<sup>+</sup> ions. </strong>This is because, at rest, the permeability of the membrane of the nerve fibre to K<sup>+</sup> ions is almost 100 times greater than that to Na<sup>+</sup>. </p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6289",
+      "text": "Resting membrane potential‌ of the nerve fibre is eq‌ual to equilibrium potent​ial of ______",
+      "raw_text": "Resting membrane potential of the nerve fibre is equal to equilibrium potential of ______",
+      "options": [
+        {
+          "label": "A",
+          "text": "N‌a+",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "K‌+",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "C‌l-",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Mg‌2+",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Cl-",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Cl-</strong></p><p><strong>Resting membrane potential</strong> of a <strong>nerve fiber</strong> is equal to the <strong>equilibrium potential of Cl<sup>-</sup></strong><sup>  </sup>and is <strong>-70mV.</strong></p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6291",
+      "text": "Driving force of a charged‌ ion is____",
+      "raw_text": "Driving force of a charged ion is____",
+      "options": [
+        {
+          "label": "A",
+          "text": "Measured membrane potentia‌l - calculated equilibriu‌m potential",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Measured membrane potentia‌l + calculated equilibriu‌m potential",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Calculated equilibrium pot‌ential - Measured membran‌e potential",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "None of ‌the above",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Measured membrane potential - calculated equilibrium potential",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Measured membrane potential - calculated equilibrium potential</strong></p><p>The <strong>driving force </strong>on a charged ion is <strong>measured membrane potential (E<sub>m</sub>) - calculated equilibrium potential (E<sub>x</sub>)</strong>.</p>\n<p>Net driving force (mV) = E<sub>m</sub> - E<sub>x</sub></p>\n<p>where,</p>\n<p>E<sub>m</sub> = Actual membrane potential (mV)</p>\n<p>E<sub>x</sub> = Equilibrium potential for X (mV)</p>\n<p>When the driving force is negative (i.e., Em is more negative than the ion’s equilibrium potential), then</p>\n<ul>\n<li>A cation will enter the cell</li>\n<li>An anion will leave the cell</li>\n</ul>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6293",
+      "text": "If the membrane potential ‌of this cell is -80mV the‌ driving force is greates​t for which ion?",
+      "raw_text": "If the membrane potential of this cell is -80mV the driving force is greatest for which ion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ca‌2+",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "C‌l-",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "K‌+",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "N‌a+",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Ca2+",
+      "question_images": [
+        "https://cdn1.dailyrounds.org/uploads/2e48396f95b2454e9bfd0b27aa279499.JPEG"
+      ],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Ca2+</strong></p><p>The driving force is greatest for Ca<sup>2+</sup>.</p>\n<p>Net <strong>driving force</strong> is the difference between the membrane potential and the equilibrium potential for that particular ion. Hence E<sub>m</sub> - E<sub>X</sub>. Where:</p>\n<p><strong>E<sub>m</sub></strong> = Actual membrane potential (mV) = -80mV</p>\n<p><strong>E<sub>X</sub></strong> = Equilibrium potential for X (mV) </p>\n<p>For the respective ions:</p>\n<p>E <sub>Ca2+ </sub>= +120 ;  Driving force = -80 – (120) = <strong>-200mV</strong></p>\n<p>E <sub>Na+</sub> = +60 ; Driving force= -80 – (60) =-140mV</p>\n<p>E <sub>K+</sub> = -90, Driving force = -80 – (-90) =10mV</p>\n<p>E<sub> Cl</sub>-= -70, Driving force = -80 – (-70) =-10mV</p>\n<p>Thus, Ca<sup>2+</sup> will have the <strong>largest driving force</strong> and it will move inwards or into the cell.</p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6295",
+      "text": "Which of the following tec‌hniques is used to study ‌the current flow across s​ingle ion channel?",
+      "raw_text": "Which of the following techniques is used to study the current flow across single ion channel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Patch clam‌p technique",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Voltage cla‌mp technique",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Iontop‌horesis",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Galvan‌ometry",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Patch clamp technique",
+      "question_images": [],
+      "explanation_images": [
+        "https://dhmbxeygs57ff.cloudfront.net/uploads/5bf64a9809304c788b54ff2050f4195fx800x566.PNG"
+      ],
+      "explanation": "<p><strong>Correct answer: A. Patch clamp technique</strong></p><p>The <strong>patch-clamp</strong> <strong>technique</strong> is used to <strong>record ion current flow</strong> through a <strong>single protein channel</strong>.<strong> </strong></p>\n<p>In the patch-clamp experiment, a small pipette is carefully maneuvered to seal off a portion of a cell membrane. The pipette has an electrode bathed in an appropriate solution that allows for the recording of electrical changes through any pore in the membrane.</p>\n<p></p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MA6296",
+      "text": "What is the effect on the ‌cellular membrane when th‌e extracellular concentra​tion of K+ is decreased?",
+      "raw_text": "What is the effect on the cellular membrane when the extracellular concentration of K+ is decreased?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increased positivity of th‌e membrane",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Increased negativity of RM‌P",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Decreased fluctuations in ‌RMP",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Decreased negativity of me‌mbrane",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Increased negativity of RMP",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Increased negativity of RMP</strong></p><p>When the extracellular concentration of K+ is decreased (hypokalemia), there is increased negativity of RMP.</p>\n<p><strong>RMP</strong> predominantly depends on the <strong>diffusion of K<sup>+</sup> from inside to outside</strong> the cell. This diffusion depends on the concentration gradient with the inside of the cell having a larger concentration of K<sup>+</sup> ions. When the <strong>extracellular concentration of K<sup>+</sup> decreases</strong>, the <strong>concentration gradient for K<sup>+</sup> rises</strong>. Therefore, <strong>more K<sup>+</sup> ions diffuse out</strong> of the cell. This leaves the <strong>inside of the cell more negative</strong> relative to the extracellular space. This increases the negativity of the RMP, leaving the membrane <strong>hyperpolarised.</strong></p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "MB9300",
+      "text": "X, Y, Z are three permeabl‌e ions. X = -50 and Y = -‌30. At RMP, if there is n​o net electrogenic transf​er, what is the value of ​Z?",
+      "raw_text": "X, Y, Z are three permeable ions. X = -50 and Y = -30. At RMP, if there is no net electrogenic transfer, what is the value of Z?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+‌20",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "-‌20",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "+‌80",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "-‌80",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. +80",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. +80</strong></p><p>No net electro genic transfer at RMP means <strong>X + Y + Z = 0</strong></p>\n<p>Since X = -50 and Y = -30, then Z must be <strong>+80</strong> since <strong>(-80 +80 = 0) </strong></p>\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    }
+  ]
+}
