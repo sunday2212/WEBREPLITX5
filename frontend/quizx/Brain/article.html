@@ -12,6 +12,7 @@
   <script src="../../access-control.js"></script>
   <script src="../../theme.js"></script>
   <script src="../../block.js"></script>
+  <script src="brain-r2.js"></script>
   <script src="../../error-handler/link-checker.js"></script>
   <style>
     .article-container {
@@ -654,7 +655,7 @@
         
         for (const jsonPath of directPaths) {
           try {
-            const response = await fetch(jsonPath);
+            const response = await brainFetch(jsonPath);
             if (response.ok) {
               const data = await response.json();
               if (data.content || data.meta) {
@@ -702,7 +703,7 @@
       for (const fileName of testFiles) {
         try {
           const fullPath = basePath + fileName;
-          const response = await fetch(fullPath);
+          const response = await brainFetch(fullPath);
           if (response.ok) {
             const data = await response.json();
             files.push({ 
@@ -759,7 +760,7 @@
         displayArticle(index, article.data);
       } else {
         try {
-          const response = await fetch(article.path);
+          const response = await brainFetch(article.path);
           const data = await response.json();
           article.data = data;
           displayArticle(index, data);
