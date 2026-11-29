@@ -27,7 +27,9 @@ export const CONFIG = {
   // Base URL where those JSON files live. Empty = same origin as this page
   // (e.g. https://yourdomain.com/). file_path from quiz_bookmarks is resolved
   // relative to this. Set it if your JSONs live under a sub-path or CDN.
-  QUESTION_FILE_BASE: '/quizx/Brain/',
+  // Question JSON files are served from Cloudflare R2. The URL is read from
+// ../Brain/brain-r2.js (single place to change it); the literal is a fallback.
+QUESTION_FILE_BASE: ((typeof globalThis !== 'undefined' && globalThis.BRAIN_R2_BASE_URL) || 'https://questions.afrahtafreeh.site') + '/',
   // URL of your file manifest / website metadata JSON that lists the question
   // bank folders + files (used to build the "Question Bank Folder" dropdown).
   // Leave empty to hide that source until configured.
