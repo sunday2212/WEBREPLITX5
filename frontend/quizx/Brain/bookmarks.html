@@ -15,6 +15,7 @@
   <script src="../../supabase-config.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
+  <script src="brain-r2.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
 
@@ -622,7 +623,7 @@
     async function getQuestionText(filePath, questionIndex) {
       if (!questionCache[filePath]) {
         try {
-          const response = await fetch(filePath);
+          const response = await brainFetch(filePath);
           if (!response.ok) throw new Error('not found');
           const data = await response.json();
           const rawQs = data.questions || (Array.isArray(data) ? data : []);
