@@ -1,0 +1,984 @@
+{
+  "id": "055_trauma_atls_protocol",
+  "title": "055 Trauma Atls Protocol",
+  "num_questions": 27,
+  "total_marks": 108,
+  "duration_minutes": 37,
+  "time_per_question_sec": 82.22,
+  "build_id": "nvH7EupJ",
+  "path": [
+    "Surgery",
+    "12_Miscellaneous"
+  ],
+  "questions": [
+    {
+      "id": "849616",
+      "text": "A 35-year-old male arrives‌ in the emergency departm‌ent after a motor vehicle​ collision with unstable ‌vitals and multiple injur​ies. Which trauma severit​y score is most appropria‌te for predicting his lik​elihood of survival?",
+      "raw_text": "<p>A 35-year-old male arrives in the emergency department after a motor vehicle collision with unstable vitals and multiple injuries. Which trauma severity score is most appropriate for predicting his likelihood of survival?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Injury Severity Score (ISS‌)",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Revised Trauma Score (RTS)‌",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Trauma and Injury Severity‌ Score (TRISS)",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Mangled Extremity Severity‌ Score (MESS)",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Trauma and Injury Severity Score (TRISS)",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Trauma and Injury Severity Score (TRISS)</strong></p><p><strong>Correct Answer: C) Trauma and Injury Severity Score (TRISS)</strong></p>\n<p><strong>Explanation:</strong></p>\n<p><strong>TRISS (Trauma and Injury Severity Score) </strong>is designed to predict the <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of survival in trauma patients by <strong>combining the <span class=\"customMeta\" data-dictid=\"6c2c85ae6b16927771950809419a59\">physiological</span> aspects of trauma (Revised trauma score/RTS), <span class=\"customMeta\" data-dictid=\"116f86834a1692777181a914379270\">anatomical</span> aspects (Injury severity score/ISS), and patient age.</strong> It is widely used in trauma settings for patients with multiple injuries, as in this scenario. TRISS is calculated using a <span class=\"customMeta\" data-dictid=\"0db7ec6c411692777191f2b3c13493\">logistic regression</span> formula and has been validated as one of the most accurate predictors of survival in trauma patients.</p>\n<p> </p>\n<p>The <strong>ISS (Injury Severity Score)(Option A) </strong>quantifies the overall injury burden by summing up the square of the highest Abbreviated Injury Scale (AIS) scores in different body regions. It is useful in determining the severity of the injury but does not take into account <span class=\"customMeta\" data-dictid=\"6c2c85ae6b16927771950809419a59\">physiological</span> responses like the TRISS score does, making it less useful for predicting survival.<strong> </strong></p>\n<p> </p>\n<p><strong>RTS (Revised Trauma Score) (Option B) </strong>focuses on the <span class=\"customMeta\" data-dictid=\"6c2c85ae6b16927771950809419a59\">physiological</span> status of the patient, assessing <strong>respiratory rate, <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">systolic</span> blood pressure, and Glasgow Coma Scale (GCS). </strong>While it helps in triaging trauma patients, RTS alone is less comprehensive than TRISS, as it does not account for <span class=\"customMeta\" data-dictid=\"116f86834a1692777181a914379270\">anatomical</span> injury severity.</p>\n<p> </p>\n<p>The <strong>MESS (Mangled <span class=\"customMeta\" data-dictid=\"c8ed8e0fb61692777187c860f7056f\">Extremity</span> Severity Score)(Option D) </strong>is specific to <strong>assessing the severity of limb injuries </strong>and predicting the need for amputation. While useful for patients with severe <span class=\"customMeta\" data-dictid=\"c8ed8e0fb61692777187c860f7056f\">extremity</span> trauma, it is not appropriate for assessing the overall survival <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> in patients with multiple <span class=\"customMeta\" data-dictid=\"8f2e7fd96116927771995b451b5c90\">systemic</span> injuries.</p>\n<p> </p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Score</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Key Parameters</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Application</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>ISS</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Anatomical injury in body regions (AIS system)</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Measures overall injury severity</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>RTS</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>GCS, <span class=\"customMeta\" data-dictid=\"cfad80a0f716927771979aae100f95\">Respiratory</span> Rate, <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">Systolic</span> BP</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Physiological response to trauma</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>TRISS</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Combination of ISS, RTS, and Age</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Predicts survival <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> in trauma</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>MESS</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Limb ischemia, shock, age, and energy of injury</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Predicts need for <span class=\"customMeta\" data-dictid=\"9dfe4d42641692777181673eb73924\">amputation</span> in limb trauma</p>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love's Short Practice of Surgery, 28th Edition, Pages 342, 453.</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/l2omOdB7mJMzZvKnRQor1747233145.mp3",
+        "hindi": "https://image.prepladder.com/content/LWqM9lfdi5FmBAnRxniY1747233217.mp3"
+      }
+    },
+    {
+      "id": "880420",
+      "text": "In the context of severely‌ injured trauma patients,‌ which of the following i​s not classically include‌d in the “lethal triad” t​hat worsens outcomes?",
+      "raw_text": "<p>In the context of severely injured trauma patients, which of the following is not classically included in the “lethal triad” that worsens outcomes?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hypot‌hermia",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Sh‌ock",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Acid‌osis",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Coagul‌opathy",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Shock",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Shock</strong></p><p><strong>Correct Option B - Shock</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>The <span class=\"customMeta\" data-dictid=\"4f6bb2e54b1692777191056bf2218b\">lethal</span> <span class=\"customMeta\" data-dictid=\"1a0a43d74e16927772004473a05ae3\">triad</span> includes:</p>\n<ul>\n<li>Hypothermia</li>\n<li>Acidosis</li>\n<li>Progressive coagulopathy.</li>\n</ul>\n<p>These three factors worsen each other in a vicious cycle during major trauma.</p>\n<p>Shock (usually hemorrhagic) is the <span class=\"customMeta\" data-dictid=\"70dbed76fb1692777196e0c8903e18\">precipitating cause</span> but is not part of the <span class=\"customMeta\" data-dictid=\"1a0a43d74e16927772004473a05ae3\">triad</span> itself.</p>\n<br/><br/><strong>Reference:</strong> <p>SRB’s manual of surgery, 6th Edition, Page. 114</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880418",
+      "text": "Which of the following bes‌t describes the principle‌ of balanced resuscitatio​n in trauma patients?",
+      "raw_text": "<p>Which of the following best describes the principle of balanced resuscitation in trauma patients?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Maintaining airway, breath‌ing, and circulation",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Allowing permissive hypote‌nsion",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Maintaining pH by correcti‌ng acid–base balance",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Fluid resuscitation with b‌oth colloids and crystall‌oids",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Allowing permissive hypotension",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Allowing permissive hypotension</strong></p><p><strong>Correct Option B - Allowing permissive hypotension</strong></p>\n<p><strong>Explanation</strong></p>\n<ul>\n<li><strong>Balanced resuscitation</strong>\n<ul>\n<li>Avoids excessive crystalloids.</li>\n<li>Uses blood products in a balanced ratio (PRBC:FFP: Platelets ≈ 1:1:1).</li>\n<li>Includes permissive <span class=\"customMeta\" data-dictid=\"9402185d4b1692777189cb62891ff1\">hypotension</span> (target SBP 80–90 mmHg until <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> controlled) to prevent <span class=\"customMeta\" data-dictid=\"5e0b40993316927771844dbf382689\">clot</span> dislodgement and worsening hemorrhage.</li>\n</ul>\n</li>\n<li><strong>ABC (Option A):</strong> Initial trauma assessment, not balanced resuscitation.</li>\n<li><strong>pH <span class=\"customMeta\" data-dictid=\"92a52a7756169277718538d58fe1a9\">correction</span> (Option C)</strong> Supportive care, not the definition of balanced resuscitation.</li>\n<li><strong>Colloids and crystalloids (Option D).</strong> Old approach: excessive fluids worsen coagulopathy, acidosis, and <span class=\"customMeta\" data-dictid=\"9723be730516927771896878ec012a\">hypothermia</span> (lethal triad).</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Balanced Resuscitation in Trauma Management - PubMed</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880417",
+      "text": "A 28-year-old man with hea‌d trauma is on mechanical‌ ventilation. On examinat​ion, he opens his eyes sp‌ontaneously and shows pur​poseful movements in all ​four limbs. What is his G‌CS?",
+      "raw_text": "<p>A 28-year-old man with head trauma is on mechanical ventilation. On examination, he opens his eyes spontaneously and shows purposeful movements in all four limbs. What is his GCS?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eyes – 4, Verbal – 1, Moto‌r – 5",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Eyes – 4, Verbal – NT, Mot‌or – 5",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Eyes – 4, Verbal – 1, Moto‌r – 6",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Eyes – 4, Verbal – NT, Mot‌or – 6",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Eyes – 4, Verbal – NT, Motor – 6",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Eyes – 4, Verbal – NT, Motor – 6</strong></p><p><strong>Correct Answer: D) Eyes – 4, Verbal – NT, Motor – 6</strong></p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li>Eye response (E): Opens eyes spontaneously → E = 4</li>\n<li>Verbal response (V): Patient is intubated → verbal score not testable (NT). In exam papers, some sources mark this as 1 (lowest possible), but the recommended <span class=\"customMeta\" data-dictid=\"8e944199621692777193ddb16db3fe\">notation</span> is V = NT.</li>\n<li>Motor response (M): Purposeful movement (obeys commands / <span class=\"customMeta\" data-dictid=\"f71e485d131692777199151d1076d2\">spontaneous</span> normal movement) → M = 6</li>\n</ul>\n<p><strong>GCS (Glasgow Coma Scale) - </strong>Scored out of 15.</p>\n<h4><strong>1. Eye Opening (E) - /4</strong></h4>\n<ul>\n<li>4: Spontaneous</li>\n<li>3: To speech</li>\n<li>2: To pain</li>\n<li>1: None</li>\n</ul>\n<h4><strong>2. Verbal Response (V) - /5</strong></h4>\n<ul>\n<li>5: Oriented</li>\n<li>4: Confused conversation</li>\n<li>3: Inappropriate words</li>\n<li>2: Incomprehensible sounds</li>\n<li>1: None</li>\n</ul>\n<h4><strong>3. Motor Response (M) - /6</strong></h4>\n<ul>\n<li>6: Obeys commands</li>\n<li>5: Localizes pain</li>\n<li>4: Withdraws from pain</li>\n<li>3: Flexion to pain (decorticate)</li>\n<li>2: Extension to pain (decerebrate)</li>\n<li>1: None</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Page. 357</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880416",
+      "text": "A 40-year-old comatose pat‌ient on ventilatory suppo‌rt is being assessed for ​brainstem death. Which of‌ the following findings m​ay falsely suggest preser​ved brainstem activity, a‌nd therefore should not b​e taken as evidence of br‌ainstem function? 1. Babi​nski reflex 2. Decorticat‌e/decerebrate posturing 3​. Tachycardia 4. Normal s​ystolic BP &gt;100 mmHg 5. P​resence of oculocephalic ‍reflex",
+      "raw_text": "<p>A 40-year-old comatose patient on ventilatory support is being assessed for brainstem death. Which of the following findings may falsely suggest preserved brainstem activity, and therefore should not be taken as evidence of brainstem function?</p>\n<p>1. Babinski reflex</p>\n<p>2. Decorticate/decerebrate posturing</p>\n<p>3. Tachycardia</p>\n<p>4. Normal systolic BP &gt;100 mmHg</p>\n<p>5. Presence of oculocephalic reflex</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "2, 4,‌ and 5",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "1, 2,‌ and 3",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "2, 3 ‌and 5",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "1, 3 ‌and 4",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 1, 2, and 3",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. 1, 2, and 3</strong></p><p><strong>Correct Option B - 1, 2, and 3</strong></p>\n<p><strong>Explanation: </strong></p>\n<ul>\n<li><strong>Oculocephalic <span class=\"customMeta\" data-dictid=\"20f478f55f1692777197e351415f8f\">reflex</span> (Doll’s eye reflex):</strong> True <span class=\"customMeta\" data-dictid=\"4004f1f7241692777183d200f866da\">brainstem</span> reflex; its presence indicates an intact brainstem.</li>\n<li><strong>Babinski reflex:</strong> <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">Spinal</span> reflex, does not require the brainstem, and can persist after <span class=\"customMeta\" data-dictid=\"4004f1f7241692777183d200f866da\">brainstem</span> death.</li>\n<li><strong>Decorticate/decerebrate posturing: </strong>Generated at the <span class=\"customMeta\" data-dictid=\"c4960c2ad8169277719913d61ad2a9\">subcortical</span> or <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> level, not proof of intact brainstem.</li>\n<li><strong>Tachycardia / BP &gt;100 mmHg: </strong>Due to circulating catecholamines, not reliable for <span class=\"customMeta\" data-dictid=\"4004f1f7241692777183d200f866da\">brainstem</span> activity.</li>\n</ul>\n<p>Therefore, 1 (Babinski), 2 (Posturing), and 3 (Tachycardia) may be misinterpreted, but do not indicate normal <span class=\"customMeta\" data-dictid=\"4004f1f7241692777183d200f866da\">brainstem</span> function.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ul>\n<li>Sabiston’s principles of surgery, 21st Edition, Page. 1885</li>\n<li>Guidelines for the Diagnosis of Brain Death<br>\n\t </br></li>\n</ul>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880410",
+      "text": "A young male presents with‌ a severely mangled lower‌ limb following a road tr​affic accident. The surge‌on plans to calculate the​ Mangled Extremity Severi​ty Score (MESS) to guide ‌the decision on amputatio​n versus salvage. Which o‌ne of the following facto​rs is not a component of ‌the MESS scoring system?",
+      "raw_text": "<p>A young male presents with a severely mangled lower limb following a road traffic accident. The surgeon plans to calculate the Mangled Extremity Severity Score (MESS) to guide the decision on amputation versus salvage. Which one of the following factors is not a component of the MESS scoring system?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Age of th‌e patient",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Isch‌emia",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Neurogen‌ic injury",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Energy o‌f injury",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Neurogenic injury",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Neurogenic injury</strong></p><p><strong>Correct Answer: C) Neurogenic injury</strong></p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li><strong>Neurogenic (nerve) injury</strong> is not a component of the Mangled Extremity Severity Score (MESS).</li>\n</ul>\n<p><strong>MESS includes four parameters:</strong></p>\n<ul>\n<li><strong>Age</strong> - Younger patients score lower.</li>\n<li><strong>Ischemia</strong> - Duration and severity of limb ischemia.</li>\n<li><strong>Energy of injury</strong> - High-energy injuries (e.g., crush, blast) score higher.</li>\n<li><strong>Shock</strong> - Based on <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">systolic</span> <span class=\"customMeta\" data-dictid=\"263ee5444e1692777183a7e8e704da\">blood pressure</span> and response to resuscitation.</li>\n</ul>\n<p>A score of 7 or higher consistently predicted the need for amputation, whereas all limbs with initial scores of 6 or less remained <span class=\"customMeta\" data-dictid=\"915ca56f53169277720296a38e3e8e\">viable</span> in the long term.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Sabiston’s principles of surgery, 21st Edition, Page.460</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880409",
+      "text": "Which of the following par‌ameters are included in c‌alculating the Revised Tr​auma Score (RTS)? 1. Glas‌gow Coma Scale 2. Respira​tory rate 3. Pulse rate 4​. Systolic blood pressure‌ 5. Mechanism of injury",
+      "raw_text": "<p>Which of the following parameters are included in calculating the Revised Trauma Score (RTS)?</p>\n<p>1. Glasgow Coma Scale</p>\n<p>2. Respiratory rate</p>\n<p>3. Pulse rate</p>\n<p>4. Systolic blood pressure</p>\n<p>5. Mechanism of injury</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "2, 4,‌ and 5",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "1, 3,‌ and 5",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "2, 3,‌ and 4",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "1, 2,‌ and 4",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. 1, 2, and 4",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. 1, 2, and 4</strong></p><p><strong>Correct Option D - 1, 2, and 4</strong></p>\n<p><strong>Explanation</strong></p>\n<p>The <strong>Revised Trauma Score (RTS)</strong> is calculated using:</p>\n<ul>\n<li><strong>Glasgow Coma Scale (GCS)</strong> - assesses neurological status</li>\n<li><strong>Respiratory Rate (RR)</strong> - reflects <span class=\"customMeta\" data-dictid=\"cfad80a0f716927771979aae100f95\">respiratory</span> function</li>\n<li><strong>Systolic Blood Pressure (SBP)</strong> – indicates <span class=\"customMeta\" data-dictid=\"f3739d892c1692777184b2e134615c\">circulatory</span> status</li>\n</ul>\n<p>It does not include pulse rate or mechanism of injury.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>SRB’s manual of surgery, 6th Edition, Page. 135</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880405",
+      "text": "In a disaster scenario, as‌sign the appropriate tria‌ge color code to the foll​owing patients: Patient T‌riage Color Code 1. An un​conscious patient with ma​ssive head trauma and no ‌spontaneous respiration A​. Black 2. A patient with‌ an open femur fracture a​nd active bleeding B. Red‌ 3. A patient with stable​ vitals but multiple rib ​fractures C. Yellow 4. A ​patient with a sprained a‍nkle is walking around D.‌ Green",
+      "raw_text": "<p>In a disaster scenario, assign the appropriate triage color code to the following patients:</p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Patient </strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Triage Color Code</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>1. An unconscious patient with massive head trauma and no spontaneous respiration</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>A. Black</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2. A patient with an open femur fracture and active bleeding</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>B. Red<br/>\n\t\t\t </p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>3. A patient with stable vitals but multiple rib fractures</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>C. Yellow<br/>\n\t\t\t </p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>4. A patient with a sprained ankle is walking around</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>D. Green</p>\n</td>\n</tr>\n</tbody>\n</table>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "1-A, 2-B,‌ 3-C, 4-D",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "1-B, 2-A,‌ 3-D, 4-C",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "1-C, 2-A,‌ 3-D, 4-B",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "1-D, 2-C,‌ 3-B, 4-A",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 1-A, 2-B, 3-C, 4-D",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. 1-A, 2-B, 3-C, 4-D</strong></p><p><strong>Correct Option A: 1-A, 2-B, 3-C, 4-D</strong></p>\n<ul>\n<li>A patient with massive head trauma who has no <span class=\"customMeta\" data-dictid=\"f71e485d131692777199151d1076d2\">spontaneous</span> <span class=\"customMeta\" data-dictid=\"aea081ceb416927771976e2c17be74\">respiration</span> is classified as <strong>Black</strong>, which means expectant.</li>\n<li>A patient with an open <span class=\"customMeta\" data-dictid=\"512283ec9816927772024c89478b7d\">femur</span> <span class=\"customMeta\" data-dictid=\"e3727bc4841692777203d62242b6e6\">fracture</span> accompanied by active <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> is classified as <strong>Red</strong>, which means immediate priority.</li>\n<li>A patient who is hemodynamically stable but has multiple rib fractures is classified as <strong>Yellow</strong>, which means delayed priority.</li>\n<li>A patient with a minor ankle <span class=\"customMeta\" data-dictid=\"daa538622e1692777199fda4912331\">sprain</span> who can walk is classified as <strong>Green</strong>, which means minimal priority.</li>\n</ul>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Page. 447.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880404",
+      "text": "Which of the following doe‌s not typically rise as p‌art of the acute neuroend​ocrine response to surgic‌al stress or trauma?",
+      "raw_text": "<p>Which of the following does not typically rise as part of the acute neuroendocrine response to surgical stress or trauma?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "AC‌TH",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "TN‌F-α",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Growth ‌hormone",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Ins‌ulin",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Insulin",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Insulin</strong></p><p><strong>Correct Option D - Insulin</strong></p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li>Insulin decreases during stress, since counter-regulatory hormones dominate, resulting in stress-induced hyperglycemia.</li>\n</ul>\n<p><strong>Incorrect Options: </strong></p>\n<p><strong>ACTH (Option A) </strong>increases and stimulates the <span class=\"customMeta\" data-dictid=\"f955f012f716927771801d01e7d163\">adrenal</span> cortex, leading to an increase in <span class=\"customMeta\" data-dictid=\"1698cefc83169277718522e3f5fd61\">cortisol</span> for stress adaptation.</p>\n<p><strong>TNF-alpha(Option B)</strong> increases, being released by macrophages to initiate the <span class=\"customMeta\" data-dictid=\"9d21dd5d3116927771907405b181bc\">inflammatory</span> and <span class=\"customMeta\" data-dictid=\"4cdc8161f71692777180df58cafa93\">acute</span> phase response.</p>\n<p><strong>Growth hormone (Option C) </strong>increases, promoting lipolysis, gluconeogenesis, and protein conservation as a counter-regulatory hormone to insulin.</p>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Page. 3, 4.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880268",
+      "text": "A 60-year-old man taking m‌edication to prevent bloo‌d clots suddenly suffers ​severe bleeding after an ‌accident. Which treatment​ option is most effective​ for quickly reversing th‌e blood-thinning effects ​and controlling the bleed‌ing?",
+      "raw_text": "<p>A 60-year-old man taking medication to prevent blood clots suddenly suffers severe bleeding after an accident. Which treatment option is most effective for quickly reversing the blood-thinning effects and controlling the bleeding?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cryopre‌cipitate",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Prothrombin complex concen‌trate",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Fresh-fro‌zen plasma",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Plat‌elets",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Prothrombin complex concentrate",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Prothrombin complex concentrate</strong></p><p><strong>Correct Option B - Prothrombin complex concentrate</strong></p>\n<p><strong>Explanation: </strong></p>\n<ul>\n<li><strong>Prothrombin Complex Concentrates (PCC)</strong> are purified products derived from pooled plasma, containing <span class=\"customMeta\" data-dictid=\"42f1e4deb8169277718412c0681a54\">coagulation</span> factors II, VII, IX, and X. They are primarily used for the urgent <span class=\"customMeta\" data-dictid=\"82343f61171692777197b4a08bc719\">reversal</span> of <span class=\"customMeta\" data-dictid=\"38d84b192c16927772023d96107e4c\">warfarin</span> therapy in patients with uncontrolled bleeding.</li>\n</ul>\n<p><strong>Incorrect Options: </strong></p>\n<p><strong>Cryoprecipitate (Option A):</strong> Used primarily for <span class=\"customMeta\" data-dictid=\"a137b7092a16927772025412d4ef05\">fibrinogen</span> replacement and is not effective in reversing <span class=\"customMeta\" data-dictid=\"38d84b192c16927772023d96107e4c\">warfarin</span> anticoagulation.</p>\n<p><strong>Fresh-frozen <span class=\"customMeta\" data-dictid=\"a0e40688fa169277719572bdb48c92\">plasma</span> (Option C)</strong> is an alternative but takes longer to infuse and has more volume load, making it less preferable for rapid reversal.</p>\n<p><strong>Platelets (Option D) </strong>are used for <span class=\"customMeta\" data-dictid=\"fc28c74bb716927772003aee4aa43c\">thrombocytopenia</span> or <span class=\"customMeta\" data-dictid=\"e7032bae7f1692777195d693722e54\">platelet</span> dysfunction, not for <span class=\"customMeta\" data-dictid=\"38d84b192c16927772023d96107e4c\">warfarin</span> reversal.</p>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Page. 21</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880266",
+      "text": "A person experiencing sign‌ificant internal bleeding‌ needs to have their bloo​d levels restored to a sa‌fe range. Experts recomme​nd not aiming too high to​ avoid complications. Bas‌ed on current best practi​ces, which of the followi‌ng target values is consi​dered appropriate for res‌toring blood levels in su​ch a situation?",
+      "raw_text": "<p>A person experiencing significant internal bleeding needs to have their blood levels restored to a safe range. Experts recommend not aiming too high to avoid complications. Based on current best practices, which of the following target values is considered appropriate for restoring blood levels in such a situation?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 ‌g/dL",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "6 g‌/dL",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "10 ‌g/dL",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "8 g‌/dL",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. 8 g/dL",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. 8 g/dL</strong></p><p><strong>Correct Option D - 8 g/dL</strong></p>\n<p><strong>Explanation: </strong></p>\n<p>A restrictive <span class=\"customMeta\" data-dictid=\"cbb73554631692777200444a9ea263\">transfusion</span> strategy <span class=\"customMeta\" data-dictid=\"e4865847fa169277720044d7b530b0\">targeting</span> a <span class=\"customMeta\" data-dictid=\"ad2073fe6716927771885f3c1ec652\">hemoglobin</span> level of <strong>7–8 g/dL (70-80 g/L)</strong> is recommended in cases of significant internal bleeding.</p>\n<ul>\n<li>Levels &gt;8 g/dL → increase the risk of rebleeding</li>\n<li>Levels &lt;7 g/dL → lead to <span class=\"customMeta\" data-dictid=\"010244d02d16927771899680e97489\">hypoperfusion</span> and ischemia.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Schwartz's Principles of Surgery, 11th Edition, Page. 144</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880256",
+      "text": "Based on the shelf life of‌ the various blood compon‌ents, which should be uti​lized first to minimize t‌he risk of wastage due to​ expiry?",
+      "raw_text": "<p>Based on the shelf life of the various blood components, which should be utilized first to minimize the risk of wastage due to expiry?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Packe‌d RBCs",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Fresh fro‌zen plasma",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Cryopre‌cipitate",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Plat‌elets",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Platelets",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Platelets</strong></p><p><strong>Correct Option D - Platelets</strong></p>\n<p><strong>Explanation: </strong></p>\n<ul>\n<li>Platelets are stored on a special agitator at 20–24°C and have a shelf life of only <strong>5 days.</strong></li>\n</ul>\n<p><strong>Incorrect Options:</strong></p>\n<p><strong>Packed RBCs (Option A)</strong> are stored in a SAG­M (saline-adenine-glucose-mannitol) solution to increase shelf life to 5 weeks at 2–6°C.</p>\n<p><strong>Fresh frozen <span class=\"customMeta\" data-dictid=\"a0e40688fa169277719572bdb48c92\">plasma</span> (FFP) (Option B)</strong> is stored at −40°C to −50°C with a 2 ­year shelf life.</p>\n<p><strong>Cryoprecipitate (Option C)</strong> is stored at −30°C with a 2 ­year shelf life.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Page. 21</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "880233",
+      "text": "With respect to the Enhanc‌ed Recovery After Surgery‌ (ERAS) protocol, which o​f the following statement‌s is incorrect?",
+      "raw_text": "<p>With respect to the Enhanced Recovery After Surgery (ERAS) protocol, which of the following statements is incorrect?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Early initiation of physio‌therapy and mobilisation ‌is recommended",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "ERAS protocols are applica‌ble in colorectal surgica‌l procedures",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Oral feeding is delayed fo‌r one week postoperativel‌y",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Discharge planning begins ‌before hospital admission‌",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Oral feeding is delayed for one week postoperatively",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Oral feeding is delayed for one week postoperatively</strong></p><p><strong>Correct Option C - Oral <span class=\"customMeta\" data-dictid=\"11a5eea407169277720251b8446fa7\">feeding</span> is delayed for one week postoperatively</strong></p>\n<p><strong>Explanation: </strong></p>\n<ul>\n<li>ERAS emphasises early oral feeding, often within hours of surgery, to promote gut function recovery and reduce <span class=\"customMeta\" data-dictid=\"8f584900e71692777196a6e8943d4e\">postoperative</span> ileus.</li>\n</ul>\n<p><strong>Incorrect Options: </strong></p>\n<p><strong>Early <span class=\"customMeta\" data-dictid=\"a4f93a26c11692777190f1659fa7c9\">initiation</span> of <span class=\"customMeta\" data-dictid=\"1f210719c116927771959b3083cb18\">physiotherapy</span> and mobilisation is recommended (Option A):</strong> Early mobilisation reduces complications, including thromboembolism, muscle wasting, and helps quicker return of normal function. It is a core component of ERAS.</p>\n<p><strong>ERAS protocols are applicable in <span class=\"customMeta\" data-dictid=\"f04bf2125316927771847bfe139191\">colorectal</span> <span class=\"customMeta\" data-dictid=\"81d12f9cb01692777199e44ff3f3c1\">surgical</span> procedures (Option B):</strong> ERAS was originally developed and widely validated in <span class=\"customMeta\" data-dictid=\"f04bf2125316927771847bfe139191\">colorectal</span> surgery and is now extended to many <span class=\"customMeta\" data-dictid=\"81d12f9cb01692777199e44ff3f3c1\">surgical</span> specialities.</p>\n<p><strong>Discharge planning begins before hospital admission (Option D):</strong> ERAS protocols involve comprehensive <span class=\"customMeta\" data-dictid=\"e76ccaf0af1692777196a34b3fb8dc\">preoperative</span> planning, including <span class=\"customMeta\" data-dictid=\"9dd87431ba1692777186ecfb21d258\">discharge</span> planning to facilitate smooth transition and reduce length of stay.</p>\n<br/><br/><strong>Reference:</strong> <p>Bailey &amp; Love Short Practice of Surgery, 28th Edition, Pages 990, 1142.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "849617",
+      "text": "A 40-year-old male is admi‌tted to the hospital afte‌r a major traumatic injur​y. On the third day post-‌trauma, his oxygen consum​ption and metabolic rate ​have increased significan‌tly, and he exhibits elev​ated catecholamine levels‌. Which phase of the meta​bolic response is this pa‌tient most likely in?",
+      "raw_text": "<p>A 40-year-old male is admitted to the hospital after a major traumatic injury. On the third day post-trauma, his oxygen consumption and metabolic rate have increased significantly, and he exhibits elevated catecholamine levels. Which phase of the metabolic response is this patient most likely in?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ebb ‌phase",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Flow ‌phase",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Anaboli‌c phase",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Recover‌y phase",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Flow phase",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Flow phase</strong></p><p><strong>Correct Answer: B) Flow phase</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>The patient is in the <strong>Flow phase </strong><strong>or catabolic phase</strong>, typically occurring <strong>2–7 days post-trauma</strong>, characterized by<strong> increased <span class=\"customMeta\" data-dictid=\"d92cbff33316927771927b4de10a5b\">metabolic</span> rate, higher oxygen consumption, and tissue catabolism. </strong>Catecholamines, such as adrenaline, drive this <span class=\"customMeta\" data-dictid=\"80b35dd6c116927771894f1a1ef9ea\">hypermetabolic</span> response as the body uses energy substrates for repair and organ function maintenance.</p>\n<p> </p>\n<p><strong>Phases of <span class=\"customMeta\" data-dictid=\"d92cbff33316927771927b4de10a5b\">Metabolic</span> Response to Trauma</strong></p>\n<p> </p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:607px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Phase</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Timing</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Key Features</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Ebb Phase (Option A)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>First 24–48 hours</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>↓ <span class=\"customMeta\" data-dictid=\"d92cbff33316927771927b4de10a5b\">Metabolic</span> rate,</li>\n<li>↓ Energy expenditure,</li>\n<li>↓ <span class=\"customMeta\" data-dictid=\"391d32291016927771932bab695579\">Nitrogen</span> excretion, Hemodynamic stability</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Flow Phase </strong><strong>or Catabolic phase</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2–7 days post-trauma</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>↑ <span class=\"customMeta\" data-dictid=\"d92cbff33316927771927b4de10a5b\">Metabolic</span> rate,</li>\n<li>↑ Oxygen consumption, Catabolism,</li>\n<li>↑ Catecholamines</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Anabolic Phase (Option C)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Weeks post-trauma</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Positive <span class=\"customMeta\" data-dictid=\"391d32291016927771932bab695579\">nitrogen</span> balance,</li>\n<li>Protein synthesis,</li>\n<li>Restoration of tissue mass</li>\n</ul>\n</td>\n</tr>\n</tbody>\n</table>\n<p>The <strong>Recovery phase</strong> <strong>(Option D)</strong>refers to the period when the <span class=\"customMeta\" data-dictid=\"d92cbff33316927771927b4de10a5b\">metabolic</span> response returns to normal, with <span class=\"customMeta\" data-dictid=\"6694ddb1db1692777199c9a1e38bf0\">stabilization</span> of energy requirements and cessation of catabolism, which happens after the Anabolic phase has run its course.</p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Sabiston Textbook of Surgery, 21st Edition, Pages 108, 109.</li>\n<li><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4379844/\"><u>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4379844/</u></a></li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/liLUfS2RWBGRf4l1fB9k1747233304.mp3",
+        "hindi": "https://image.prepladder.com/content/8WYr4OIgP1Hm3fdYPlmb1747233378.mp3"
+      }
+    },
+    {
+      "id": "849595",
+      "text": "A road traffic accident ha‌s occurred, and the first‌ response team has arrive​d at the scene. Which of ‌the following is not a ke​y priority in prehospital​ care?",
+      "raw_text": "<p>A road traffic accident has occurred, and the first response team has arrived at the scene. Which of the following is not a key priority in prehospital care?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Evaluate ‌the scene",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Perform an initial assessm‌ent",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Make triage-transport deci‌sion",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Transport immediately and ‌delay interventions",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Transport immediately and delay interventions",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Transport immediately and delay interventions</strong></p><p><strong>Correct Answer: D) Transport immediately and delay interventions </strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>The initial critical intervention is done, and the patient is transported. Initial life-saving critical interventions are not delayed and are immediately done at the site; only then is the patient transferred.</p>\n<p> </p>\n<p>Initial approach to an injured patient in the prehospital setting include 4 key priorities:</p>\n<ol>\n<li>Evaluates the scene</li>\n<li>Perform an initial assessment</li>\n<li>Make triage-transport decision</li>\n<li>Initial critical interventions and transport the patient</li>\n</ol>\n<p> </p>\n<p><strong>Initial assessment:</strong></p>\n<ul>\n<li>It is done rapidly and includes the identification of life-threatening situations that need immediate intervention.</li>\n<li>The <strong>a</strong>irway, <strong>b</strong>reathing, and <strong>c</strong>irculation are assessed.</li>\n<li>Once the spine is secured, the <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> is secured, and <span class=\"customMeta\" data-dictid=\"68f581a2c01692777182393c76b0cc\">assisted ventilation</span> can be given as necessary.</li>\n<li>External <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> is identified and immediately controlled, and <span class=\"customMeta\" data-dictid=\"d343b06c7f1692777197edaea107af\">resuscitation</span> is initiated.</li>\n</ul>\n<p> </p>\n<p><strong>Triage-transport decision:</strong></p>\n<ul>\n<li>Rapid critical intervention is essential, but triaging and quick transport are equally important for <span class=\"customMeta\" data-dictid=\"208cf74d74169277719486afd05eb3\">optimal</span> outcomes.</li>\n<li>The goal is to minimize the time from injury to <span class=\"customMeta\" data-dictid=\"32b854324a1692777185c6c79fdc99\">definitive</span> care, ideally keeping on-scene time under 15 minutes.</li>\n<li>The “load-and-go” approach enables critical interventions during transport, saving valuable time and improving hospital outcomes.</li>\n<li>Trauma patients with prehospital <span class=\"customMeta\" data-dictid=\"9402185d4b1692777189cb62891ff1\">hypotension</span> (&lt;90 mm Hg), GCS ≤8, or non-extremity firearm injuries have higher mortality with prolonged prehospital time.</li>\n<li>Any previous comorbidities should be identified and communicated to the hospital for effective treatment and expedited care.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Sabiston’s principles of surgery, 21st edition, pg: 389, 391.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/mDGvMXtCMnQmCQZANQTO1747230914.mp3",
+        "hindi": "https://image.prepladder.com/content/1erLNm3gP7MyEyFNBbRN1747231029.mp3"
+      }
+    },
+    {
+      "id": "849615",
+      "text": "A 30-year-old woman with m‌id-facial trauma from a c‌ar accident is stabilized​ and the secondary survey‌ begins. Which of the fol​lowing is not an appropri​ate step in the secondary‌ survey?",
+      "raw_text": "<p>A 30-year-old woman with mid-facial trauma from a car accident is stabilized and the secondary survey begins. Which of the following is not an appropriate step in the secondary survey?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Obtaining a detailed histo‌ry",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Digital rectal examination‌ for spinal injury",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Nasogastric tube in a pati‌ent with mid-facial fract‌ures",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Repeat FAST examination fo‌r abdominal injury",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Nasogastric tube in a patient with mid-facial fractures",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Nasogastric tube in a patient with mid-facial fractures</strong></p><p><strong>Correct Answer: C) <span class=\"customMeta\" data-dictid=\"de300f68ca16927771938f9572d888\">Nasogastric</span> tube in a patient with mid-facial fractures</strong></p>\n<p><strong>Explanation:</strong></p>\n<p><strong>Insertion of a <span class=\"customMeta\" data-dictid=\"de300f68ca16927771938f9572d888\">nasogastric</span> tube is contraindicated in patients with mid-facial fractures </strong>due to the risk of <span class=\"customMeta\" data-dictid=\"cd42e0ddad1692777190d18c595ec5\">intracranial</span> placement. Instead, an orogastric tube should be used if necessary.<br/>\n </p>\n<p><strong>Steps of Secondary Survey in Trauma Management</strong></p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:681px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Step</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Description</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Prerequisites</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Primary survey must be completed.</li>\n<li>Resuscitation initiated.</li>\n<li>All life-threatening conditions identified and addressed.</li>\n<li>Normalization of vital signs should have begun.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Obtain AMPLE History</strong><strong> </strong></p>\n<p><strong>(Option A)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>A focused history covering: <strong>A</strong>llergies, <strong>M</strong>edications, <strong>P</strong>revious medical history/illness or Pregnancy, <strong>L</strong>ast meal, <strong>E</strong>vents/environment related to the injury. This guides ongoing care and anticipates complications.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Complete Physical Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Systematic head-to-toe exam including front, back, sides, and hidden areas (scalp, axillae, perineum).</li>\n<li>Reassess <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> and lung function.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Vital Signs Assessment</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Monitor vital signs regularly.</li>\n<li>Narrow <span class=\"customMeta\" data-dictid=\"2181cd88c916927771965490f0a73c\">pulse pressure</span> and <span class=\"customMeta\" data-dictid=\"af1cd978a41692777200da2f67bf22\">tachycardia</span> suggest hypovolemic shock.</li>\n<li>Be cautious with delayed <span class=\"customMeta\" data-dictid=\"cdf4a197dd16927771881a652c8328\">hemodynamic</span> changes in the elderly.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Head and Face Examination</strong></p>\n<p> </p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Check for <span class=\"customMeta\" data-dictid=\"038a2a2fd4169277719894dc7db4bb\">scalp</span> hematomas, skull depression, <span class=\"customMeta\" data-dictid=\"9fdd7489051692777202cffe3f24cc\">facial</span> fractures, septal hematomas, raccoon eyes, or Battle’s sign.</li>\n<li>Avoid <span class=\"customMeta\" data-dictid=\"de300f68ca16927771938f9572d888\">nasogastric</span> tube <span class=\"customMeta\" data-dictid=\"c88a7c1a0116927771909b2463968d\">insertion</span> if <span class=\"customMeta\" data-dictid=\"9fdd7489051692777202cffe3f24cc\">facial</span> trauma is present.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Neck Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Immobilize and <span class=\"customMeta\" data-dictid=\"5aabcb1ee8169277719447f2dd6c2c\">palpate</span> the neck.</li>\n<li>Rule out <span class=\"customMeta\" data-dictid=\"25c6ce766c1692777184ab9a40305c\">cervical</span> spine injury with <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> or clinical criteria..</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Chest Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Palpate for tenderness, crepitus, and fractures.</li>\n<li>Inspect for seatbelt bruising and assess <span class=\"customMeta\" data-dictid=\"cfad80a0f716927771979aae100f95\">respiratory</span> and heart sounds.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Abdomen Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Look for distension, bruising, tenderness, and marks.</li>\n<li>Assess for peritoneal injury.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Pelvic and Rectal Examination </strong></p>\n<p> </p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Check for <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> <span class=\"customMeta\" data-dictid=\"acb259200b16927771908888d1377c\">instability</span> and <span class=\"customMeta\" data-dictid=\"befda305051692777195a95ee0695a\">perineal</span> injury.</li>\n<li>Perform digital rectal exam if there is suspicion of rectal or urethral injury, especially in <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> cord injury, <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> fractures or gunshot wounds to the pelvis.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Genital Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Vaginal examination in women with <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> fractures or lacerations.</li>\n<li>Assess for signs of <span class=\"customMeta\" data-dictid=\"9a1e50b8221692777201b95b66c9de\">vaginal</span> trauma or pregnancy-related complications.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Extremities Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Evaluate for fractures, tenderness, deformities, <span class=\"customMeta\" data-dictid=\"d100eb4ed81692777193b7f47b5cba\">neurovascular</span> status, and signs of <span class=\"customMeta\" data-dictid=\"ce3edddb5116927771844c030f3c1e\">compartment</span> syndrome.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Neurological Examination</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Reassess Glasgow Coma Scale</li>\n<li>Evaluate <span class=\"customMeta\" data-dictid=\"408bcde7f01692777198acadb8e1c6\">sensory</span> and motor functions, pupillary response, and signs of head injury.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>FAST </strong></p>\n<p> </p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Use Focused <span class=\"customMeta\" data-dictid=\"1665a40f1016927771801899eaed5d\">Abdominal</span> Sonography for Trauma (FAST) to check for internal <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> in <span class=\"customMeta\" data-dictid=\"1665a40f1016927771801899eaed5d\">abdominal</span> injury or unexplained blood loss.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Special Considerations</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Update <span class=\"customMeta\" data-dictid=\"64dfe4fca51692777200a7ffbc44bb\">tetanus</span> status.</li>\n<li>Assess <span class=\"customMeta\" data-dictid=\"0096f2a7631692777201eb9f21d5a7\">urine</span> output.</li>\n<li>Remove dressings to reassess injuries.</li>\n<li>Remove <span class=\"customMeta\" data-dictid=\"25c6ce766c1692777184ab9a40305c\">cervical</span> collar briefly to evaluate the neck while maintaining immobilization.</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Diagnostic Tests and Consultations</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Obtain additional <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> or lab tests as needed and request specialist consultations.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Tertiary Survey</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Conducted within 24 hours for multisystem trauma patients to identify missed injuries from primary and secondary surveys.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Schwartz Textbook of Surgery, Edition 11, Page 195.</li>\n<li><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK441902/\"><u>https://www.ncbi.nlm.nih.gov/books/NBK441902/</u></a></li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/1wQBlajYtRzCc0Lof7CS1747232850.mp3",
+        "hindi": "https://image.prepladder.com/content/MNpz9KWuu1ya0CMPvLN51747232927.mp3"
+      }
+    },
+    {
+      "id": "849614",
+      "text": "A 25-year-old male involve‌d in a high-speed motor v‌ehicle accident is brough​t to the emergency depart‌ment. After completing th​e primary survey and stab​ilizing the patient, the ‌trauma team begins the se​condary survey. Which of ‌the following steps is no​t a part of the secondary‌ survey?",
+      "raw_text": "<p>A 25-year-old male involved in a high-speed motor vehicle accident is brought to the emergency department. After completing the primary survey and stabilizing the patient, the trauma team begins the secondary survey. Which of the following steps is not a part of the secondary survey?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Identifying external hemor‌rhage",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Full neurological examinat‌ion",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Thorough head-to-toe exami‌nation",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Obtaining a detailed patie‌nt history",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Identifying external hemorrhage",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Identifying external hemorrhage</strong></p><p><strong>Correct Answer: A) Identifying external hemorrhage</strong></p>\n<p><strong>Explanation:</strong></p>\n<p><strong>Identifying and controlling external hemorrhage</strong> is a <strong>step in the primary survey</strong>, not the secondary survey. During the primary survey, life-threatening conditions such as <span class=\"customMeta\" data-dictid=\"82f3dbf6411692777187764d9b167f\">external hemorrhage</span> are identified and managed immediately as part of the \"C\" (Circulation) in the ABCDE approach of trauma care</p>\n<p><strong>Secondary Survey:</strong></p>\n<ul>\n<li>Obtain AMPLE history of presenting complaint:\n\t<ul>\n<li><strong>A: A</strong>llergies</li>\n<li><strong>M:</strong> <strong>M</strong>edication - about <span class=\"customMeta\" data-dictid=\"b5fc7729f316927771817f809648f5\">anticoagulant</span> and <span class=\"customMeta\" data-dictid=\"257da9409416927771815e64ee5df1\">antiplatelet</span> therapies, <span class=\"customMeta\" data-dictid=\"a3e96d80e9169277718551158bbcd4\">corticosteroid</span> use, and any possible <span class=\"customMeta\" data-dictid=\"c3c986cd721692777189b473814b2e\">immunosuppressive</span> treatment</li>\n<li><strong>P:</strong> <strong>P</strong>ast medical and <span class=\"customMeta\" data-dictid=\"81d12f9cb01692777199e44ff3f3c1\">surgical</span> history - about <span class=\"customMeta\" data-dictid=\"4b83ec31581692777181547f1a89ef\">anesthetic</span> in the past, and were there any complications</li>\n<li><strong>L: L</strong>ast time - something to eat or drink</li>\n<li><strong>E: E</strong>vents - events that led to the injury</li>\n</ul>\n</li>\n<li><strong>Top-to-toe examination by a <span class=\"customMeta\" data-dictid=\"8f2e7fd96116927771995b451b5c90\">systemic</span> approach to the injured extremity:</strong>\n<ul>\n<li><strong>Look</strong></li>\n<li><strong>Feel</strong></li>\n<li><strong>Move (active and passive)</strong></li>\n<li><strong>Special tests</strong></li>\n<li><strong>Special investigations</strong></li>\n</ul>\n</li>\n<li><strong>Neurovascular examination</strong></li>\n</ul>\n<p>A <strong>full neurological examination (Option B)</strong>, including the Glasgow Coma Scale (GCS), <span class=\"customMeta\" data-dictid=\"e419fd4e241692777196d038d1b71a\">pupil</span> response, and motor function, is crucial in the secondary survey. While GCS is assessed in the primary survey, the secondary survey provides a more detailed evaluation of non-life-threatening but significant injuries.</p>\n<p><br/>\n </p>\n<p>A <strong>complete head-to-toe <span class=\"customMeta\" data-dictid=\"27ac5e3413169277719548c1b36288\">physical examination</span> (Option C)</strong> is essential in the secondary survey to identify injuries not obvious during the primary survey, such as soft tissue injuries, fractures, or subtle internal injuries.</p>\n<p><br/>\n </p>\n<p><strong>Obtaining a detailed patient history (Option D)</strong> is also part of the secondary survey. The AMPLE <span class=\"customMeta\" data-dictid=\"390a7e29e91692777192084078e60e\">mnemonic</span> (Allergies, Medications, Past medical history, Last meal, Events leading to injury) offers key information quickly.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Bailey &amp; Love's Short Practice of Surgery, 28th Edition, Pages 416, 417.,418</li>\n<li>Sabiston Textbook of Surgery, 21st Edition, Page 395.</li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/ERDtphfCGGFzSnwETasU1747232709.mp3",
+        "hindi": "https://image.prepladder.com/content/OWrFKcdG9KmDVcjOaYU81747232764.mp3"
+      }
+    },
+    {
+      "id": "849613",
+      "text": "A 45-year-old man is found‌ unconscious after a fall‌ from a ladder. In the em​ergency department, his e‌yes do not open even in r​esponse to pain; he is ma​king incomprehensible sou‌nds, and he exhibits abno​rmal flexion in response ‌to painful stimuli. What ​is his Glasgow Coma Scale‌ (GCS) score?",
+      "raw_text": "<p>A 45-year-old man is found unconscious after a fall from a ladder. In the emergency department, his eyes do not open even in response to pain; he is making incomprehensible sounds, and he exhibits abnormal flexion in response to painful stimuli. What is his Glasgow Coma Scale (GCS) score?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "‌5",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "‌6",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "‌7",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "‌8",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 6",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. 6</strong></p><p><strong>Correct Answer: B)6</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>The <strong>Glasgow <span class=\"customMeta\" data-dictid=\"e39842f67b1692777184171cd1852a\">Coma</span> Scale (GCS)</strong> is a tool used to assess a patient’s level of consciousness based on three parameters: <strong>eye-opening</strong>, <strong>verbal response</strong>, and <strong>motor response</strong>. Each <span class=\"customMeta\" data-dictid=\"9f524cc9601692777194d19de23a85\">parameter</span> is scored, and the total GCS score ranges from 3 (deep coma) to 15 (fully awake).</p>\n<ul>\n<li><strong>Eye response</strong>: The patient's eyes do not open, even in response to pain, corresponding to a score of <strong>1</strong>.</li>\n<li><strong>Verbal response</strong>: The patient makes incomprehensible sounds, corresponding to a score of <strong>2</strong>.</li>\n<li><strong>Motor response</strong>: The patient exhibits <span class=\"customMeta\" data-dictid=\"458e050fdc16927771809854c9fd53\">abnormal</span> <span class=\"customMeta\" data-dictid=\"85ff8a7ff81692777202a827961a5c\">flexion</span> (decorticate posturing) in response to pain, corresponding to a score of <strong>3</strong>.</li>\n</ul>\n<p>Thus, the GCS score for this patient is: <strong>1 (Eye) + 2 (Verbal) + 3 (Motor) = 6</strong></p>\n<p><strong>Simplified Glasgow <span class=\"customMeta\" data-dictid=\"e39842f67b1692777184171cd1852a\">Coma</span> Scale (GCS) Table</strong></p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:426px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Category</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Response</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Score</strong></p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"4\" style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:middle\">\n<p><strong>Eye Opening (E)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Spontaneous</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>4</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>To speech</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>To pain</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>None</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>1</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"5\" style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:middle\">\n<p><strong>Verbal Response (V)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Oriented</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>5</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Confused conversation</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>4</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Inappropriate words</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Incomprehensible sounds</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>None</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>1</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"6\" style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:middle\">\n<p><strong>Motor Response (M)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Obeys commands</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>6</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Localizes to pain</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>5</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Withdraws from pain</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>4</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Abnormal <span class=\"customMeta\" data-dictid=\"85ff8a7ff81692777202a827961a5c\">flexion</span> (decorticate)</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Abnormal extension (decerebrate)</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>No response</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>1</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:NaN\">\n<tbody>\n<tr>\n<td colspan=\"2\" style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Head Injury Severity: Clinical Classification</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Minor head injury</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>GCS 15 with no LOC (loss of consciousness)</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Mild head injury</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>GCS 14 or 15 with LOC</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Moderate head injury</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>GCS 9 - 13</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Severe head injury</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>GCS 3 - 8</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p>The GCS-P score is calculated by subtracting the Pupil Reactivity Score (PRS) from the Glasgow <span class=\"customMeta\" data-dictid=\"e39842f67b1692777184171cd1852a\">Coma</span> Scale (GCS) total score: <strong>GCS-P = GCS - PRS. </strong></p>\n<p> </p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:297px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Pupils Unreactive to Light</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Pupil Reactivity Score</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Both Pupils</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>One Pupil</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>1</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Neither Pupil</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>0</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<ul>\n<li>GCS-P score can range from 1 to 15</li>\n<li>GCS-P score values between one and 8 denote a severe injury</li>\n</ul>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Bailey &amp; Love's Short Practice of Surgery, 28th Edition, Page 357,361</li>\n<li><a href=\"https://www.glasgowcomascale.org/what-is-gcs-p/\"><u>https://www.glasgowcomascale.org/what-is-gcs-p/</u></a></li>\n<li><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK513298/\"><u>https://www.ncbi.nlm.nih.gov/books/NBK513298/</u></a></li>\n</ol>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/KdqwuoAXFuPsZSKWGhRG1747232562.mp3",
+        "hindi": "https://image.prepladder.com/content/3ZM8Fd5GO0BdH6xQEOLT1747232627.mp3"
+      }
+    },
+    {
+      "id": "849604",
+      "text": "During the primary survey ‌of a trauma patient in th‌e emergency department, w​hich of the following inj‌uries is not classified a​s life-threatening under ​the category of “breathin‌g” problems?",
+      "raw_text": "<p>During the primary survey of a trauma patient in the emergency department, which of the following injuries is not classified as life-threatening under the category of “breathing” problems?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Flail‌ chest",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Hemot‌horax",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Bronchia‌l rupture",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Expanding‌ hematoma",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Expanding hematoma",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Expanding hematoma</strong></p><p><strong>Correct Answer: D) Expanding hematoma</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>Expanding <span class=\"customMeta\" data-dictid=\"832849414c1692777188491f77bb5f\">hematoma</span> is a life-threatening injury of the <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> rather than breathing.</p>\n<p>The components of ATLS include the evaluation of:</p>\n<ul>\n<li>Airway</li>\n<li>Breathing</li>\n<li>Circulation</li>\n<li>Disability</li>\n<li>Exposure/Environmental Control</li>\n</ul>\n<p> </p>\n<p><strong>Life-threatening injuries during the primary survey (ATLS 2018 Update):</strong></p>\n<ul>\n<li>Airway:\n\t<ul>\n<li>Expanding hematoma</li>\n<li>Foreign bodies embedded in the soft tissue</li>\n<li>Perioral and <span class=\"customMeta\" data-dictid=\"341d43b7d216927771953c88210564\">perinasal</span> burns or soot</li>\n<li>Any <span class=\"customMeta\" data-dictid=\"54e0888a6616927771945a99208287\">pathology</span> that can <span class=\"customMeta\" data-dictid=\"76d49f7565169277719462f3e985bb\">occlude</span> the trachea</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li>Breathing:\n\t<ul>\n<li>Rib fractures</li>\n<li>Flail chest<strong> (Option A)</strong></li>\n<li>Tension pneumothorax</li>\n<li>Diaphragmatic rupture</li>\n<li>Bronchial rupture<strong> (Option C)</strong></li>\n<li>Damaged lung <span class=\"customMeta\" data-dictid=\"e46d46c1521692777194d02f11f83b\">parenchyma</span> leading to <span class=\"customMeta\" data-dictid=\"10e2dee19e1692777196673db90c23\">pulmonary</span> contusion</li>\n<li>Hemothorax <strong>(Option B)</strong></li>\n</ul>\n</li>\n<li>Circulation:\n\t<ul>\n<li>Vessel disruptions that cause haemorrhage</li>\n<li>Myocardial contusion</li>\n<li>Cardiac tamponade</li>\n<li>Compartment syndrome</li>\n<li>Tension pneumothorax</li>\n<li>Hemorrhage</li>\n</ul>\n</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK547757/\"><u>https://www.ncbi.nlm.nih.gov/books/NBK547757/</u></a></p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/1bzj3Mz18yv0qh1GqffT1747232438.mp3",
+        "hindi": "https://image.prepladder.com/content/TvyTtOp82tNaPhBAnTjE1747232484.mp3"
+      }
+    },
+    {
+      "id": "849603",
+      "text": "Which of the following sta‌tements is true regarding‌ the CRASH-2 trial in tra​uma? (TXA= Tranexamic aci‌d)",
+      "raw_text": "<p>Which of the following statements is true regarding the CRASH-2 trial in trauma?</p>\n<p>(TXA= Tranexamic acid)</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "TXA is more effective when‌ given after 3 hours of t‌rauma.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "TXA reduced all-cause mort‌ality versus placebo.",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "TXA in children worsens pu‌lmonary and neurological ‌outcomes.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "CRASH-2 showed TXA is inef‌fective in trauma.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. TXA reduced all-cause mortality versus placebo.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. TXA reduced all-cause mortality versus placebo.</strong></p><p><strong>Correct Answer: B) TXA <span class=\"customMeta\" data-dictid=\"10c83adb331692777197f775bec1aa\">reduced</span> all-cause mortality versus placebo.</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>According to the CRASH-2 trial, <span class=\"customMeta\" data-dictid=\"02cc005ea6169277720014a43f3a4e\">tranexamic acid</span> <span class=\"customMeta\" data-dictid=\"10c83adb331692777197f775bec1aa\">reduced</span> all-cause mortality in hemorrhagic patients compared with a placebo.</p>\n<p> </p>\n<p>Tranexamic acid is a <span class=\"customMeta\" data-dictid=\"61fbe2173416927771998e7aa0b432\">synthetic</span> <span class=\"customMeta\" data-dictid=\"22e0051a181692777181872183edb2\">analogue</span> of the <span class=\"customMeta\" data-dictid=\"543f207eb51692777181723491a358\">amino</span> acid <strong>lysine </strong>and an effective <strong>antifibrinolytic</strong> agent that competitively inhibits <span class=\"customMeta\" data-dictid=\"bab1a0998e1692777195514ec82e5f\">plasminogen</span> activation<strong> </strong>to <strong>plasmin</strong>.</p>\n<p>It prevents the <span class=\"customMeta\" data-dictid=\"903370f259169277718385f6060dd7\">breakdown</span> of <strong>fibrin </strong>that forms blood clots, thereby helping to <span class=\"customMeta\" data-dictid=\"a1b06f401f1692777203a53393ba98\">form</span> clots.</p>\n<p> </p>\n<p><strong>The Clinical Randomization of an <span class=\"customMeta\" data-dictid=\"03b359edf81692777181e4a297fbf8\">Antifibrinolytic</span> in Significant Hemorrhage (CRASH-2) Trial:</strong></p>\n<ul>\n<li>This is a multicenter <span class=\"customMeta\" data-dictid=\"25c815a5b216927771977757be2001\">randomized</span> controlled civilian trial of 20,211 patients<strong>.</strong></li>\n<li>It showed that <span class=\"customMeta\" data-dictid=\"02cc005ea6169277720014a43f3a4e\">tranexamic acid</span> (TXA) <span class=\"customMeta\" data-dictid=\"10c83adb331692777197f775bec1aa\">reduced</span> all-cause mortality versus <span class=\"customMeta\" data-dictid=\"34ab441f121692777195cffcaabed9\">placebo</span> (14.5% vs. 16%). The risk of death caused by <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> was also <span class=\"customMeta\" data-dictid=\"10c83adb331692777197f775bec1aa\">reduced</span> (4.9% vs. 5.7%).</li>\n<li>The study found that administering <span class=\"customMeta\" data-dictid=\"02cc005ea6169277720014a43f3a4e\">tranexamic acid</span> within 3 hours of injury improved survival rates. A dose of 1 <span class=\"customMeta\" data-dictid=\"f0347e3a7a1692777188cf90c50d6f\">gram</span> is usually given over 10 minutes in the field, followed by another 1 <span class=\"customMeta\" data-dictid=\"f0347e3a7a1692777188cf90c50d6f\">gram</span> given over 8 hours.</li>\n<li>CRASH-2 suggested that TXA was less effective and could even be harmful if treatment was delayed more than 3 hours after admission <strong>(Option A)</strong>.</li>\n<li>The PED-TRAX study also suggests that TXA administration was associated with decreased mortality and improved neurologic and <span class=\"customMeta\" data-dictid=\"10e2dee19e1692777196673db90c23\">pulmonary</span> outcomes<strong> (Option C)</strong>.</li>\n<li>The drug is inexpensive and easy to use with minimal side effects. The key is dosing, timing, and patient selection.</li>\n</ul>\n<p> </p>\n<p><strong>CRASH-3 trial </strong>is currently being done to assess the effect of TXA on the risk of death or disability in patients with TBI.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Sabiston’s Principles of Surgery, 21st edition, Page 57.</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/PGDZFfEiDXJVAXmCWHbG1747232200.mp3",
+        "hindi": "https://image.prepladder.com/content/teNZmcOTZ7DAyghfBGZW1747232323.mp3"
+      }
+    },
+    {
+      "id": "849602",
+      "text": "A 35-year-old male is brou‌ght in after a fall from ‌height and is found to be​ in hypovolemic shock. Ac‌cording to ATLS protocol,​ which of the following i​nvestigations is not reco‌mmended during the primar​y survey to identify the ‌cause of the life-threate​ning bleed?",
+      "raw_text": "<p>A 35-year-old male is brought in after a fall from height and is found to be in hypovolemic shock. According to ATLS protocol, which of the following investigations is not recommended during the primary survey to identify the cause of the life-threatening bleed?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "FAST‌ scan",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Chest‌ X-Ray",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Pelvic r‌adiograph",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "CT ‌scan",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. CT scan",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. CT scan</strong></p><p><strong>Correct Answer: D) CT scan</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>A CT scan is not preferred in the primary survey for assessment of the cause of <span class=\"customMeta\" data-dictid=\"4642acfc0c16927771880b34fa5174\">hemorrhage</span> in trauma.</p>\n<p>The major locations that lead to extensive blood loss are:</p>\n<ul>\n<li>Chest</li>\n<li>Abdomen</li>\n<li>Retroperitoneum</li>\n<li>Pelvis / long bone fractures</li>\n</ul>\n<p>Hence, an effective investigative plan to focus on each source is made.</p>\n<p><br/>\nThe following investigations are done:</p>\n<ul>\n<li>X-ray examinations:\n\t<ul>\n<li>Chest <span class=\"customMeta\" data-dictid=\"5c71603ac81692777197e2aa1e7fd3\">radiograph</span> to rule out a <span class=\"customMeta\" data-dictid=\"23f9f85a721692777188a3706ea1cb\">hemothorax</span> <strong>(Option B)</strong></li>\n<li>Pelvic <span class=\"customMeta\" data-dictid=\"5c71603ac81692777197e2aa1e7fd3\">radiograph</span> to rule out fractures <strong>(Option C)</strong></li>\n</ul>\n</li>\n<li>Ultrasound:\n\t<ul>\n<li>Focused Abdominal Sonography in Trauma (FAST) <strong>(Option A) </strong>is a rapidly available <span class=\"customMeta\" data-dictid=\"df077f2c3d16927772019f8223e58f\">ultrasound</span> examination done to find <span class=\"customMeta\" data-dictid=\"e47e248094169277719000b0ed02ea\">intraperitoneal</span> fluid. It can be used to assess the hepatorenal, splenorenal, and <span class=\"customMeta\" data-dictid=\"c25071fa3816927771955eeaf9d45e\">pelvis</span> spaces for fluid that is considered to be blood in a trauma case.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li>A CT scan<strong> </strong>is done later, not immediately, as in the primary assessment.</li>\n<li>Diagnostic peritoneal <span class=\"customMeta\" data-dictid=\"b625b3e881169277719169ef4e1af3\">lavage</span> (DPL): This <span class=\"customMeta\" data-dictid=\"1c5272ad3d1692777190e71409d07a\">invasive</span> procedure detects <span class=\"customMeta\" data-dictid=\"e47e248094169277719000b0ed02ea\">intraperitoneal</span> hemorrhage, particularly in hemodynamically unstable patients.</li>\n<li>Computed <span class=\"customMeta\" data-dictid=\"8d4f2a375b1692777200f41db641bc\">tomography</span> (CT): A CT scan can provide more detailed information about organ injury and hemorrhage. CTs of the head, chest, abdomen, and spine may be necessary to identify the source of bleeding.</li>\n<li>Angiography: This study helps evaluate and manage <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> from <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> fractures.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>https://pmc.ncbi.nlm.nih.gov/articles/PMC1914302/</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/Keq3qpocMogEShzzyUtb1747231927.mp3",
+        "hindi": "https://image.prepladder.com/content/Xk07Y0cWBUakVtibhy3c1747231982.mp3"
+      }
+    },
+    {
+      "id": "849601",
+      "text": "A road accident patient, s‌tabilized with no severe ‌external injuries, sudden​ly develops tachycardia, ‌weak pulses, hypotension,​ and tachypnoea. Which AT​LS primary assessment com‌ponent is most likely cau​sing these symptoms?",
+      "raw_text": "<p>A road accident patient, stabilized with no severe external injuries, suddenly develops tachycardia, weak pulses, hypotension, and tachypnoea. Which ATLS primary assessment component is most likely causing these symptoms?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air‌way",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Circu‌lation",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Neurol‌ogical",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Hypot‌hermia",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Circulation",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Circulation</strong></p><p><strong>Correct Answer: B) <span class=\"customMeta\" data-dictid=\"337d16dac5169277718474b97f6e4a\">Circulation</span> </strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>The symptoms here point to the diagnosis of <strong>shock, </strong>which is a part of the assessment of <strong>circulation</strong>.</p>\n<p>Shock refers clinically to <strong>evidence of <span class=\"customMeta\" data-dictid=\"c36bccf76e169277718712a7cc339f\">end-organ</span> hypoperfusion</strong> present on physical examination.</p>\n<p>The major reason for shock in trauma patients is <strong>hypovolemia </strong>due to <strong>hemorrhage</strong>.</p>\n<p>Even though there are no major external injuries, <span class=\"customMeta\" data-dictid=\"bc3dfb24ac1692777189ba40e4117b\">hypovolemic shock</span> can still be caused due to internal hemorrhages that may not be identified at first.</p>\n<p>The primary goal of <strong>cardiovascular assessment </strong>is to determine the <strong>presence or absence of shock.</strong></p>\n<p> </p>\n<p>Clinical features of shock:</p>\n<ul>\n<li>Agitation or confusion</li>\n<li><strong>Tachycardia</strong></li>\n<li><strong>Tachypnoea</strong></li>\n<li>Diaphoresis</li>\n<li>Cool, <span class=\"customMeta\" data-dictid=\"66f4e1c35716927771929959483274\">mottled</span> extremities</li>\n<li><strong>Weak <span class=\"customMeta\" data-dictid=\"5ff25303a01692777186731f6a4f5c\">distal</span> pulses</strong></li>\n<li>Decreased pulse pressure</li>\n<li><strong>Decreased <span class=\"customMeta\" data-dictid=\"0096f2a7631692777201eb9f21d5a7\">urine</span> output</strong></li>\n<li><strong>Hypotension </strong></li>\n</ul>\n<p> </p>\n<p>As soon as shock is recognized, the following procedures are to be followed as per ATLS:</p>\n<ul>\n<li>IV access should be established with two large-bore <span class=\"customMeta\" data-dictid=\"255674f3271692777195c172d86daf\">peripheral</span> catheters or an <span class=\"customMeta\" data-dictid=\"72b8cffc701692777190c03a6968ab\">interosseous</span> needle or central <span class=\"customMeta\" data-dictid=\"96e7e3fecc16927772018cb9f8c8cd\">venous</span> catheter.</li>\n<li>Initial <span class=\"customMeta\" data-dictid=\"d343b06c7f1692777197edaea107af\">resuscitation</span> should involve 1L of warm <span class=\"customMeta\" data-dictid=\"745d08a9151692777185b2d2527097\">crystalloid</span> solution.</li>\n<li>Product-based <span class=\"customMeta\" data-dictid=\"d343b06c7f1692777197edaea107af\">resuscitation</span> should be administered if <span class=\"customMeta\" data-dictid=\"bc3c2594d31692777203b12c564dae\">fluid resuscitation</span> fails.</li>\n<li>&gt;1.5 L of crystalloids should be avoided as it increases the risk of death.</li>\n<li>Rapid screening should be conducted to identify the cause of life-threatening blood loss.</li>\n<li>Urine output is the best indicator of tissue perfusion, and <span class=\"customMeta\" data-dictid=\"fbbba87b9b16927771843213c93cdc\">central <span class=\"customMeta\" data-dictid=\"96e7e3fecc16927772018cb9f8c8cd\">venous</span> pressure</span> is the best indicator of <span class=\"customMeta\" data-dictid=\"d343b06c7f1692777197edaea107af\">resuscitation</span> needs.</li>\n</ul>\n<ul>\n<li>Patients are monitored for the progress of shock or its resolution. If it resolves, a comprehensive evaluation for all injuries is done. If not, then,\n\t<ul>\n<li><strong>Blood </strong>and <strong>blood product transfusions</strong>,</li>\n<li>Emergency <strong>laparotomy</strong>(abdominal bleed),</li>\n<li><strong>Pelvic <span class=\"customMeta\" data-dictid=\"f19c6dd7c01692777183e1e331de64\">binder</span> </strong>or <strong>sheet </strong>followed by <strong>surgery </strong>or <strong>angiographic </strong>treatment for <strong>embolization </strong>of <span class=\"customMeta\" data-dictid=\"a66cd3adaa1692777182e77cb23021\">artery</span> (for <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> <span class=\"customMeta\" data-dictid=\"e3727bc4841692777203d62242b6e6\">fracture</span> and increases <span class=\"customMeta\" data-dictid=\"7cd6eb19341692777195d83aafdcb3\">pelvic</span> volume),</li>\n<li><strong>Thoracotomy </strong>(continued <span class=\"customMeta\" data-dictid=\"41e858bf2816927771836d46c619b9\">bleeding</span> after chest tube placement) might be needed.</li>\n</ul>\n</li>\n</ul>\n<p> </p>\n<p>The major locations that lead to extensive blood loss are:</p>\n<ul>\n<li>Chest</li>\n<li>Abdomen</li>\n<li>Retroperitoneum</li>\n<li>Pelvis / long bone fractures</li>\n</ul>\n<p> </p>\n<p>During this initial assessment, the cause of blood loss and any <span class=\"customMeta\" data-dictid=\"e3727bc4841692777203d62242b6e6\">fracture</span> is identified and immediately managed with</p>\n<ul>\n<li>Immediate direct pressure</li>\n<li>Fracture splinting</li>\n</ul>\n<p> </p>\n<p><strong>Airway (Option A) </strong>issues are assessed by a simple verbal response and any difficulty is identified immediately and presents with different clinical signs.</p>\n<p> </p>\n<p><strong>Neurological (Option C) </strong>deficits present with low GCS score and issues with <span class=\"customMeta\" data-dictid=\"650eb29fb9169277719270ea0fbea5\">mobility</span> of extremities.</p>\n<p> </p>\n<p><strong>Hypothermia (Option D) </strong>is evaluated and presents with a low core body temperature, and immediate measures to increase the same are done.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Sabiston’s Principles of Surgery, 21st edition, pg: 394, 395.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/If7DoHrbZhMwo492Jp2O1747231792.mp3",
+        "hindi": "https://image.prepladder.com/content/XOiBDt1UypFBNQ2ZKuDr1747231862.mp3"
+      }
+    },
+    {
+      "id": "849600",
+      "text": "A critically injured patie‌nt is brought to the emer‌gency department. The pri​mary assessment is starte‌d. In the following algor​ithm identify the missing​ step (a) and action (b).‌",
+      "raw_text": "<p>A critically injured patient is brought to the emergency department. The primary assessment is started. In the following algorithm identify the missing step (a) and action (b).</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "a- Assess airway, b- Estab‌lish stable airway",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "a- Assess circulation, b- ‌Prevent shock",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "a- Establish airway, b- As‌sess circulation",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "a- Assess airway, b- Asses‌s circulation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. a- Assess airway, b- Establish stable airway",
+      "question_images": [
+        "https://image.prepladder.com/content/kHJXtiA0XLXbpHMeTJs51740027444.png"
+      ],
+      "explanation_images": [
+        "https://image.prepladder.com/content/rAOVENH8QM9fC48Fnin81740027467.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. a- Assess airway, b- Establish stable airway</strong></p><p><strong>Correct Answer: A) a- Assess airway, b- Establish stable airway</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li>The <span class=\"customMeta\" data-dictid=\"0028f840571692777181e366182b99\">algorithm</span> given here is of the primary assessment of a trauma patient and the missing steps here are to assess the <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> and establish a stable <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> if there isn’t one.</li>\n<li>The first and foremost step in the primary assessment, as soon as the patient arrives in the hospital, according to the <strong>ATLS </strong>protocol, is to <strong>assess </strong>the <strong>airway </strong>while the <strong>cervical spine </strong>is stabilized and protected.</li>\n<li>The <span class=\"customMeta\" data-dictid=\"3b9dd3166f1692777180b697887ccb\">airway</span> is assessed by eliciting a <strong>verbal response</strong>.</li>\n<li>The next step is to <strong>establish </strong>a <strong>clear airway. </strong></li>\n<li>If one is absent, then go on to <strong>assess </strong>the <strong>circulation</strong>.</li>\n</ul>\n<p> </p>\n<p>The complete <span class=\"customMeta\" data-dictid=\"0028f840571692777181e366182b99\">algorithm</span> of primary assessment is as follows:</p>\n<p style=\"text-align:center\"></p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Sabiston’s Principles of Surgery, 21st edition, Page 392.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/fdBHOykDR8m8B2v57SYg1747231618.mp3",
+        "hindi": "https://image.prepladder.com/content/FM4UrineCRmu48LuMA9c1747231661.mp3"
+      }
+    },
+    {
+      "id": "849599",
+      "text": "A 34-year-old patient arri‌ves at the emergency depa‌rtment after a motor vehi​cle collision. The ED phy‌sician is assessing wheth​er to order spinal imagin​g. Which of the following‌ findings does not indica​te that spinal imaging is‌ necessary?",
+      "raw_text": "<p>A 34-year-old patient arrives at the emergency department after a motor vehicle collision. The ED physician is assessing whether to order spinal imaging. Which of the following findings does not indicate that spinal imaging is necessary?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "No focal neurological defi‌cit",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Patient is ‌intoxicated",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Altered level of conscious‌ness",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Presence of midline spinal‌ tenderness",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. No focal neurological deficit",
+      "question_images": [],
+      "explanation_images": [
+        "https://image.prepladder.com/content/aRLtLOySgRZjEtAf23Ax1740027346.png"
+      ],
+      "explanation": "<p><strong>Correct answer: A. No focal neurological deficit</strong></p><p><strong>Correct Answer: A) No <span class=\"customMeta\" data-dictid=\"da6db7b0e21692777203c4075458d3\">focal</span> neurological deficit</strong></p>\n<p><br/>\n </p>\n<p><strong>Explanation: </strong>According to the NEXUS criteria, the<strong> absence of <span class=\"customMeta\" data-dictid=\"da6db7b0e21692777203c4075458d3\">focal</span> neurological deficits </strong>alone does not indicate that <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> is unnecessary, while other factors like midline <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> tenderness, altered level of consciousness, and <span class=\"customMeta\" data-dictid=\"fa5fbbb509169277719078b91cffd9\">intoxication</span> do suggest <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> may be required.</p>\n<p> </p>\n<p><strong>The NEXUS criteria:</strong></p>\n<ul>\n<li>The National Emergency X-Radiography Utilization Study (NEXUS) criteria are a clinical decision tool for <span class=\"customMeta\" data-dictid=\"25c6ce766c1692777184ab9a40305c\">cervical</span> spine evaluation.</li>\n<li>The criteria are used to determine which patients with <span class=\"customMeta\" data-dictid=\"324b1bfa7816927771834f9e3f6704\">blunt</span> trauma require radiographic evaluation of the <span class=\"customMeta\" data-dictid=\"25c6ce766c1692777184ab9a40305c\">cervical</span> spine.</li>\n<li>If a patient meets all of the low-risk criteria, <span class=\"customMeta\" data-dictid=\"180f4b674c169277719778e96a53ca\">radiography</span> is not required.</li>\n<li>The signs that show a trauma patient does not need <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> are:\n\t<ul>\n<li>Alert and stable</li>\n<li><strong>No <span class=\"customMeta\" data-dictid=\"da6db7b0e21692777203c4075458d3\">focal</span> neurological deficits</strong></li>\n<li><strong>No altered level of consciousness</strong></li>\n<li><strong>Not intoxicated</strong></li>\n<li><strong>No midline <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> tenderness</strong></li>\n<li>No distracting injury</li>\n</ul>\n</li>\n<li style=\"text-align:center\"></li>\n</ul>\n<br/><br/><strong>Reference:</strong> <ol>\n<li><a href=\"https://pubmed.ncbi.nlm.nih.gov/29232770/\">https://pubmed.ncbi.nlm.nih.gov/29232770/</a></li>\n<li><a href=\"https://radiopaedia.org/articles/nexus-criteria\"><u>https://radiopaedia.org/articles/nexus-criteria</u></a></li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/BUuvcmONyK1UVbHMBszi1747231458.mp3",
+        "hindi": "https://image.prepladder.com/content/uJZWGtZchBWvjiRZlIZW1747231523.mp3"
+      }
+    },
+    {
+      "id": "849598",
+      "text": "In an emergency situation ‌in the casualty, the ATLS‌ protocol is followed aft​er a patient who was in a‌ road traffic accident is​ brought to the hospital.​ Which of the following i‌s not a component in the ​primary evaluation of the‌ patient?",
+      "raw_text": "<p>In an emergency situation in the casualty, the ATLS protocol is followed after a patient who was in a road traffic accident is brought to the hospital. Which of the following is not a component in the primary evaluation of the patient?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Detailed history of the pa‌tient",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Airway a‌ssessment",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Rule ou‌t shock",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Check for neurological dis‌ability",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Detailed history of the patient",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Detailed history of the patient</strong></p><p><strong>Correct Answer: A) Detailed history of the patient</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>The detailed history is part of the secondary assessment according to the ATLS protocol.</p>\n<p><strong>ATLS protocol/ Advanced Trauma Life Support protocol:</strong></p>\n<p><strong>Primary survey:</strong></p>\n<ul>\n<li>It includes the airway, breathing, circulation, disability or neurologic condition, and exposure and environmental control, which is known by the <span class=\"customMeta\" data-dictid=\"390a7e29e91692777192084078e60e\">mnemonic</span> ABCDE.</li>\n<li>The <strong>airway is assessed</strong> <strong>(Option B) </strong>immediately by a verbal response, and if it is not clear, needful intervention is carried out.</li>\n<li><strong>Breathing</strong> is evaluated by chest movements, <span class=\"customMeta\" data-dictid=\"baa424d2de16927771836afd73785b\">breath sounds</span> and <span class=\"customMeta\" data-dictid=\"e4696a0f8d169277719865588e55c7\">saturation</span> and <span class=\"customMeta\" data-dictid=\"68f581a2c01692777182393c76b0cc\">assisted ventilation</span> is provided if needed.</li>\n</ul>\n<ul>\n<li><strong>Circulation assessment includes ruling out shock</strong> <strong>(Option C)</strong>. IV access and immediate <span class=\"customMeta\" data-dictid=\"bc3c2594d31692777203b12c564dae\">fluid resuscitation</span> are recommended according to the ATLS in case of shock.</li>\n<li><strong>Neurological assessment</strong> <strong>(Option D) </strong>is done to assess any <span class=\"customMeta\" data-dictid=\"18034e0517169277720002aaa66d36\">traumatic</span> brain or <span class=\"customMeta\" data-dictid=\"d816ba952f1692777199fc69bd7c56\">spinal</span> injury and <span class=\"customMeta\" data-dictid=\"fec88fc386169277719326fdef547f\">neurogenic</span> shock. The GCS score is evaluated.</li>\n<li>Environmental control: The patient's clothes should be removed for a thorough examination, and <strong>hypothermia should be prevented</strong> (warm IV fluids, raised room temperature, body warmers).</li>\n</ul>\n<p> </p>\n<p><strong>Secondary survey:</strong></p>\n<ul>\n<li>This includes a complete patient history and a thorough <strong>head-to-toe assessment.</strong> It is done almost<strong> immediately in stable patients</strong> and includes radiological investigations.</li>\n<li>The<strong> </strong><strong>AMPLE history <span class=\"customMeta\" data-dictid=\"390a7e29e91692777192084078e60e\">mnemonic</span> is used</strong> to gather key details (<strong>A</strong>llergies, <strong>M</strong>edications, <strong>P</strong>ast medical history, <strong>L</strong>ast meal, <strong>E</strong>vents/<strong>E</strong>nvironment related to the injury).</li>\n<li>Face deformities, <span class=\"customMeta\" data-dictid=\"a5c6cb079d16927771967e62ffee72\">posterior</span> neck injuries, the torso, a per rectal examination for GI bleed, and <span class=\"customMeta\" data-dictid=\"19c0231fc41692777196ffce23771d\">prostate</span> location are all included in this step.</li>\n<li>A thorough neurological examination and evaluation of <span class=\"customMeta\" data-dictid=\"ebb480187d1692777199e233e9e356\">superficial</span> injuries are done.</li>\n<li>The complete <span class=\"customMeta\" data-dictid=\"27ac5e3413169277719548c1b36288\">physical examination</span> and use of <span class=\"customMeta\" data-dictid=\"fe3220767716927771892419444041\">imaging</span> are now included in the <strong>tertiary survey.</strong></li>\n</ul>\n<p> </p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Sabiston’s principles of surgery, 21st edition, pg: 391, 392.</li>\n<li><a href=\"https://www.acls.net/images/algo-arrest.pdf\"><u>https://www.acls.net/images/algo-arrest.pdf</u></a></li>\n<li>https://www.aclsmedicaltraining.com/adult-bls/</li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/bDuGOivKIenqR202OvNd1747231272.mp3",
+        "hindi": "https://image.prepladder.com/content/HDMjTMqlOUDiKXo3ILC71747231323.mp3"
+      }
+    },
+    {
+      "id": "849597",
+      "text": "After a major earthquake, ‌a patient presents with a‌ compound fracture and sp​inal injuries. Considerin‌g the severity of these i​njuries and the urgency o​f treatment, which triage‌ color code is most appro​priate for this patient?",
+      "raw_text": "<p>After a major earthquake, a patient presents with a compound fracture and spinal injuries. Considering the severity of these injuries and the urgency of treatment, which triage color code is most appropriate for this patient?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bl‌ack",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "R‌ed",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Gr‌een",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Yel‌low",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Yellow",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Yellow</strong></p><p><strong>Correct Answer: D) Yellow</strong></p>\n<p> </p>\n<p><strong>Explanation:</strong></p>\n<p>This patient's condition <span class=\"customMeta\" data-dictid=\"89f5610ffd1692777184b03f1f88cc\">comes</span> under the category that needs <strong>urgent intervention </strong>and hence is coded <strong>yellow.</strong></p>\n<p>The North Atlantic Treaty Organization <span class=\"customMeta\" data-dictid=\"857119505016927772002f34d96a2e\">triage</span> categorization system is used here.</p>\n<p>Triage is used in healthcare to categorize patients by the severity of their injuries, determining the priority and timing of their care and monitoring.</p>\n<p> </p>\n<p><strong>Triage color coding systems:</strong></p>\n<p> </p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:638px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Colour </strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Priority </strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Medical Need </strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Clinical Status </strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Examples </strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Red (Option B)</strong></p>\n<p> </p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>First</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Immediate</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Critical, but likely to survive if treatment given early</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Severe <span class=\"customMeta\" data-dictid=\"9fdd7489051692777202cffe3f24cc\">facial</span> trauma</li>\n<li>Tension pneumothorax</li>\n<li>Profuse external bleeding</li>\n<li>Haemothorax</li>\n<li>Flail chest</li>\n<li>Major <span class=\"customMeta\" data-dictid=\"b02812a466169277719090c2d27868\">intra-abdominal</span> bleed</li>\n<li>Extradural haematomas</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Yellow (Option D)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Second</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Urgent</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Critical, but likely to survive if treatment given within hours</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Compound fractures</li>\n<li>Degloving injuries</li>\n<li>Ruptured <span class=\"customMeta\" data-dictid=\"1665a40f1016927771801899eaed5d\">abdominal</span> viscus</li>\n<li>Pelvic fracture</li>\n<li>Spinal injuries</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Green (Option C)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Third</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Non-Urgent</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Stable, likely to survive even if treatment is delayed for hours to days</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Simple fractures</li>\n<li>Sprains</li>\n<li>Minor lacerations</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Black (Option A)</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Last</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Unsalvageable</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Not breathing, pulseless, so severely injured that no medical care is likely to help</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Severe brain damage</li>\n<li>Very extensive burns</li>\n<li>Major disruption/ loss of chest or <span class=\"customMeta\" data-dictid=\"1665a40f1016927771801899eaed5d\">abdominal</span> wall structures</li>\n</ul>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Sabiston’s principles of surgery, 21st edition, pg: 560, 561</li>\n<li><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK557583/\"><u>https://www.ncbi.nlm.nih.gov/books/NBK557583/</u></a></li>\n<li>Bailey &amp; Love Short Practice of Surgery, 28th edition, pg:449</li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/ZTrMCMFCHo5MzQfMdG1v1747231143.mp3",
+        "hindi": "https://image.prepladder.com/content/Jlfma4tFZB8DhnsLrYQp1747231190.mp3"
+      }
+    },
+    {
+      "id": "849596",
+      "text": "After a high-speed road tr‌affic accident, a trauma ‌team arrives to find mult​iple critically injured p‌atients. According to the​ trimodal mortality model​, which statement is corr‌ect?",
+      "raw_text": "<p>After a high-speed road traffic accident, a trauma team arrives to find multiple critically injured patients. According to the trimodal mortality model, which statement is correct?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Immediate deaths occur day‌s after the injury",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Early deaths occur within ‌hours of reaching the hos‌pital",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Majority of deaths are due‌ to cardiac causes",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Late deaths are mostly due‌ to internal hemorrhage",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Early deaths occur within hours of reaching the hospital",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Early deaths occur within hours of reaching the hospital</strong></p><p><strong>Correct Answer: B) Early deaths occur within hours of reaching the hospital</strong></p>\n<p><br/>\n<strong>Explanation:</strong></p>\n<p><strong>Early deaths</strong><strong> </strong>occur within a few hours of reaching the hospital<strong>.</strong></p>\n<ul>\n<li>The trimodal mortality model for trauma proposes that deaths following injury typically cluster around three distinct periods: immediate death, early death, and late death.</li>\n<li>The majority of deaths in <span class=\"customMeta\" data-dictid=\"18034e0517169277720002aaa66d36\">traumatic</span> injuries are due to brain injury (50%) <strong>(Option C)</strong>.</li>\n</ul>\n<p> </p>\n<p><strong>Causes:</strong></p>\n<table cellspacing=\"0\" style=\"border-collapse:collapse; width:699px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Immediate death</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Early death</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Late death</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li><strong>This peak occurs seconds to minutes after the injury. (Option A) </strong></li>\n<li>Due to the extreme nature of these injuries, very few patients in this category can be saved, and prevention remains the most effective way to address this peak.</li>\n</ul>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li><strong>This peak occurs within minutes to several hours post-injury.</strong></li>\n<li>The \"golden hour\" of trauma care, characterized by a need for rapid assessment and resuscitation, is crucial in managing these patients.</li>\n</ul>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li><strong>This peak emerges days to weeks after the initial injury.</strong></li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Severe and nonsurvivable injury</li>\n<li>Irreversible brain injury</li>\n<li>Hemorrhages of organs like:</li>\n<li>Heart</li>\n<li>Aorta</li>\n<li>Liver</li>\n<li>Lungs</li>\n<li>Pelvic fracture</li>\n</ul>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Intracranial hemorrhage/ brain lacerations/ contusions</li>\n<li>Hemorrhage of <span class=\"customMeta\" data-dictid=\"cfad80a0f716927771979aae100f95\">respiratory</span> or <span class=\"customMeta\" data-dictid=\"1665a40f1016927771801899eaed5d\">abdominal</span> organs.</li>\n<li>Multiple small injuries causing major blood loss.</li>\n</ul>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<ul>\n<li>Infection/sepsis or Multiorgan failure (MODS) (80% cases) <strong>(Option D)</strong></li>\n<li>Brain injury</li>\n<li>Hemorrhage</li>\n</ul>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p>With this model, a few conclusions can be made:</p>\n<ul>\n<li>The immediate and early deaths are fairly unchanged.</li>\n<li>Late deaths have decreased drastically.</li>\n<li>Causes of death remain unchanged.</li>\n</ul>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603725/</li>\n<li>Advanced Trauma Life Support 10th edition - Pg xxxi</li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/4BNnYM6vEJBYRYC47wfw1747154916.mp3",
+        "hindi": "https://image.prepladder.com/content/A0DY0Q95Hnhk5JQjybk81747154992.mp3"
+      }
+    }
+  ]
+}

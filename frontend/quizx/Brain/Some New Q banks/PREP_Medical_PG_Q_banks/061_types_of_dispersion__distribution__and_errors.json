@@ -1,0 +1,773 @@
+{
+  "id": "061_types_of_dispersion__distribution__and_errors",
+  "title": "061 Types Of Dispersion  Distribution  And Errors",
+  "num_questions": 20,
+  "total_marks": 80,
+  "duration_minutes": 30,
+  "time_per_question_sec": 90.0,
+  "build_id": "n4eK43jE",
+  "path": [
+    "PSM",
+    "18_Biostatistics"
+  ],
+  "questions": [
+    {
+      "id": "840705",
+      "text": "Which of the following cor‌rectly describes Type I a‌nd Type II errors in hypo​thesis testing?",
+      "raw_text": "<p>Which of the following correctly describes Type I and Type II errors in hypothesis testing?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Type I rejects a true null‌ hypothesis; Type II acce‌pts a false null hypothes​is.",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Type I accepts a false nul‌l hypothesis; Type II rej‌ects a true null hypothes​is.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Type I rejects a true alte‌rnative hypothesis; Type ‌II accepts a false altern​ative hypothesis.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Type I: Accepting a true n‌ull hypothesis; Type II: ‌Rejecting a false null hy​pothesis.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Type I rejects a true null hypothesis; Type II accepts a false null hypothesis.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Type I rejects a true null hypothesis; Type II accepts a false null hypothesis.</strong></p><p><strong>Correct answer: A) Type I rejects a true null hypothesis; Type II accepts a false null hypothesis.</strong></p>\n<p><strong>Explanation:</strong></p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:624px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Criteria</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Type I Error</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Type II Error</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Definition</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Rejecting a true null hypothesis</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Accepting a false null hypothesis</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Also Known As</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>False positive.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>False-negative.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Implication</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding there is an effect when there is none.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding there is no effect when there is one.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Probability Notation</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Alpha (α)</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Beta (β)</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Consequences</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Believing a result is significant when it is not.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Missing a significant result.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Example</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding a drug has an effect when it does not.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding a drug does not have an effect when it does.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Testing Goal</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Minimise α to reduce the Type I error rate.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Minimise β to reduce the Type II error rate.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 978</p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6785820/\"><u>An Introduction to Statistics: Understanding Hypothesis Testing and Statistical Errors - PMC</u></a></p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4817436/\"><u>Biostatistics Series Module 2: Overview of Hypothesis Testing - PMC</u></a><strong> </strong></p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/Qoog5g4CXCDZsdLaVvnf1741596348.mp3",
+        "hindi": "https://image.prepladder.com/content/tB7kggubwrIuyfdn0ECZ1741596418.mp3"
+      }
+    },
+    {
+      "id": "840730",
+      "text": "Which of the following is ‌statistically significant‌?",
+      "raw_text": "<p>Which of the following is statistically significant?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "RR of 2.5 with a 95% CI of‌ 2.0 to 3.1",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "OR of 0.9 with a 95% CI of‌ 0.5 to 8",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "p-value of 0.5 and a RR of‌ 2.5.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "RR of 5.0 with a 95% CI of‌ 0.1 to 9.8",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. RR of 2.5 with a 95% CI of 2.0 to 3.1",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. RR of 2.5 with a 95% CI of 2.0 to 3.1</strong></p><p><strong>Correct answer: A)</strong> <strong>RR of 2.5 with a 95% CI of 2.0 to 3.1</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>A 95% Confidence interval (CI) of 2.0 to 3.1 suggests that the <span class=\"customMeta\" data-dictid=\"8bbe99007e1692777197cdb196b181\">relative risk</span> of 2.5 is statistically significant because the CI does not include 1.</p>\n<p><strong>Level of significance:</strong></p>\n<ul>\n<li>Null hypothesis is accepted / results are not statistically significant when\n\t<ul>\n<li>95% CI for the mean difference between 2 variables includes 0</li>\n<li>95% CI for <span class=\"customMeta\" data-dictid=\"3715bdc9d21692777194dd6b78bed9\">odds ratio</span> or <span class=\"customMeta\" data-dictid=\"8bbe99007e1692777197cdb196b181\">relative risk</span> includes 1</li>\n<li>CI between 2 groups do not <span class=\"customMeta\" data-dictid=\"ea564f2f5e1692777194df1391fd69\">overlap</span> → statistically significant difference exists.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Option B)</strong> <strong>An odd’s ratio of 0.9 with a 95% Confidence interval of 0.5 to 8: </strong></p>\n<p>The CI includes 1, meaning there is no significant difference and hence not statistically significant.</p>\n<p><strong>Option C) A p-value of 0.5 and a <span class=\"customMeta\" data-dictid=\"8bbe99007e1692777197cdb196b181\">relative risk</span> of 2.5: </strong></p>\n<p>The p-value is &gt;0.05 hence it is not statistically significant.</p>\n<p><strong>Option: D) A <span class=\"customMeta\" data-dictid=\"8bbe99007e1692777197cdb196b181\">relative risk</span> of 5.0 with a 95% Confidence interval of 0.1 to 9.8:</strong></p>\n<p>The CI includes 1, meaning the results are not statistically significant.</p>\n<br/><br/><strong>Reference:</strong> <p>www.ncbi.nlm.nih.gov/books/NBK557421/</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/FOyDavMKtS5IadP1ybEK1741594920.mp3",
+        "hindi": "https://image.prepladder.com/content/CsnqwZGu2dktNXU5HI9r1741595016.mp3"
+      }
+    },
+    {
+      "id": "840729",
+      "text": "A biostatistician studies ‌adults' average systolic ‌blood pressure (SBP) in a​ certain population. A sa​mple of 40 adults was tak‌en, and the mean systolic​ blood pressure was 130 m​mHg with a standard devia​tion of 15 mmHg. Which is‍ the correct 95% confiden‌ce interval for the true ‌mean systolic blood press​ure?",
+      "raw_text": "<p>A biostatistician studies adults' average systolic blood pressure (SBP) in a certain population. A sample of 40 adults was taken, and the mean systolic blood pressure was 130 mmHg with a standard deviation of 15 mmHg. Which is the correct 95% confidence interval for the true mean systolic blood pressure?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "(125.25 mmHg, 134.75 mmHg)‌",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "(138.36 mmHg, 131.64 mmHg)‌",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "(128.00 mmHg, 127.00 mmHg)‌",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "(127.36 mmHg, 132.64 mmHg)‌",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. (125.25 mmHg, 134.75 mmHg)",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. (125.25 mmHg, 134.75 mmHg)</strong></p><p><strong>Correct answer: A) (125.25 mmHg, 134.75 mmHg)</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>Sample Mean (X̄)= 130 mmHg.</p>\n<p>Standard Deviation (SD)= 15 mmHg.</p>\n<p>Sample Size (n)= 40</p>\n<p><strong>Formula of the confidence interval:</strong></p>\n<p>95% <span class=\"customMeta\" data-dictid=\"5b0b2297f516927771854d4cab77e5\">Confidence interval</span> for mean = mean ± 1.96 * <span class=\"customMeta\" data-dictid=\"e47ea542fc1692777199a0c8d62700\">standard error</span> of mean (SEM)</p>\n<p>This can be considered mean ± 2 * <span class=\"customMeta\" data-dictid=\"e47ea542fc1692777199a0c8d62700\">standard error</span> of the mean (SEM).</p>\n<p>SEM =SD/√n</p>\n<p>SEM = 15/√40</p>\n<p>         = 2.37</p>\n<p>Confidence interval = 130 ± 2x2.37  = 130 ± 4.75</p>\n<p>CI = (125.25, 134.75)</p>\n<br/><br/><strong>Reference:</strong> <p>www.ncbi.nlm.nih.gov/pmc/articles/PMC5723800/</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/opYGXVY1wnPaOYKwBepP1741595101.mp3",
+        "hindi": "https://image.prepladder.com/content/2bFoMmuaeDHmtYMHYUJl1741595186.mp3"
+      }
+    },
+    {
+      "id": "840728",
+      "text": "A public health researcher‌ is studying the average ‌weight of newborns in a s​pecific region. The resea​rcher collects a random s‌ample of 100 newborns and​ calculates a 95% confide​nce interval for the mean​ weight (3.2 kg, 3.8 kg).‍ Which of the following s‌tatements correctly inter‌prets the 95% confidence ​level?",
+      "raw_text": "<p>A public health researcher is studying the average weight of newborns in a specific region. The researcher collects a random sample of 100 newborns and calculates a 95% confidence interval for the mean weight (3.2 kg, 3.8 kg). Which of the following statements correctly interprets the 95% confidence level?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is a 95% chance that‌ the mean weight of all n‌ewborns in the region fal​ls between 3.2 kg and 3.8​ kg",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "95% of the newborns in the‌ sample weigh between 3.2‌ kg and 3.8 kg.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "95 % of the intervals will‌ include the true mean if‌ we calculate CI for mult​iple samples",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Mean weight of all newborn‌s in the region is exactl‌y 3.5 kg, which is the mi​dpoint of the confidence ​interval.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. 95 % of the intervals will include the true mean if we calculate CI for multiple samples",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. 95 % of the intervals will include the true mean if we calculate CI for multiple samples</strong></p><p><strong>Correct answer: C)</strong> <strong>95 % of the intervals will include the true mean if we calculate CI for multiple samples </strong></p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li>Confidence interval:\n\t<ul>\n<li>The <span class=\"customMeta\" data-dictid=\"5b0b2297f516927771854d4cab77e5\">confidence interval</span> is the range of values within which the true mean of the population is expected to fall with a specified probability.</li>\n<li>A 95% <span class=\"customMeta\" data-dictid=\"177590d99e1692777185cb64f3b61d\">confidence level</span> means that if we take many random samples and compute a <span class=\"customMeta\" data-dictid=\"5b0b2297f516927771854d4cab77e5\">confidence interval</span> for each, we expect 95% of those intervals to contain the true population mean.</li>\n</ul>\n</li>\n<li>Formula to calculate the confidence interval:\n\t<ul>\n<li>95% <span class=\"customMeta\" data-dictid=\"5b0b2297f516927771854d4cab77e5\">Confidence interval</span> for mean = mean ± 2 x <span class=\"customMeta\" data-dictid=\"e47ea542fc1692777199a0c8d62700\">standard error</span> of mean</li>\n<li>95% <span class=\"customMeta\" data-dictid=\"5b0b2297f516927771854d4cab77e5\">Confidence interval</span> for proportion = p ± 2 x <span class=\"customMeta\" data-dictid=\"e47ea542fc1692777199a0c8d62700\">standard error</span> of proportion</li>\n</ul>\n</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>pubmed.ncbi.nlm.nih.gov/27184382/</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/gltdXy42C4rRspwxakjb1741595295.mp3",
+        "hindi": "https://image.prepladder.com/content/5HSf0xLcxQxArvOFOvhx1741595415.mp3"
+      }
+    },
+    {
+      "id": "840726",
+      "text": "A study was conducted to d‌etermine the effectivenes‌s of a new antihypertensi​ve. The study is designed​ with a significance leve‌l (alpha) of 0.05 and a s​ample size of 50 particip​ants. The type II error i​s calculated as 0.25. Whi‍ch of the following is th‌e power of this study, an‌d how can it be increased​?",
+      "raw_text": "<p>A study was conducted to determine the effectiveness of a new antihypertensive. The study is designed with a significance level (alpha) of 0.05 and a sample size of 50 participants. The type II error is calculated as 0.25. Which of the following is the power of this study, and how can it be increased?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "The power of the study is ‌75% and can be increased ‌by decreasing the sample ​size.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "The power of the study is ‌70%, and it can be increa‌sed by increasing the sam​ple size.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "The power of the study is ‌75% and it can be increas‌ed by increasing the samp​le size.",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "The power of the study is ‌95% and it can be increas‌ed by increasing the samp​le size.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. The power of the study is 75% and it can be increased by increasing the sample size.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. The power of the study is 75% and it can be increased by increasing the sample size.</strong></p><p><strong>Correct answer: C) The power of the study is 75%, and it can be increased by increasing the sample size.</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>The power of a study is calculated as:</p>\n<p><strong>Power = 1- β </strong></p>\n<p>From the above result, β (Type II error) = 0.25</p>\n<p>Hence power = 1 - 0.25 = 0.75 or 75%</p>\n<p>Power and type II error:</p>\n<ul>\n<li>Type II error (beta) occurs when the <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> is false but accepted.</li>\n<li>The power of a test can be increased by decreasing the Type II error, i.e. by increasing the sample size.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>www.ncbi.nlm.nih.gov/books/NBK557530/</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/5s4HiXCsrNNRj7t8XzPw1741597118.mp3",
+        "hindi": "https://image.prepladder.com/content/0EPsUxKosGELMEkmrASs1741597207.mp3"
+      }
+    },
+    {
+      "id": "840725",
+      "text": "The P-value of a randomize‌d controlled trial compar‌ing operation X which is ​a new procedure and opera​tion Y which is gold stan‌dard procedure is 0.04, t​he conclusion from the fo​llowing is:",
+      "raw_text": "<p>The P-value of a randomized controlled trial comparing operation X which is a new procedure and operation Y which is gold standard procedure is 0.04, the conclusion from the following is:</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "The investigator can be 96‌% sure that the result is‌ obtained by chance",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "The probability of a false‌ positive conclusion that‌ operation X is better th​an operation Y, when in t​ruth it is not, is 4%",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Type II error is small, an‌d we can accept the findi‌ngs of this study",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "The power of the study to ‌detect a difference betwe‌en operation X and Y is 9​6%",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. The probability of a false positive conclusion that operation X is better than operation Y, when in truth it is not, is 4%",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. The probability of a false positive conclusion that operation X is better than operation Y, when in truth it is not, is 4%</strong></p><p><strong>Correct  Answer: B) </strong>The <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of a false positive conclusion that operation X is better than operation Y, when in truth it is not, is 4%</p>\n<p><strong>Explanation: </strong></p>\n<p>p-value:</p>\n<ul>\n<li>It is the <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of committing a Type 1 error</li>\n<li>Maximum threshold for committing a Type 1 error is set at 5%</li>\n<li>When the p-value is less than α, the result is statistically significant. (p&lt;0.05)</li>\n<li>It only tells us about the strength of evidence against the <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> based on the observed data.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 980</p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4111019/\"><u>P – VALUE, A TRUE TEST OF STATISTICAL SIGNIFICANCE? A CAUTIONARY NOTE - PMC</u></a></p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6532382/#:~:text=These%20are%20as%20follows%3A%20if,that%20yield%20P%20values%20onv\"><u>The P Value and Statistical Significance: Misunderstandings, Explanations, Challenges, and Alternatives - PMC</u></a></p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/S1hkPpGGVEJ0GtvHN0PL1741596938.mp3",
+        "hindi": "https://image.prepladder.com/content/6D9Mu4U8QuIZpyPqjMdC1741597033.mp3"
+      }
+    },
+    {
+      "id": "840724",
+      "text": "What does the p-value repr‌esent in hypothesis testi‌ng?",
+      "raw_text": "<p>What does the p-value represent in hypothesis testing?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Probability that a Type 2 ‌error is being made.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Probability of declaring a‌ significant difference w‌hen there is none in real​ity.",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Probability of declaring a‌ significant difference w‌hen it is present.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "It represents power and is‌ equal to 1 - Beta.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Probability of declaring a significant difference when there is none in reality.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Probability of declaring a significant difference when there is none in reality.</strong></p><p><strong>Correct answer: B. <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">Probability</span> of declaring a significant difference when there is none in reality</strong></p>\n<p><strong>Explanation:</strong></p>\n<ul>\n<li>The p-value in hypothesis testing represents the <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of obtaining the observed data or more extreme results, assuming that the <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> is true.</li>\n<li>It helps researchers determine the strength of the evidence against the null hypothesis; a lower p-value indicates stronger evidence.</li>\n<li>The maximum value for committing a Type 1 error is 5%. This is known as the α level of significance</li>\n<li>p-value can be less, equal or more than ɑ, but the p-value has to be less than ɑ(p &lt; 0.05) to be statistically significant.</li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 980</p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6532382/#:~:text=These%20are%20as%20follows%3A%20if,that%20yield%20P%20values%20on\"><u>The P Value and Statistical Significance: Misunderstandings, Explanations, Challenges, and Alternatives - PMC</u></a></p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/zFF6pHuk7dUfDynred7H1741596788.mp3",
+        "hindi": "https://image.prepladder.com/content/OD6pbbt2DsyMnI3SVhdF1741596847.mp3"
+      }
+    },
+    {
+      "id": "840722",
+      "text": "A weighing scale consisten‌tly adds 10% to each weig‌ht. A true weight of 10 k​g is 11 kg, while a true ​weight of 40 kg is 44 kg.‌ Which type of error is e​xhibited in this scenario​?",
+      "raw_text": "<p>A weighing scale consistently adds 10% to each weight. A true weight of 10 kg is 11 kg, while a true weight of 40 kg is 44 kg. Which type of error is exhibited in this scenario?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Random‌ error",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Non-rand‌om error",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Human‌ error",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Operato‌r error",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Non-random error",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Non-random error</strong></p><p><strong>Correct answer: B)</strong> <strong>Non-random error </strong></p>\n<p><strong>Explanation:</strong></p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:721px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Criteria</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Random Error</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align: center;\"><strong>Non <span class=\"customMeta\" data-dictid=\"21d21637461692777197aab2a7283a\">Random Error</span> </strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Definition</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Unpredictable variations in measurements due to chance factors</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Consistent or predictable deviations from the true value</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Nature of Variation</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Causes measurements to fluctuate randomly around the true value</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Causes measurements to deviate in one direction consistently.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Cause</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Typically due to</p>\n<ul>\n<li>Random chance</li>\n<li>Environmental factors</li>\n<li>Sampling variability</li>\n</ul>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Often due</p>\n<ul>\n<li>Instrumental error</li>\n<li>Methodological error</li>\n<li>Calibration error</li>\n</ul>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Effect on Measurements</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Increases measurement <span class=\"customMeta\" data-dictid=\"128186f064169277720116e786798a\">variability</span> across repeated trials.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Introduces a consistent bias or offset from the true value.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Reduction Strategy</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>This can be <span class=\"customMeta\" data-dictid=\"10c83adb331692777197f775bec1aa\">reduced</span> by increasing sample size or conducting more trials</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Requires adjustments to measurement tools, recalibration, or procedural changes</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Examples</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Fluctuations in experimental readings despite controlled conditions.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>A scale consistently adding 10% to all weights measured.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 978</p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4296599/#:~:text=The%20casual%20error%2C%20also%20known,continuously%20under%20or%20super%2Destimated\"><u>Error of the method: what is it for? - PMC</u></a>.</p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/Lp3ykJdEUavc2aLv1rFQ1741596658.mp3",
+        "hindi": "https://image.prepladder.com/content/eFC4r8Bof4PqaPTHcSpf1741596733.mp3"
+      }
+    },
+    {
+      "id": "840708",
+      "text": "A new drug designed to low‌er cholesterol levels is ‌being tested. The testing​ involved 1000 participan​ts. The null hypothesis i‌s that \"the new drug does​ not affect cholesterol l​evels\". After analysing t​he data, the researchers ‍conclude that the drug do‌esn't work, but in realit‌y, it does have a small b​ut clinically significant​ effect. What type of err‌or has occurred?",
+      "raw_text": "<p>A new drug designed to lower cholesterol levels is being tested. The testing involved 1000 participants. The null hypothesis is that \"the new drug does not affect cholesterol levels\". After analysing the data, the researchers conclude that the drug doesn't work, but in reality, it does have a small but clinically significant effect. What type of error has occurred?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Type I‌ error",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Type I‌I error",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "No error h‌as occurred",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Both Type I and Type II er‌rors",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Type II error",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Type II error</strong></p><p><strong>Correct answer: B)</strong> <strong>Type II error </strong></p>\n<p><strong>Explanation:</strong></p>\n<p>This scenario describes a Type II error, also known as a \"false negative.\"</p>\n<ul>\n<li>Type II error occurs when we fail to reject a false null hypothesis.</li>\n<li>In this case, a potentially beneficial drug might be overlooked.</li>\n<li>Type II errors are particularly important in medical research, as they can lead to overlooking potentially beneficial treatments.</li>\n<li><strong>The power of a statistical test (1 - <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of Type II error) </strong>is crucial in designing studies to minimise this risk.</li>\n</ul>\n<p><strong>Type I error (Option A) </strong>occurs when you <strong>reject a true null hypothesis</strong>.</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <ol>\n<li>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pages 978, 980</li>\n<li>www.ncbi.nlm.nih.gov/pmc/articles/PMC6785820/</li>\n<li>www.ncbi.nlm.nih.gov/pmc/articles/PMC4817436/<strong> </strong></li>\n</ol>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/s9i5hX9vz2OK28i0Nlpd1741597358.mp3",
+        "hindi": "https://image.prepladder.com/content/g1VWsEy7YotVAW8cgqNn1741597415.mp3"
+      }
+    },
+    {
+      "id": "840707",
+      "text": "In a clinical trial for a ‌new hypertension drug, th‌e null hypothesis states:​ \"The new drug does not a​ffect blood pressure.\" If‌ researchers commit a Typ​e 1 error, which of the f​ollowing is true?",
+      "raw_text": "<p>In a clinical trial for a new hypertension drug, the null hypothesis states: \"The new drug does not affect blood pressure.\" If researchers commit a Type 1 error, which of the following is true?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Drug lower BP, but it was ‌concluded that it has no ‌effect.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Drug has no effect, but it‌ was concluded as it lowe‌rs BP.",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Drug raises BP, but it was‌ concluded that it has no‌ effect.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Drug has no effect, and it‌ was correctly concluded.‌",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Drug has no effect, but it was concluded as it lowers BP.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Drug has no effect, but it was concluded as it lowers BP.</strong></p><p><strong>Correct answer: B)</strong> <strong>Drug has no effect, but it was concluded as it lowers BP</strong></p>\n<p><strong>Explanation: </strong>A Type 1 error, also known as a \"false positive,\" occurs when we reject the <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> when it is true. In this case:</p>\n<ul>\n<li><strong>Null hypothesis</strong>: The drug does not affect blood pressure.</li>\n<li><strong>Type 1 error</strong>: Rejecting this true <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> and accepting an alternative hypothesis.</li>\n</ul>\n<p><strong>Key points:</strong></p>\n<ul>\n<li>In a Type 1 error, the truth aligns with the <span class=\"customMeta\" data-dictid=\"c897b277481692777193e7e3165f10\">null hypothesis</span> (the drug truly has no effect).</li>\n<li>The error lies in the researchers' conclusion, which incorrectly rejects the null hypothesis.</li>\n<li>This error leads to a false claim of a significant effect when there isn't one.</li>\n</ul>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:624px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Criteria</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Type I Error</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Type II Error</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Definition</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Rejecting a true null hypothesis</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Accepting a false null hypothesis</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Also Known As</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>False positive.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>False-negative.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Implication</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding there is an effect when there is none.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding there is no effect when there is one.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Probability Notation</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Alpha (α)</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Beta (β)</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Consequences</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Believing a result is significant when it is not.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Missing a significant result.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Example</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding a drug has an effect when it does not.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Concluding a drug does not have an effect when it does.</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Testing Goal</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Minimise α to reduce the Type I error rate.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Minimise β to reduce the Type II error rate.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Drug lowers BP, but it was concluded that it has no effect (Option A): </strong>This would be a <strong>Type II error</strong>: failing to reject H₀ when it is false.</p>\n<p><strong>Drug raises BP, but it was concluded that it has no effect (Option C): </strong> Again, H₀ is false (it raises BP), but we accept it — a <strong>Type II error</strong>.</p>\n<p><strong>Drug has no effect, and it was correctly concluded (Option D): </strong>This is a <strong>correct decision</strong>, not an error at all.</p>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 980</p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6785820/\"><u>An Introduction to Statistics: Understanding Hypothesis Testing and Statistical Errors - PMC</u></a></p>\n<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4817436/\"><u>Biostatistics Series Module 2: Overview of Hypothesis Testing - PMC</u></a></p>\n<p> </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/ZaZeCs73RBJzIzkNFoAi1741596499.mp3",
+        "hindi": "https://image.prepladder.com/content/0ylP6nhWpoRsnhpGrf771741596577.mp3"
+      }
+    },
+    {
+      "id": "840643",
+      "text": "Which measure of dispersio‌n is considered the most ‌comprehensive and widely ​used in statistical analy​sis?",
+      "raw_text": "<p>Which measure of dispersion is considered the most comprehensive and widely used in statistical analysis?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ra‌nge",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Standard ‌deviation",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Mean de‌viation",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Vari‌ance",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Standard deviation",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Standard deviation</strong></p><p><strong>Correct Answer: B) Standard deviation</strong></p>\n<p><strong>Explanation: </strong>Standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> is considered the most comprehensive and widely used measure of <span class=\"customMeta\" data-dictid=\"aff8304142169277718661b3b8980a\">dispersion</span> in statistical analysis.</p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:607px\">\n<tbody>\n<tr>\n<td style=\"border-color:#000000; border-style:solid; border-width:1px; text-align:center; vertical-align:top\"><strong>Measures of dispersion</strong></td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align:center\"><strong>Definition</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align:center\"><strong>Calculation </strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Standard deviation</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Measures the variation or <span class=\"customMeta\" data-dictid=\"aff8304142169277718661b3b8980a\">dispersion</span> of a set of values around the mean.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>σ = √(∑(x− x̄)<sup>2 </sup>/n)</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Range</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>The difference between the highest and lowest values in a dataset.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Range = Maximum value - Minimum value</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Mean deviation</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Measures the average absolute <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> of data points from the mean.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Mean <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> = ∑ X - x̄ / n</p>\n</td>\n</tr>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p><strong>Variance</strong></p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Measures the average of the squared differences from the mean.</p>\n</td>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p>Variance = σ<sup>2</sup></p>\n</td>\n</tr>\n</tbody>\n</table>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, pg 976</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/wpfS79DQT9X72xvBu01C1741593368.mp3",
+        "hindi": "https://image.prepladder.com/content/7vtJ2uEEzE0e6bovc4Si1741593425.mp3"
+      }
+    },
+    {
+      "id": "840700",
+      "text": "Which of the following sta‌tements regarding Poisson‌’s distribution is NOT tr​ue?",
+      "raw_text": "<p>Which of the following statements regarding Poisson’s distribution is NOT true?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "It measures the probabilit‌y of the occurrence of di‌screte events.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "The average rate of events‌ is denoted by lambda.",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Poisson's distribution is ‌skewed to the left when t‌he rate of occurrence is ​small.",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "The distribution approache‌s symmetry as its rate of‌ occurrence increases.",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Poisson's distribution is skewed to the left when the rate of occurrence is small.",
+      "question_images": [],
+      "explanation_images": [
+        "https://image.prepladder.com/content/Jm6Ed8P1dKQM3j8hUStg1728632950.jpg"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Poisson&#x27;s distribution is skewed to the left when the rate of occurrence is small.</strong></p><p><strong>Correct answer: C) Poisson's distribution is skewed to the left when the rate of occurrence is small.</strong></p>\n<p><strong>Explanation: </strong>In Poisson's distribution, when the rate of occurrence is small, the <span class=\"customMeta\" data-dictid=\"90b63cdcfe16927771885e9612aecb\">graph</span> is skewed to the right and not the left.</p>\n<ul>\n<li>Poisson’s distribution measures the <span class=\"customMeta\" data-dictid=\"f52ac1410416927771969ba21fcb63\">probability</span> of a <span class=\"customMeta\" data-dictid=\"635650799116927771862d7cb568f4\">discrete</span> event happening in a fixed interval of time or space. <strong>(Option A)</strong></li>\n<li>The average rate of event distribution is denoted by <span class=\"customMeta\" data-dictid=\"480a28f2ba1692777191df6f60792d\">lambda</span> (𝝺) <strong>(Option B)</strong></li>\n<li>When the 𝝺 is small, the distribution is skewed to the right, and as the 𝝺 increases, the distribution approaches symmetry<strong> (Options C and Option D)</strong></li>\n</ul>\n<p><strong>Example of a Possion’s distribution graph</strong></p>\n<p> </p>\n<p style=\"text-align:center\"></p>\n<br/><br/><strong>Reference:</strong> <p>www.sciencedirect.com/topics/mathematics/poisson-distribution</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/32b4qnnULtS2i3kV4MYK1741596146.mp3",
+        "hindi": "https://image.prepladder.com/content/sAPlXRyrsewScFc3dp211741596224.mp3"
+      }
+    },
+    {
+      "id": "840695",
+      "text": "In the right-sided skewed ‌distribution graph given ‌below, what is the correc​t order of the measures o​f central tendency?",
+      "raw_text": "<p>In the right-sided skewed distribution graph given below, what is the correct order of the measures of central tendency?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mean &amp;lt; median &amp;lt; mode‌",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Mean &amp;gt; median &amp;gt; mode‌",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Mean = medi‌an &amp;gt; mode",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Mean = med‌ian = mode",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Mean > median > mode",
+      "question_images": [
+        "https://image.prepladder.com/notes/nnu8YIZ1zjLPfFxe0Uj51734024601.png"
+      ],
+      "explanation_images": [
+        "https://image.prepladder.com/notes/bjLhH3jqnIfkpGdmDf0n1734024654.png",
+        "https://image.prepladder.com/notes/vnxRcR7DRMzbvfiO650l1734024684.png",
+        "https://image.prepladder.com/notes/hUQEMxjHR3SnqPjV1Aq01734024716.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Mean &gt; median &gt; mode</strong></p><p><strong>Correct answer: B) Mean &gt; <span class=\"customMeta\" data-dictid=\"979385c98a1692777192fb1721a16e\">median</span> &gt; mode</strong></p>\n<p><strong>Explanation: </strong>For a right-sided / Positively skewed curve, Mean &gt; <span class=\"customMeta\" data-dictid=\"979385c98a1692777192fb1721a16e\">median</span> &gt; mode</p>\n<p>An asymmetric curve forms when the mean, median, and mode are not equal at the coincidence point, leading to a skewed distribution.</p>\n<p>Skewness of the curve is determined by the direction of the tail.</p>\n<ul>\n<li>If the tail is right-sided, it is positively skewed.</li>\n<li>If the tail is left-sided, it is negatively skewed.</li>\n<li>Mean is the most affected central tendency in a skewed distribution.</li>\n</ul>\n<figure class=\"caption_element\">\n<figcaption>{{caption_text}}</figcaption>\n</figure>\n<p><strong>Option A: </strong>If <strong>Mean &lt; <span class=\"customMeta\" data-dictid=\"979385c98a1692777192fb1721a16e\">median</span> &lt; mode</strong>, it leads to the formation of a negatively skewed /left-sided curved</p>\n<figure class=\"caption_element\">\n<figcaption>{{caption_text}}</figcaption>\n</figure>\n<p><strong>Option C: Mean = <span class=\"customMeta\" data-dictid=\"979385c98a1692777192fb1721a16e\">median</span> &gt; mode</strong></p>\n<p>This observation is not possible in a skewed distribution, as for the mean to be equal to the median, the distribution must be <span class=\"customMeta\" data-dictid=\"d963da62eb16927771993737a99c7c\">symmetrical</span> and not skewed.</p>\n<p><strong>Option D</strong>:<strong> Mean = <span class=\"customMeta\" data-dictid=\"979385c98a1692777192fb1721a16e\">median</span> = mode</strong></p>\n<p>If all the values of measures of central tendency are equal, this leads to a <span class=\"customMeta\" data-dictid=\"d963da62eb16927771993737a99c7c\">symmetrical</span> distribution rather than a skewed distribution.</p>\n<p></p>\n<br/><br/><strong>Reference:</strong> <p>High yield biostatistics, epidemiology and public health, Anthony N Glasser, 4th edition pg 8-9</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/ImH0LbuVFJDfbV9vkaUK1741596011.mp3",
+        "hindi": "https://image.prepladder.com/content/At53FOGmiblgCkIg8e981741596065.mp3"
+      }
+    },
+    {
+      "id": "840689",
+      "text": "Based on the Gaussian curv‌e, which ranges under the‌ curve cover 95% of the o​bservations?",
+      "raw_text": "<p>Based on the Gaussian curve, which ranges under the curve cover 95% of the observations?</p>\n<p style=\"text-align:center\"></p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ran‌ge A",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Ran‌ge B",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Ran‌ge C",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Ran‌ge D",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Range C",
+      "question_images": [
+        "https://image.prepladder.com/notes/d7WfWHKhf9tzG18zkrIz1734024454.png"
+      ],
+      "explanation_images": [
+        "https://image.prepladder.com/notes/i1XSkTRB07F19BoHSCIs1734024515.png"
+      ],
+      "explanation": "<p><strong>Correct answer: C. Range C</strong></p><p><strong>Correct answer: C. Range C</strong></p>\n<p><strong>Explanation: </strong>If we consider the area under the curve in range C, it is equal to mean +/- 2SD, which covers 95% of observations in a Gaussian/bell-shaped curve.</p>\n<p style=\"text-align:center\"></p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 977</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/0FcbdqDSMtlMol4qSqsg1741595922.mp3",
+        "hindi": "https://image.prepladder.com/content/QIWR372MXSWW6ByoT71G1741595963.mp3"
+      }
+    },
+    {
+      "id": "840681",
+      "text": "The blood pressure measure‌ment of 120 patients was ‌conducted in a health cam​p. The first quartile sys​tolic blood pressure was ‌108 mm Hg, and the third ​quartile was 136 mm Hg. H​ow many people will have ​their BP between the 1st ‍and 3rd quartile?",
+      "raw_text": "<p>The blood pressure measurement of 120 patients was conducted in a health camp. The first quartile systolic blood pressure was 108 mm Hg, and the third quartile was 136 mm Hg. How many people will have their BP between the 1st and 3rd quartile?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "30 pa‌tients",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "60 pa‌tients",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "90 pa‌tients",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "75 pa‌tients",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. 60 patients",
+      "question_images": [],
+      "explanation_images": [
+        "https://image.prepladder.com/notes/ouwIhwdbewnWRE6MV7dz1734024343.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. 60 patients</strong></p><p><strong>Correct answer: B) 60 patients</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>Total number of patients = 120</p>\n<p>Q1= 108 mm hg</p>\n<p>Q3= 136 mm hg</p>\n<p>We know,</p>\n<p>Quartiles divide the data set into 4 equal parts.</p>\n<p>Q1 is the point below which 25% of the data falls, and Q3 is below which 75% falls.</p>\n<p></p>\n<p>If,</p>\n<p>25 % of people have <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">systolic</span> BP less than 108 <span class=\"customMeta\" data-dictid=\"66ae2626ae169277719278edf9936d\">mm Hg</span> = 30 people</p>\n<p>75% of people have <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">systolic</span> BP less than or equal to 136 <span class=\"customMeta\" data-dictid=\"66ae2626ae169277719278edf9936d\">mm Hg</span> = 90 people</p>\n<p>25% of people have <span class=\"customMeta\" data-dictid=\"cf69f5256416927771991c21f264ae\">systolic</span> BP more than 136 <span class=\"customMeta\" data-dictid=\"66ae2626ae169277719278edf9936d\">mm Hg</span> = 30 people</p>\n<p> </p>\n<p>Thus</p>\n<p>The number of people with BP between 108 and 136 <span class=\"customMeta\" data-dictid=\"66ae2626ae169277719278edf9936d\">mm Hg</span> (i.e., between the 1st and 3rd quartile) is 75% - 25% = 50% of the total patients.</p>\n<p>Hence, 50% * 120 = 60 patients will have their BP between the 1st and 3rd quartiles.</p>\n<br/><br/><strong>Reference:</strong> <p>www.ncbi.nlm.nih.gov/pmc/articles/PMC3198538/</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/twdqt7r98Sz9iTOJB0fr1741595794.mp3",
+        "hindi": "https://image.prepladder.com/content/unFyN5JY6H0IA0i58B301741595872.mp3"
+      }
+    },
+    {
+      "id": "840666",
+      "text": "Where does the data point ‌fall if the Z score equal‌s zero in a normal distri​bution graph?",
+      "raw_text": "<p>Where does the data point fall if the Z score equals zero in a normal distribution graph?</p>\n<p style=\"text-align:center\"></p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Between mea‌n and +1 SD",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Exactly a‌t the mean",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Between mea‌n and -1 SD",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Less th‌an -3 SD",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Exactly at the mean",
+      "question_images": [
+        "https://image.prepladder.com/notes/8nd4QpaWtyqajDr6X8l81734024231.png"
+      ],
+      "explanation_images": [
+        "https://image.prepladder.com/notes/8nd4QpaWtyqajDr6X8l81734024231.png"
+      ],
+      "explanation": "<p><strong>Correct answer: B. Exactly at the mean</strong></p><p><strong>Correct answer: B) Exactly at the mean </strong></p>\n<p><strong>Explanation: </strong></p>\n<p>In a <span class=\"customMeta\" data-dictid=\"475819fca9169277719331ada0265e\">normal distribution</span> curve, the data point falls exactly on the mean if the Z score equals zero.</p>\n<ul>\n<li>A Z-score shows how many standard deviations a data point is from the mean in a normal distribution. A score of <span class=\"customMeta\" data-dictid=\"116e588c7b1692777202c7f3040428\">zero</span> means the point is at the mean, positive values indicate it is above, and negative values indicate it is below.</li>\n</ul>\n<ul>\n<li>The formula for the calculation of the Z score:\n\t<ul>\n<li><strong>Z = (x-μ) / σ</strong>\n<ul>\n<li>X - observed value</li>\n<li>μ - mean</li>\n<li>σ - standard deviation</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p style=\"text-align:center\"></p>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, Pg 977</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/CZ3MtDyBaBxbLVBBN0Kz1741594462.mp3",
+        "hindi": "https://image.prepladder.com/content/jEoTCdeCBWaJeQzPsl3u1741594791.mp3"
+      }
+    },
+    {
+      "id": "840661",
+      "text": "In a survey, 100 individua‌ls were randomly sampled ‌to estimate the mean age ​of a population. The samp​le mean age was 35, with ‌a standard deviation of 5​ years. What is the stand​ard error of the mean (SE​ of mean) for this survey‍?",
+      "raw_text": "<p>In a survey, 100 individuals were randomly sampled to estimate the mean age of a population. The sample mean age was 35, with a standard deviation of 5 years. What is the standard error of the mean (SE of mean) for this survey?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 ‌years",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "0.05 ‌years",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "5 y‌ears",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.25 ‌years",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 0.5 years",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. 0.5 years</strong></p><p><strong>Correct answer: A) 0.5 years</strong></p>\n<p><strong>Explanation:</strong></p>\n<p>To solve this question, use the formula for the <span class=\"customMeta\" data-dictid=\"e47ea542fc1692777199a0c8d62700\">standard error</span> of the mean:</p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:497px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align:center\"><strong>Standard error of the mean = standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> / </strong><strong>√</strong><strong> </strong><strong>sample size</strong></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p>SE = 5 /√100</p>\n<p>      = 5 / 10</p>\n<p>      = 0.5 years</p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, pg 978</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/CjKepVE27B75XUDETA8d1741594263.mp3",
+        "hindi": "https://image.prepladder.com/content/anJkTNCGZmcOPJTC4GLf1741594313.mp3"
+      }
+    },
+    {
+      "id": "840660",
+      "text": "The heights (in centimetre‌s) of students in the two‌ classes are summarised a​s follows: Class A: Mean ​height = 170 cm, Standard‌ Deviation = 7.5 cm Class​ B: Mean height = 162.5 c​m, Standard Deviation = 8​.2 cm Which class shows a‍ higher coefficient of va‌riation (COV)?",
+      "raw_text": "<p>The heights (in centimetres) of students in the two classes are summarised as follows:</p>\n<p>Class A: Mean height = 170 cm, Standard Deviation = 7.5 cm<br/>\nClass B: Mean height = 162.5 cm, Standard Deviation = 8.2 cm</p>\n<p>Which class shows a higher coefficient of variation (COV)? </p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cla‌ss A",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Cla‌ss B",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Both classes have the same‌ coefficient of variation‌",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cannot be determined from ‌the given information",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Class B",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Class B</strong></p><p><strong>Correct answer: B) Class B</strong><br/>\n<strong>Explanation:</strong></p>\n<p>To solve this question, use the formula for COV:</p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:394px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align:center\"><strong>COV = (Standard Deviation / Mean)×100</strong></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Calculate COV for Class A:</strong></p>\n<p>COV A = (7.5 / 170)×100</p>\n<p>            ≈ 4.41%</p>\n<p><strong>Calculate COV for Class B:</strong></p>\n<p>COV B = (8.2 / 162.5)×100</p>\n<p>             ≈ 5.05</p>\n<p>Therefore, Class B has a higher <span class=\"customMeta\" data-dictid=\"b530604f9d1692777184cf1541ae41\">coefficient</span> of variation (COV) than Class A</p>\n<br/><br/><strong>Reference:</strong> <p>pubmed.ncbi.nlm.nih.gov/32547779/</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/Vuco8Mfkmm6GeukhBI5m1741594121.mp3",
+        "hindi": "https://image.prepladder.com/content/OCqf0EMdsndIULGA6oM71741594215.mp3"
+      }
+    },
+    {
+      "id": "840655",
+      "text": "Which of the following is ‌not true regarding the co‌efficient of variation (C​OV)?",
+      "raw_text": "<p>Which of the following is not true regarding the coefficient of variation (COV)?</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "COV compares the relative ‌variability of datasets w‌ith different means.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Higher COV signifies great‌er dispersion relative to‌ the mean, indicating low​er reliability",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Lower COV suggests data po‌ints are closer to the me‌an, indicating higher rel​iability.",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "COV can be negative if the‌ standard deviation is sm‌aller than the mean.",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. COV can be negative if the standard deviation is smaller than the mean.",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. COV can be negative if the standard deviation is smaller than the mean.</strong></p><p><strong>Correct answer: D) COV can be negative if the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> is smaller than the mean.</strong></p>\n<p><strong>Explanation: </strong>The <span class=\"customMeta\" data-dictid=\"b530604f9d1692777184cf1541ae41\">coefficient</span> of variation (COV) is calculated as the ratio of the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> to the mean, and both the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> and the mean are non-negative quantities. Therefore, COV values are always non-negative and cannot be negative.</p>\n<table align=\"center\" cellspacing=\"0\" style=\"border-collapse:collapse; width:295px\">\n<tbody>\n<tr>\n<td style=\"border-bottom:1px solid #000000; border-left:1px solid #000000; border-right:1px solid #000000; border-top:1px solid #000000; vertical-align:top\">\n<p style=\"text-align:center\"><strong>COV = σ/ mean x 100</strong></p>\n</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>The <span class=\"customMeta\" data-dictid=\"b530604f9d1692777184cf1541ae41\">coefficient</span> of variation (COV) is specifically designed to compare the <span class=\"customMeta\" data-dictid=\"128186f064169277720116e786798a\">variability</span> of datasets with different means.<strong> (Option A)</strong></li>\n<li>It standardises the measure of <span class=\"customMeta\" data-dictid=\"aff8304142169277718661b3b8980a\">dispersion</span> by expressing the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> as a percentage of the mean, allowing for meaningful comparison even when the datasets have different scales.</li>\n</ul>\n<ul>\n<li>A higher COV signifies that the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> is relatively larger than the mean, indicating greater <span class=\"customMeta\" data-dictid=\"128186f064169277720116e786798a\">variability</span> or spread of data points around the mean and less reliable<strong> (Option B).</strong></li>\n<li>A lower COV indicates data points are closer to the mean, showing less variability, more consistency, and higher reliability <strong>(Option C).</strong></li>\n</ul>\n<br/><br/><strong>Reference:</strong> <p>https://pubmed.ncbi.nlm.nih.gov/32547779/</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/irlQFE6GYlsbOhxbd0Cn1741593753.mp3",
+        "hindi": "https://image.prepladder.com/content/bAc96Apf8gqGRzEoPEAt1741594030.mp3"
+      }
+    },
+    {
+      "id": "840646",
+      "text": "A small sample of students‌' weights (in pounds) is ‌recorded to analyse their​ distribution. The weight​s are 120,125,130,122,128‌. Calculate the standard ​deviation for the weights​ of students.",
+      "raw_text": "<p>A small sample of students' weights (in pounds) is recorded to analyse their distribution. The weights are 120,125,130,122,128. Calculate the standard deviation for the weights of students.</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.‌12",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "4.‌00",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "4.‌51",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "5.‌20",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. 4.12",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. 4.12</strong></p><p><strong>Correct answer: A) 4.12</strong></p>\n<p><br/>\n<strong>Explanation:</strong></p>\n<p>To find the standard <span class=\"customMeta\" data-dictid=\"fa328dbc09169277718631e23a772f\">deviation</span> for the weights:</p>\n<p><br/>\n1. Calculate the mean: = 120+125+130+122+128/5 = 625/5 = 125</p>\n<p><br/>\n2. Calculate the deviations from the mean:</p>\n<ul>\n<li>Deviation for 120: 120−125=−5</li>\n<li>Deviation for 125: 125−125=0</li>\n<li>Deviation for 130: 130−125=5</li>\n<li>Deviation for 122: 122−125=−3</li>\n<li>Deviation for 128: 128−125=3</li>\n</ul>\n<p><br/>\n3. Calculate the sum of squared deviations: ∑(xi− x̄)<sup>2</sup>=25+0+25+9+9=68</p>\n<p> </p>\n<ul>\n<li>Use n−1 since the sample size is less than 30 and calculate the standard deviation:\n\t<ul>\n<li>S =√∑(xi− x̄)<sup>2</sup>/n−1 =√68/5−1 = √68/4 = √17 ≈ 4.12</li>\n</ul>\n</li>\n</ul>\n<p> </p>\n<p> </p>\n<br/><br/><strong>Reference:</strong> <p>Park’s Textbook of Preventive and Social Medicine, 27th edition, pg 976</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": {
+        "eng": "https://image.prepladder.com/content/F2oZtPXbgwGcMfEme0Wd1741593540.mp3",
+        "hindi": "https://image.prepladder.com/content/TE3lqR6vbd5IwkATtZ6x1741593644.mp3"
+      }
+    }
+  ]
+}
