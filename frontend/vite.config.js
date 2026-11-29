@@ -16,6 +16,23 @@ const htmlFiles = glob.sync('**/*.html', {
 
 console.log(`Found ${htmlFiles.length} HTML files`)
 
+// Brain question-bank data (every file inside a sub-folder of quizx/Brain/,
+// e.g. "quizx/Brain/NEET SS/...") is served from Cloudflare R2
+// (see quizx/Brain/brain-r2.js). It stays in GitHub as the source of truth but
+// is NOT copied into the Cloudflare Pages output (Pages 20,000-file limit).
+// Brain's own pages, brain.js, brain-r2.js, file-manifest.json and
+// website_metadata.json (directly inside quizx/Brain/) are still deployed.
+const BRAIN_QBANK_DATA = /^quizx\/Brain\/[^/]+\//
+const isBrainQbankData = (file) => BRAIN_QBANK_DATA.test(file.split(path.sep).join('/'))
+let skippedQbankFiles = 0
+const deployable = (files) => files.filter(file => {
+  if (isBrainQbankData(file)) {
+    skippedQbankFiles++
+    return false
+  }
+  return true
+})
+
 export default defineConfig({
   // The repository keeps the legacy static site in frontend/, but Cloudflare
   // Pages publishes the repository-level dist/ directory. Keeping the Vite
@@ -41,7 +58,7 @@ export default defineConfig({
         const deployDir = outputDir
 
         // Copy all HTML files
-        htmlFiles.forEach(file => {
+        deployable(htmlFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -52,7 +69,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**']
         })
-        cssFiles.forEach(file => {
+        deployable(cssFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -63,7 +80,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**', 'vite.config.js', 'fix-*.js']
         })
-        jsFiles.forEach(file => {
+        deployable(jsFiles).forEach(file => {
           const src = path.join(__dirname, file)
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
@@ -87,7 +104,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**', 'package.json', 'package-lock.json']
         })
-        jsonFiles.forEach(file => {
+        deployable(jsonFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -98,7 +115,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**']
         })
-        txtFiles.forEach(file => {
+        deployable(txtFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -109,7 +126,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**']
         })
-        xmlFiles.forEach(file => {
+        deployable(xmlFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -130,7 +147,7 @@ export default defineConfig({
           cwd: __dirname,
           ignore: ['node_modules/**', 'dist/**']
         })
-        assetFiles.forEach(file => {
+        deployable(assetFiles).forEach(file => {
           const dest = path.join(deployDir, file)
           fse.ensureDirSync(path.dirname(dest))
           fse.copySync(path.join(__dirname, file), dest)
@@ -144,6 +161,7 @@ export default defineConfig({
         console.log(`- ${txtFiles.length} Text files (ads.txt, etc.)`)
         console.log(`- ${xmlFiles.length} XML files (sitemap.xml, etc.)`)
         console.log(`- ${assetFiles.length} Asset files`)
+        console.log(`Skipped ${skippedQbankFiles} Brain question-bank files (served from Cloudflare R2)`)
       }
     }
   ],
