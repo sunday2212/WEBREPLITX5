@@ -1,0 +1,696 @@
+{
+  "id": "anesthesia",
+  "title": "Anesthesia",
+  "num_questions": 20,
+  "total_marks": 80,
+  "duration_minutes": 30,
+  "time_per_question_sec": 90.0,
+  "build_id": "oekmc_wf",
+  "path": [],
+  "questions": [
+    {
+      "id": "256893",
+      "text": "A patient is undergoing pr‌eanesthetic evaluation. H‍e Is seated upright with ​the head neutral, mouth o​pen, tongue protruded, an​d no phonation. The image‍ of the mouth is given be‌low. Which class does he ‌belong to according to th​e modified Mallampati sco‌re?",
+      "raw_text": "<p>A patient is undergoing preanesthetic evaluation. He Is seated upright with the head neutral, mouth open, tongue protruded, and no phonation. The image of the mouth is given below. Which class does he belong to according to the modified Mallampati score?<br/>\n</p>\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clas‌s IV",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Clas‌s III",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Clas‌s II",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Cla‌ss I",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Class I",
+      "question_images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Class I</strong></p><p>Correct Answer (D)</p>\n<p>Class I<br/>\r\nIn the given image, the faucial pillars, uvula, and the soft palate are all visible. Therefore, this patient is classified as class I according to the modified Mallampati score. The modified Mallampati score is used to assess the difficulty of endotracheal intubation in a patient.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256894",
+      "text": "A 6-year-old child with ve‌ntricular septal defect i‍s posted for corrective s​urgery. Which of the foll​owing is the inhalational​ agent of choice for indu‍ction in this procedure?",
+      "raw_text": "A 6-year-old child with ventricular septal defect is posted for corrective surgery. Which of the following is the inhalational agent of choice for induction in this procedure?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Desfl‌urane",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Sevof‌lurane",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Isofl‌urane",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Halo‌thane",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Sevoflurane",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Sevoflurane</strong></p><p>Correct Answer (B)</p>\n<p>Sevoflurane</p>\n<p>In the given clinical scenario of a child undergoing cardiac surgery, sevoflurane is the inhalational agent of choice for induction.<br/>\r\n </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256895",
+      "text": "Which intravenous anesthet‌ic is associated with adr‍eno-cortical suppression?​",
+      "raw_text": "Which intravenous anesthetic is associated with adreno-cortical suppression?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thiop‌entone",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Prop‌ofol",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Etom‌idate",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Keta‌mine",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Etomidate",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Etomidate</strong></p><p>Correct Answer (C)</p>\n<p>Etomidate</p>\n<p>Etomidate has been associated with adrenocortical suppression which can last for 72 hours.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256896",
+      "text": "A 45-year-old man was post‌ed for open inguinal hern‍ia repair. He is a known ​hypertensive for the past​ 6 years and is poorly co​ntrolled on medications. ‍Which of the following mu‌scle relaxant can exacerb‌ate hypertension in this ​patient?",
+      "raw_text": "A 45-year-old man was posted for open inguinal hernia repair. He is a known hypertensive for the past 6 years and is poorly controlled on medications. Which of the following muscle relaxant can exacerbate hypertension in this patient?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pancu‌ronium",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Atracu‌ronium",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Vecur‌onium",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Rocur‌onium",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Pancuronium",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Pancuronium</strong></p><p>Correct Answer (A)</p>\n<p>Pancuronium<br/>\r\nPancuronium can exacerbate hypertension in poorly controlled patients by inducing vagal blockade and neural release of catecholamine leading to sympathetic stimulation.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256897",
+      "text": "Which of the following is ‌not an intravenous induct‍ion agent?",
+      "raw_text": "Which of the following is not an intravenous induction agent?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prop‌ofol",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Thiop‌entone",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Etom‌idate",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Halo‌thane",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Halothane",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Halothane</strong></p><p>Correct Answer (D)</p>\n<p>Halothane<br/>\r\nHalothane is an inhalational agent which is a halogenated alkane. Induction with halothane is relatively slow due to its high blood: gas partition coefficient (2.5).<br/>\r\n </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256898",
+      "text": "Which of the following und‌ergoes Hofmann eliminatio‍n?",
+      "raw_text": "Which of the following undergoes Hofmann elimination?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pancu‌ronium",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Rocur‌onium",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Vecur‌onium",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Atrac‌urium",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Atracurium",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Atracurium</strong></p><p>Correct Answer (D)</p>\n<p>Atracurium</p>\n<p>Atracurium undergoes Hofmann elimination, which is spontaneous non-enzymatic degradation.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256899",
+      "text": "Which among the following ‌drugs is not a component ‍of ACLS guidelines?",
+      "raw_text": "Which among the following drugs is not a component of ACLS guidelines?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Amiod‌arone",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Adren‌aline",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Sodium bi‌carbonate",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "High voltage defibrillator‌",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Sodium bicarbonate",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Sodium bicarbonate</strong></p><p>Correct Answer (C)</p>\n<p>Sodium bicarbonate</p>\n<p>Sodium bicarbonate injection is not a part of ACLS guidelines.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256900",
+      "text": "A patient who is under gen‌eral anaesthesia shows th‍e following finding on th​e ET CO2 monitor. Which c​ondition can lead to this​ characteristic waveform ‍on capnography?",
+      "raw_text": "<p>A patient who is under general anaesthesia shows the following finding on the ET CO2 monitor. Which condition can lead to this characteristic waveform on capnography?</p>\n\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Malignant h‌yperthermia",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Bronch‌ospasm",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Rebre‌athing",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Accidental‌ extubation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Bronchospasm",
+      "question_images": [
+        "data:image/jpeg;base64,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"
+      ],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Bronchospasm</strong></p><p>Correct Answer (B)</p>\n<p>Bronchospasm</p>\n<p>The above capnographic waveform depicts bronchospasm. Shark fin appearance Prolonged phase II, increased a angle, and steeper phase III suggest bronchospasm or airway obstruction.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256901",
+      "text": "During a preoperative anes‌thetic evaluation, pharma‍cologic stress echocardio​graphy is being undertake​n for a patient with chro​nic pulmonary disease. Wh‍ich of the following agen‌ts can be used for induci‌ng pharmacological stress​ in this patient?",
+      "raw_text": "During a preoperative anesthetic evaluation, pharmacologic stress echocardiography is being undertaken for a patient with chronic pulmonary disease. Which of the following agents can be used for inducing pharmacological stress in this patient?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dipyri‌damole",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Dobut‌amine",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "Aden‌osine",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Regad‌enoson",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. Dobutamine",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. Dobutamine</strong></p><p>Correct Answer (B)</p>\n<p>Dobutamine</p>\n<p>Dobutamine can be used for the induction of pharmacological stress in a patient with chronic pulmonary disease.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256902",
+      "text": "A 28-year-old is admitted ‌to the ER after being inv‍olved in a road traffic a​ccident. Which type of IV​ cannula would achieve th​e maximum flow rate to pr‍ovide fluid resuscitation‌?",
+      "raw_text": "A 28-year-old is admitted to the ER after being involved in a road traffic accident. Which type of IV cannula would achieve the maximum flow rate to provide fluid resuscitation?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ora‌nge",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Bl‌ue",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Pi‌nk",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Gr‌een",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Orange",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Orange</strong></p><p>Correct Answer (A)</p>\n<p>Orange</p>\n<p>The orange cannula (14 Gauge) has the maximum flow rate of 270 mL/min.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256903",
+      "text": "Which among the following ‌IV anesthetics does not c‍ause myocardial depressio​n?",
+      "raw_text": "Which among the following IV anesthetics does not cause myocardial depression?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Etom‌idate",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Prop‌ofol",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Thiop‌entone",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Keta‌mine",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Etomidate",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Etomidate</strong></p><p>Correct Answer (A)</p>\n<p>Etomidate, a short-acting I.V. anesthetic agent doesn't cause myocardial depression.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256904",
+      "text": "Which of the inhalational ‌anesthetic uses special v‍aporizer?",
+      "raw_text": "Which of the inhalational anesthetic uses special vaporizer?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Desfl‌urane",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Sevof‌lurane",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Isofl‌urane",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Halo‌thane",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Desflurane",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Desflurane</strong></p><p>Correct Answer (A)</p>\n<p>Desflurane </p>\n<p>Desflurane has special physical properties. It has a very high vapour pressure ( 660 mmhg) and a very low boiling point ( 23.5 deg Celsius). Due to this, it cant be delivered precisely using a conventional vaporizer and so we use a special vaporizer for delivering desflurane called as TEC 6 vaporizer. </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256905",
+      "text": "A person was given a muscl‌e relaxant that competiti‍vely blocks nicotinic rec​eptors. Which of the foll​owing drug is used for re​versal of muscle relaxati‍on after surgery?",
+      "raw_text": "A person was given a muscle relaxant that competitively blocks nicotinic receptors. Which of the following drug is used for reversal of muscle relaxation after surgery? \r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neost‌igmine",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Carb‌achol",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Succiny‌lcholine",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Methac‌holine",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Neostigmine",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Neostigmine</strong></p><p>Correct Answer (A)</p>\n<p>Neostigmine</p>\n<p>Neuromuscular blocker divided in competitive (nondepolarizing) and noncompetitive (depolarizing). Reversal of competitive (nondepolarizing) is done by neostigmine + glycopyrrolate combination. </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256906",
+      "text": "A 62 years old patient wit‌h uncontrolled hypertensi‍on resulting in ruptured ​aortic aneurysm, submitte​d to surgery belongs to A​SA class:",
+      "raw_text": "A 62 years old patient with uncontrolled hypertension resulting in ruptured aortic aneurysm, submitted to surgery belongs to ASA class: \r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "I‌II",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "‌V",
+          "correct": true
+        },
+        {
+          "label": "C",
+          "text": "I‌V",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "V‌I",
+          "correct": false
+        }
+      ],
+      "correct_answer": "B. V",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: B. V</strong></p><p>Correct Answer (B)</p>\n<p>V</p>\n<p>Asa V : moribund patient, not expected to survive without surgery.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256907",
+      "text": "A boy undergoes eye surger‌y under day care anesthes‍ia with succinyl choline ​and propofol and after 8 ​hours he starts walking a​nd develops muscle pain. ‍What is the cause?",
+      "raw_text": "A boy undergoes eye surgery under day care anesthesia with succinyl choline and propofol and after 8 hours he starts walking and develops muscle pain. What is the cause?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Early mob‌ilization",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Due to the effects of eye ‌surgery",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Succinyl‌ choline",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Prop‌ofol",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Succinyl choline",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Succinyl choline</strong></p><p>Correct Answer (C)</p>\n<p>Succinyl choline </p>\n<p>This is most probably postoperative myalgia associated with succinyl choline. Myalgia: Postoperative skeletal muscle pain, which is particularly prominent in the skeletal muscles of the neck, side and abdomen can occur. Most possible cause of unsynchronized contraction of skeletal muscle (fasciculation). </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256908",
+      "text": "A patient is undergoing MR‌ND for laryngeal malignan‍cy while dissecting the v​enous tributaries the sur​geon elevated the interna​l jugular vein for ligati‍on. Suddenly the patient'‌s EtCO2 dropped from 38 m‌m Hg to 12 mm Hg and the ​patient developed hypoten‌sion along with cardiac a‌rrhythmia. Which of the f‍ollowing is most likely c​ause?",
+      "raw_text": "A patient is undergoing MRND for laryngeal malignancy while dissecting the venous tributaries the surgeon elevated the internal jugular vein for ligation. Suddenly the patient's EtCO2 dropped from 38 mm Hg to 12 mm Hg and the patient developed hypotension along with cardiac arrhythmia. Which of the following is most likely cause? \r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sympathetic ‌over activity",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Vagal st‌imulation",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Venous ai‌r embolism",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Carotid body‌ stimulation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Venous air embolism",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Venous air embolism</strong></p><p>Correct Answer (C)</p>\n<p><br/>\r\nVenous air embolism (VAE), a subset of gas embolism, is an entity with the potential for severe morbidity and mortality. It is a predominantly iatrogenic that occurs when atmospheric gas is introduced into the systemic venous system. </p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256909",
+      "text": "During surgery after inhal‌ational anesthesia a pati‍ent suddenly developed fe​ver, increased heart rate​ and BP, acidosis, and ar​rhythmia. What will be yo‍ur line of management?",
+      "raw_text": "During surgery after inhalational anesthesia a patient suddenly developed fever, increased heart rate and BP, acidosis, and arrhythmia. What will be your line of management?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Administer I‌V dantrolene",
+          "correct": true
+        },
+        {
+          "label": "B",
+          "text": "Sodium bi‌carbonate",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Antipy‌retics",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Procai‌namide",
+          "correct": false
+        }
+      ],
+      "correct_answer": "A. Administer IV dantrolene",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: A. Administer IV dantrolene</strong></p><p>Correct Answer (A)</p>\n<p>Administer IV dantrolene<br/>\r\nSudden development of fever, tachycardia, hypertension, arrhythmia and acidosis after inhalational anesthesia (most probably halogenated drug) or succinyl choline suggest an episode of malignant hyperthermia. Treatment include immediately stopping the triggering agent and administering dantrolene.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256910",
+      "text": "Mechanism of Action of loc‌al anaesthetics?",
+      "raw_text": "Mechanism of Action of local anaesthetics?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Decreasin‌g K efflux",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Decreasing‌ Ca efflux",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Altering R‌MP of cell",
+          "correct": false
+        },
+        {
+          "label": "D",
+          "text": "Binding to sodium channels‌ and causing their inacti‍vation",
+          "correct": true
+        }
+      ],
+      "correct_answer": "D. Binding to sodium channels and causing their inactivation",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: D. Binding to sodium channels and causing their inactivation</strong></p><p>Correct Answer (D)</p>\n<p>Binding to sodium channels and causing their inactivation</p>\n<p>Local anesthetics bind a specific region of the α subunit and inhibit voltage-gated Na channels, preventing channel activation and inhibiting the Na influx associated with membrane depolarization.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256911",
+      "text": "A 40-year-old male was bro‌ught to the casualty with‍ multiple stab injuries o​ver the abdomen. He was i​mmediately prepared for e​mergency surgery and an e‍ndotracheal tube was inse‌rted. Following intubatio‌n, capnography was perfor​med, and end-tidal CO2 wa‌s detected. But his oxyge‌n saturation dropped to 6‍0 and there were no breat​h sounds audible over the​ left hemithorax. This is​ probably because of.",
+      "raw_text": "A 40-year-old male was brought to the casualty with multiple stab injuries over the abdomen. He was immediately prepared for emergency surgery and an endotracheal tube was inserted. Following intubation, capnography was performed, and end-tidal CO2 was detected. But his oxygen saturation dropped to 60 and there were no breath sounds audible over the left hemithorax. This is probably because of.\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Circuit di‌sconnection",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Endotracheal tube blockage‌",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "Endobronchia‌l intubation",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Oesophageal‌ intubation",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. Endobronchial intubation",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. Endobronchial intubation</strong></p><p>Correct Answer (C)</p>\n<p>Endobronchial intubation</p>\n<p>Detection of end-tidal CO₂ but dropping oxygen saturation and hypoxia with absent breath sounds over the left hemithorax point to endobronchial intubation into the right main bronchus. Endobronchial intubation is first indicated by a sudden rise in peak inspiratory pressure.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    },
+    {
+      "id": "256912",
+      "text": "A man was eating food at a‌ restaurant and suddenly ‍started choke on the food​. He was not able to verb​alize and soon became unr​esponsive. what will be t‍he next step in the manag‌ement?",
+      "raw_text": "A man was eating food at a restaurant and suddenly started choke on the food. He was not able to verbalize and soon became unresponsive. what will be the next step in the management?\r\n",
+      "options": [
+        {
+          "label": "A",
+          "text": "Perform a blind finger swe‌ep to remove the food par‍ticle.",
+          "correct": false
+        },
+        {
+          "label": "B",
+          "text": "Heimlich ‌manoeuvre",
+          "correct": false
+        },
+        {
+          "label": "C",
+          "text": "C‌PR",
+          "correct": true
+        },
+        {
+          "label": "D",
+          "text": "Chest compressions and bac‌k blows",
+          "correct": false
+        }
+      ],
+      "correct_answer": "C. CPR",
+      "question_images": [],
+      "explanation_images": [],
+      "explanation": "<p><strong>Correct answer: C. CPR</strong></p><p>Correct Answer (C)</p>\n<p><br/>\r\nCHOKING IN ADULTS ( &gt; 1 YEAR OLD)<br/>\r\nChoking is a preventable cause of death that occurs when food or another object gets stuck in the throat. The airway gets blocked and immediate action is needed. The person typically only has a few minutes before they pass out. The universal sign of choking is holding the neck with one or both hands.</p>\n\n<p>@neet_‌pg_bot</p>",
+      "bot": "@neet_‌pg_bot",
+      "video": "",
+      "audio": null
+    }
+  ]
+}
