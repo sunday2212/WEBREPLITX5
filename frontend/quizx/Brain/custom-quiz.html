@@ -697,7 +697,7 @@
         let rawQs = Array.isArray(data) ? data : (data.questions || []);
         // Tag each question with its source file URL and index-in-file BEFORE shuffle
         const qs = rawQs.map((rawQ, fileIdx) => {
-          const nq = normalizeQuestion(rawQ, fileIdx);
+          const nq = normalizeQuestion(rawQ, fileIdx, fileUrl);
           if (!nq || !nq.question || !nq.options || !nq.correct_answer) return null;
           nq._filePath = fileUrl;           // e.g. "./Cerebellum/qBank/Anatomy/..."
           nq._fileQuestionIdx = fileIdx;    // original index inside the JSON array
@@ -1025,7 +1025,7 @@
   }
 
   // ─── Helpers ───────────────────────────────────────────────────────────────
-  function normalizeQuestion(q, index) {
+  function normalizeQuestion(q, index, srcPath) {
     // Old Cerebellum/BTR format: choices array with numeric ids + correct_choice_id
     if (q.choices && Array.isArray(q.choices)) {
       const options = {};
@@ -1064,12 +1064,12 @@
       }
       return {
         q_no: index + 1,
-        question: q.text || q.raw_text || '',
+        question: (typeof brainQuestionHtml === 'function') ? brainQuestionHtml(q, srcPath) : (q.text || q.raw_text || ''),
         options: options,
         correct_answer: correctAnswer,
-        explanation: q.explanation || '',
-        image: (q.question_images && q.question_images[0]) || null,
-        explanation_image: (q.explanation_images && q.explanation_images[0]) || null,
+        explanation: (typeof brainExplanationHtml === 'function') ? brainExplanationHtml(q, srcPath) : (q.explanation || ''),
+        image: null,                    // all question images are inside `question`
+        explanation_image: null,        // all explanation images are inside `explanation`
         tags: q.tags || [],
         difficulty: q.difficulty || 'intermediate'
       };
