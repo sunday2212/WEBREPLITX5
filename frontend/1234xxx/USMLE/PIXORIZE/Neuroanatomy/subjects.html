@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEUROANATOMY Subjects - NEXTPULSE | NEET PG Video Lectures</title>
+  <meta name="description" content="Access NEUROANATOMY NEET PG video lectures across all medical subjects.">
+  <link rel="stylesheet" href="../../../../styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="../../../../access-control.js"></script>
+</head>
+<body>
+  <script>
+    if (!accessControl.initProtectedPage()) {
+      throw new Error('Access denied - redirecting to index.html');
+    }
+  </script>
+  <header>
+    <div class="header-content">
+      <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+      <h1>NEUROANATOMY Subjects</h1>
+      <p class="header-subtitle">Expert Faculty Video Lectures</p>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search subjects..." id="searchInput">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="subject-card" onclick="window.location.href='Brain Tumors.html'">
+      <i class="fas fa-baby"></i>
+      <span>Brain Tumors</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Cranial Nerves.html'">
+      <i class="fas fa-hospital-user"></i>
+      <span>Cranial Nerves</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Dopaminergic pathways.html'">
+      <i class="fas fa-pills"></i>
+      <span>Dopaminergic pathways</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Headaches.html'">
+      <i class="fas fa-ambulance"></i>
+      <span>Headaches</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Hemmorhage.html'">
+      <i class="fas fa-notes-medical"></i>
+      <span>Hemmorhage</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Hypothalamic Nuclei.html'">
+      <i class="fas fa-heart"></i>
+      <span>Hypothalamic Nuclei</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Mechanoreceptors.html'">
+      <i class="fas fa-bone"></i>
+      <span>Mechanoreceptors</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Neurodegenerative Diseases.html'">
+      <i class="fas fa-brain"></i>
+      <span>Neurodegenerative Diseases</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Neurological deficits.html'">
+      <i class="fas fa-pump-medical"></i>
+      <span>Neurological deficits</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Posterior fossa Malformations.html'">
+      <i class="fas fa-wheelchair"></i>
+      <span>Posterior fossa Malformations</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Spinal Tracts.html'">
+      <i class="fas fa-head-side-cough"></i>
+      <span>Spinal Tracts</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Spinal lesions.html'">
+      <i class="fas fa-user-md"></i>
+      <span>Spinal lesions</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Storkes.html'">
+      <i class="fas fa-band-aid"></i>
+      <span>Storkes</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Thalamic Nuclei.html'">
+      <i class="fas fa-user-md"></i>
+      <span>Thalamic Nuclei</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Vagal Nuclei.html'">
+      <i class="fas fa-bacterium"></i>
+      <span>Vagal Nuclei</span>
+    </div>
+
+
+  </main>
+
+  <script>
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      const subjects = document.querySelectorAll('.subject-card');
+      subjects.forEach(subject => {
+        const text = subject.textContent.toLowerCase();
+        subject.style.display = text.includes(query) ? 'block' : 'none';
+      });
+    });
+  </script>
+  <script src="../../../../stream-player-utils.js"></script>
+  <script src="../../../../theme.js"></script>
+  <nav class="bottom-nav">
+    <a href="../../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+    <a href="../../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+    <a href="../../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+    <a href="../../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+  </nav>
+</body>
+</html>

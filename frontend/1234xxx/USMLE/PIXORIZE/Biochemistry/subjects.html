@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIOCHEMISTRY Subjects - NEXTPULSE | NEET PG Video Lectures</title>
+  <meta name="description" content="Access BIOCHEMISTRY NEET PG video lectures across all medical subjects.">
+  <link rel="stylesheet" href="../../../../styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="../../../../access-control.js"></script>
+</head>
+<body>
+  <script>
+    if (!accessControl.initProtectedPage()) {
+      throw new Error('Access denied - redirecting to index.html');
+    }
+  </script>
+  <header>
+    <div class="header-content">
+      <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+      <h1>BIOCHEMISTRY Subjects</h1>
+      <p class="header-subtitle">Expert Faculty Video Lectures</p>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search subjects..." id="searchInput">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="subject-card" onclick="window.location.href='Autosomal Dominant Disorders.html'">
+      <i class="fas fa-tooth"></i>
+      <span>Autosomal Dominant Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Biochemical Pathways.html'">
+      <i class="fas fa-ambulance"></i>
+      <span>Biochemical Pathways</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Chromosomal Abnormalities.html'">
+      <i class="fas fa-baby"></i>
+      <span>Chromosomal Abnormalities</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Coagulation.html'">
+      <i class="fas fa-heartbeat"></i>
+      <span>Coagulation</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Collagen Related Disorders.html'">
+      <i class="fas fa-flask"></i>
+      <span>Collagen Related Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='DNA REPAIR.html'">
+      <i class="fas fa-first-aid"></i>
+      <span>DNA REPAIR</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Developmental Milestones.html'">
+      <i class="fas fa-allergies"></i>
+      <span>Developmental Milestones</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Dyslipidemias.html'">
+      <i class="fas fa-prescription-bottle"></i>
+      <span>Dyslipidemias</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Glycogen Storage Disorders.html'">
+      <i class="fas fa-user-md"></i>
+      <span>Glycogen Storage Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Heme and Porphyrias.html'">
+      <i class="fas fa-notes-medical"></i>
+      <span>Heme and Porphyrias</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Lab Diagrams.html'">
+      <i class="fas fa-stethoscope"></i>
+      <span>Lab Diagrams</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Lipids.html'">
+      <i class="fas fa-pump-medical"></i>
+      <span>Lipids</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Lung cancer.html'">
+      <i class="fas fa-head-side-cough"></i>
+      <span>Lung cancer</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Lysosomal Storage Disorders.html'">
+      <i class="fas fa-brain"></i>
+      <span>Lysosomal Storage Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Metabolic Disorders.html'">
+      <i class="fas fa-dna"></i>
+      <span>Metabolic Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Miscellaneous.html'">
+      <i class="fas fa-heart"></i>
+      <span>Miscellaneous</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Mitochondrial Disorders.html'">
+      <i class="fas fa-radiation"></i>
+      <span>Mitochondrial Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Peroxisomes.html'">
+      <i class="fas fa-medkit"></i>
+      <span>Peroxisomes</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Plasma Cell Dyscariasis.html'">
+      <i class="fas fa-tablets"></i>
+      <span>Plasma Cell Dyscariasis</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Platelet Disorders.html'">
+      <i class="fas fa-file-medical"></i>
+      <span>Platelet Disorders</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Toxicology.html'">
+      <i class="fas fa-biohazard"></i>
+      <span>Toxicology</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Vitamins.html'">
+      <i class="fas fa-biohazard"></i>
+      <span>Vitamins</span>
+    </div>
+
+
+  </main>
+
+  <script>
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      const subjects = document.querySelectorAll('.subject-card');
+      subjects.forEach(subject => {
+        const text = subject.textContent.toLowerCase();
+        subject.style.display = text.includes(query) ? 'block' : 'none';
+      });
+    });
+  </script>
+  <script src="../../../../stream-player-utils.js"></script>
+  <script src="../../../../theme.js"></script>
+  <nav class="bottom-nav">
+    <a href="../../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+    <a href="../../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+    <a href="../../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+    <a href="../../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+  </nav>
+</body>
+</html>

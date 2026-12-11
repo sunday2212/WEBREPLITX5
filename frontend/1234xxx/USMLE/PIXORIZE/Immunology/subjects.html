@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMMUNOLOGY Subjects - NEXTPULSE | NEET PG Video Lectures</title>
+  <meta name="description" content="Access IMMUNOLOGY NEET PG video lectures across all medical subjects.">
+  <link rel="stylesheet" href="../../../../styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="../../../../access-control.js"></script>
+</head>
+<body>
+  <script>
+    if (!accessControl.initProtectedPage()) {
+      throw new Error('Access denied - redirecting to index.html');
+    }
+  </script>
+  <header>
+    <div class="header-content">
+      <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+      <h1>IMMUNOLOGY Subjects</h1>
+      <p class="header-subtitle">Expert Faculty Video Lectures</p>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search subjects..." id="searchInput">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="subject-card" onclick="window.location.href='B cells and T cells.html'">
+      <i class="fas fa-flask"></i>
+      <span>B cells and T cells</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Complement System.html'">
+      <i class="fas fa-tablets"></i>
+      <span>Complement System</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Cytokines.html'">
+      <i class="fas fa-virus"></i>
+      <span>Cytokines</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Hypersensitivity Reactions.html'">
+      <i class="fas fa-virus"></i>
+      <span>Hypersensitivity Reactions</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Immunodeficiencies.html'">
+      <i class="fas fa-stethoscope"></i>
+      <span>Immunodeficiencies</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Immunoglobulins.html'">
+      <i class="fas fa-x-ray"></i>
+      <span>Immunoglobulins</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Immunosuppressants.html'">
+      <i class="fas fa-thermometer"></i>
+      <span>Immunosuppressants</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Leukemias and Lymphomas.html'">
+      <i class="fas fa-diagnoses"></i>
+      <span>Leukemias and Lymphomas</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Other Cell types.html'">
+      <i class="fas fa-prescription-bottle"></i>
+      <span>Other Cell types</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Transfusion reactions.html'">
+      <i class="fas fa-file-medical"></i>
+      <span>Transfusion reactions</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Transplant rejections.html'">
+      <i class="fas fa-book-medical"></i>
+      <span>Transplant rejections</span>
+    </div>
+
+
+  </main>
+
+  <script>
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      const subjects = document.querySelectorAll('.subject-card');
+      subjects.forEach(subject => {
+        const text = subject.textContent.toLowerCase();
+        subject.style.display = text.includes(query) ? 'block' : 'none';
+      });
+    });
+  </script>
+  <script src="../../../../stream-player-utils.js"></script>
+  <script src="../../../../theme.js"></script>
+  <nav class="bottom-nav">
+    <a href="../../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+    <a href="../../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+    <a href="../../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+    <a href="../../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+  </nav>
+</body>
+</html>

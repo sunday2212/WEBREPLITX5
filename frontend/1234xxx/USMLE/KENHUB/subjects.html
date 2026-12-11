@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KENHUB Subjects - NEXTPULSE | NEET PG Video Lectures</title>
+  <meta name="description" content="Access KENHUB NEET PG video lectures across all medical subjects.">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="../../../access-control.js"></script>
+</head>
+<body>
+  <script>
+    if (!accessControl.initProtectedPage()) {
+      throw new Error('Access denied - redirecting to index.html');
+    }
+  </script>
+  <header>
+    <div class="header-content">
+      <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+      <h1>KENHUB Subjects</h1>
+      <p class="header-subtitle">Expert Faculty Video Lectures</p>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search subjects..." id="searchInput">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="subject-card" onclick="window.location.href='Abdomen and pelvis.html'">
+      <i class="fas fa-procedures"></i>
+      <span>Abdomen and pelvis</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Anatomy Basics.html'">
+      <i class="fas fa-child"></i>
+      <span>Anatomy Basics</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='CVS.html'">
+      <i class="fas fa-bone"></i>
+      <span>CVS</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Cross Sections.html'">
+      <i class="fas fa-medkit"></i>
+      <span>Cross Sections</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Falshcards.html'">
+      <i class="fas fa-radiation"></i>
+      <span>Falshcards</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='General Histology.html'">
+      <i class="fas fa-lungs-virus"></i>
+      <span>General Histology</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Head and Neck.html'">
+      <i class="fas fa-user-md"></i>
+      <span>Head and Neck</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Lower Extremity.html'">
+      <i class="fas fa-first-aid"></i>
+      <span>Lower Extremity</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Main bones of Upper Extremity.html'">
+      <i class="fas fa-radiation"></i>
+      <span>Main bones of Upper Extremity</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Neuro Vasculature.html'">
+      <i class="fas fa-x-ray"></i>
+      <span>Neuro Vasculature</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Systemic Histology.html'">
+      <i class="fas fa-user-md"></i>
+      <span>Systemic Histology</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Thorax.html'">
+      <i class="fas fa-head-side-mask"></i>
+      <span>Thorax</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Trunk Wall.html'">
+      <i class="fas fa-band-aid"></i>
+      <span>Trunk Wall</span>
+    </div>
+
+    <div class="subject-card" onclick="window.location.href='Upper Extremity.html'">
+      <i class="fas fa-flask"></i>
+      <span>Upper Extremity</span>
+    </div>
+
+
+  </main>
+
+  <script>
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      const subjects = document.querySelectorAll('.subject-card');
+      subjects.forEach(subject => {
+        const text = subject.textContent.toLowerCase();
+        subject.style.display = text.includes(query) ? 'block' : 'none';
+      });
+    });
+  </script>
+  <script src="../../../stream-player-utils.js"></script>
+  <script src="../../../theme.js"></script>
+  <nav class="bottom-nav">
+    <a href="../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+    <a href="../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+    <a href="../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+    <a href="../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+  </nav>
+</body>
+</html>
