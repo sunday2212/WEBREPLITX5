@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVNGMC Yavatmal Notes - NEXTPULSE</title>
+    <meta name="description" content="SVNGMC Yavatmal notes.">
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="../../../access-control.js"></script>
+    <script src="/ads-loader.js" defer></script>
+    <style>
+        .drive-wrap {
+            padding: 12px;
+            padding-bottom: 90px; /* space for bottom nav */
+        }
+        .drive-frame {
+            width: 100%;
+            height: calc(100vh - 260px);
+            min-height: 400px;
+            border: 0;
+            border-radius: 12px;
+            background: #fff;
+        }
+        .drive-open {
+            display: block;
+            text-align: center;
+            margin: 12px auto 0;
+            padding: 10px 16px;
+            max-width: 280px;
+            border-radius: 8px;
+            background: #1a73e8;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        if (!accessControl.initProtectedPage()) { throw new Error('Access denied - redirecting to index.html'); }
+    </script>
+    <header>
+        <div class="header-content">
+            <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <h1>SVNGMC Yavatmal</h1>
+            <p class="header-subtitle">Notes</p>
+        </div>
+    </header>
+    <main>
+        <div class="drive-wrap">
+            <iframe class="drive-frame"
+                src="https://drive.google.com/embeddedfolderview?id=1uhmk9GDbEE_GrjJhwjKZ76hwRukUSMuV#list"
+                loading="lazy"
+                allow="autoplay"></iframe>
+            <a class="drive-open" target="_blank" rel="noopener"
+               href="https://drive.google.com/drive/folders/1uhmk9GDbEE_GrjJhwjKZ76hwRukUSMuV">
+                <i class="fas fa-external-link-alt"></i> Open in Google Drive
+            </a>
+        </div>
+    </main>
+    <script src="../../../stream-player-utils.js"></script>
+    <script src="../../../theme.js"></script>
+    <nav class="bottom-nav">
+        <a href="../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+        <a href="../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+        <a href="../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+        <a href="../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+    </nav>
+</body>
+</html>
