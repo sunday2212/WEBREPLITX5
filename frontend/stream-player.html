@@ -902,6 +902,42 @@
         }
         .tg-panel-inner .tg-action-btn { max-width: 460px; margin: 0 auto; display: block; }
 
+        /* ── Change bot token (max 3 tokens per account) ── */
+        .tg-change-warning {
+            max-width: 460px;
+            margin: 0 auto 1rem;
+            padding: .75rem .9rem;
+            background: rgba(245,158,11,.12);
+            border: 1px solid rgba(245,158,11,.45);
+            border-left: 4px solid #f59e0b;
+            border-radius: 10px;
+            color: #fbbf24;
+            font-size: .88rem;
+            line-height: 1.5;
+            text-align: left;
+        }
+        html[data-theme="light"] .tg-change-warning {
+            background: #fffbeb;
+            color: #92400e;
+            border-color: #fcd34d;
+            border-left-color: #f59e0b;
+        }
+        .tg-change-actions {
+            margin-top: .7rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        .tg-change-info {
+            font-size: .82rem !important;
+            color: #94a3b8;
+            margin: .55rem 0 0 !important;
+        }
+        .tg-change-info.limit {
+            color: #f87171;
+        }
+
         /* ── How-to modal ── */
         #tg-howto-overlay {
             display: none; position: fixed; inset: 0;
@@ -1193,6 +1229,7 @@
                             <div class="tg-icon"><i class="fab fa-telegram-plane"></i></div>
                             <h3 id="tg-title">Get file in Telegram</h3>
                             <p id="tg-desc">Loading…</p>
+                            <div id="tg-change-warning" class="tg-change-warning" style="display:none;" data-testid="telegram-change-warning"></div>
                             <div id="tg-token-row" style="display:none;">
                                 <input id="tg-token-input" type="text" placeholder="Paste your Telegram bot token" autocomplete="off" spellcheck="false" data-testid="telegram-token-input">
                                 <button type="button" class="tg-howto-link" onclick="openHowToModal()" data-testid="how-to-get-token-btn">
@@ -1201,6 +1238,15 @@
                             </div>
                             <button class="tg-action-btn" id="tg-action-btn" onclick="tgPrimaryAction()" disabled data-testid="telegram-action-btn">Please wait…</button>
                             <div id="tg-msg" data-testid="telegram-msg"></div>
+                            <div class="tg-change-actions">
+                                <button type="button" id="tg-change-link" class="tg-howto-link" style="display:none;" onclick="tgStartChangeToken()" data-testid="telegram-change-token-btn">
+                                    <i class="fas fa-key"></i> Change bot token
+                                </button>
+                                <button type="button" id="tg-cancel-change" class="tg-howto-link" style="display:none;" onclick="tgCancelChangeToken()" data-testid="telegram-cancel-change-btn">
+                                    Cancel
+                                </button>
+                            </div>
+                            <p id="tg-change-info" class="tg-change-info" data-testid="telegram-change-info"></p>
                         </div>
                     </div>
 
@@ -2485,21 +2531,53 @@
             return data && data.session ? data.session.user : null;
         }
 
-        async function getSavedToken(userId) {
-            const { data, error } = await _tgSb.from('profiles').select('telegram_bot_token').eq('id', userId).maybeSingle();
-            if (error) return null;
-            return data && data.telegram_bot_token ? data.telegram_bot_token : null;
+        // Each account can save at most TG_MAX_TOKENS bot tokens in total
+        // (1st save + 2 changes). Must match the limit in the Supabase trigger.
+        const TG_MAX_TOKENS = 3;
+
+        // Returns { token, count }. count = how many tokens this account has
+        // saved so far (null if the Supabase column is not installed yet).
+        async function getTokenInfo(userId) {
+            const { data, error } = await _tgSb.from('profiles')
+                .select('telegram_bot_token, telegram_token_set_count').eq('id', userId).maybeSingle();
+            if (error) {
+                // column missing (SQL not applied yet) -> fall back to token only
+                const r = await _tgSb.from('profiles').select('telegram_bot_token').eq('id', userId).maybeSingle();
+                if (r.error) return { token: null, count: null };
+                return { token: r.data && r.data.telegram_bot_token ? r.data.telegram_bot_token : null, count: null };
+            }
+            const token = data && data.telegram_bot_token ? data.telegram_bot_token : null;
+            let count = data && typeof data.telegram_token_set_count === 'number' ? data.telegram_token_set_count : 0;
+            if (token && count < 1) count = 1;
+            return { token, count };
         }
 
-        let _state = 'idle';   // 'register' | 'deliver'
+        function timesText(n) { return n === 1 ? '1 more time' : n + ' more times'; }
+
+        let _state = 'idle';   // 'register' | 'deliver' | 'change'
         let _loaded = false;
         let _busy = false;     // blocks double-clicks / timer re-entry
+        let _tokenInfo = { token: null, count: null };
+
+        function changesLeft() {
+            if (_tokenInfo.count === null) return 0;
+            return Math.max(0, TG_MAX_TOKENS - _tokenInfo.count);
+        }
+
+        function hideChangeUi() {
+            el('tg-change-warning').style.display = 'none';
+            el('tg-change-link').style.display = 'none';
+            el('tg-cancel-change').style.display = 'none';
+            el('tg-change-info').textContent = '';
+            el('tg-change-info').className = 'tg-change-info';
+        }
 
         async function loadTelegramPanel(force) {
             if (_busy) return;              // never refresh the panel mid-countdown
             if (_loaded && !force) return;
             _loaded = true;
             setMsg('');
+            hideChangeUi();
             const btn = el('tg-action-btn');
             const row = el('tg-token-row');
             btn.disabled = true; btn.textContent = 'Please wait…';
@@ -2515,11 +2593,15 @@
             }
             btn.style.display = '';
 
-            const saved = await getSavedToken(user.id);
+            _tokenInfo = await getTokenInfo(user.id);
+            const saved = _tokenInfo.token;
             if (!saved) {
                 _state = 'register';
                 el('tg-title').textContent = 'Connect your Telegram bot';
                 el('tg-desc').innerHTML = 'Paste your Telegram <b>bot token</b> below (one-time setup). Not sure how? Tap “How to get bot token?”.';
+                if (_tokenInfo.count !== null) {
+                    el('tg-change-info').textContent = '⚠️ After saving, you can change your bot token only ' + (TG_MAX_TOKENS - 1) + ' times.';
+                }
                 row.style.display = '';
                 el('tg-token-input').value = '';
                 btn.textContent = 'Save bot token';
@@ -2531,13 +2613,84 @@
                 row.style.display = 'none';
                 btn.textContent = 'Send to my Telegram';
                 btn.disabled = false;
+                if (_tokenInfo.count !== null) {
+                    const left = changesLeft();
+                    if (left > 0) {
+                        el('tg-change-link').style.display = '';
+                        el('tg-change-info').textContent = 'You can change your bot token ' + timesText(left) + '.';
+                    } else {
+                        el('tg-change-info').textContent = '🔒 Bot token change limit reached — it can no longer be changed.';
+                        el('tg-change-info').className = 'tg-change-info limit';
+                    }
+                }
             }
         }
         window._loadTelegramPanel = loadTelegramPanel;
 
+        // ── Change bot token ──
+        window.tgStartChangeToken = function() {
+            if (_busy || _state !== 'deliver') return;
+            const left = changesLeft();
+            if (left <= 0) { setMsg('You cannot change your bot token any more.', 'err'); return; }
+            _state = 'change';
+            setMsg('');
+            const after = left - 1;
+            el('tg-title').textContent = 'Change your Telegram bot';
+            el('tg-desc').innerHTML = 'Paste your <b>new</b> bot token below. Your old bot token will be <b>replaced</b>.';
+            const w = el('tg-change-warning');
+            w.innerHTML = '⚠️ <b>Warning:</b> you can change your bot token only <b>' + timesText(left) + '</b>. ' + (after > 0 ? 'After this change, only <b>' + timesText(after) + '</b> will be left.' : '<b>This is your LAST change</b> — after this you will <b>NOT</b> be able to change your bot token again.');
+            w.style.display = '';
+            el('tg-token-row').style.display = '';
+            el('tg-token-input').value = '';
+            el('tg-change-link').style.display = 'none';
+            el('tg-cancel-change').style.display = '';
+            el('tg-change-info').textContent = '';
+            const btn = el('tg-action-btn');
+            btn.textContent = 'Replace bot token';
+            btn.disabled = false;
+        };
+
+        window.tgCancelChangeToken = function() {
+            if (_busy) return;
+            loadTelegramPanel(true);
+        };
+
         window.tgPrimaryAction = async function() {
             const btn = el('tg-action-btn');
             if (_busy) return;
+
+            if (_state === 'change') {
+                const token = el('tg-token-input').value.trim();
+                if (!/^\d{6,}:[A-Za-z0-9_-]{30,}$/.test(token)) { setMsg('That does not look like a valid bot token.', 'err'); return; }
+                if (token === _tokenInfo.token) { setMsg('This is already your current bot token.', 'err'); return; }
+                const left = changesLeft();
+                if (left <= 0) { setMsg('You cannot change your bot token any more.', 'err'); return; }
+                const after = left - 1;
+                const ok = window.confirm(
+                    '⚠️ WARNING\n\nYour old bot token will be replaced with this new bot token.\n\n' +
+                    (after > 0 ? 'After this change you can change your bot token only ' + timesText(after) + '.' : 'This is your LAST change. After this you will NOT be able to change your bot token again.') +
+                    '\n\nDo you want to continue?'
+                );
+                if (!ok) return;
+                _busy = true;
+                btn.disabled = true;
+                setMsg('Replacing…', '');
+                const user = await getUser();
+                if (!user) { setMsg('Please sign in first.', 'err'); btn.disabled = false; _busy = false; return; }
+                const { error } = await _tgSb.from('profiles').update({ telegram_bot_token: token }).eq('id', user.id);
+                if (error) {
+                    const limit = /TG_TOKEN_LIMIT_REACHED/.test(error.message || '');
+                    setMsg(limit ? 'You cannot change your bot token any more (limit reached).' : 'Could not replace your token. Please try again.', 'err');
+                    btn.disabled = false;
+                    _busy = false;
+                    if (limit) { _tokenInfo.count = TG_MAX_TOKENS; }
+                    return;
+                }
+                _busy = false;
+                await loadTelegramPanel(true);
+                setMsg('✅ Bot token replaced. ' + (after > 0 ? 'You can change it ' + timesText(after) + '.' : 'This was your last change — it can no longer be changed.'), 'ok');
+                return;
+            }
 
             if (_state === 'register') {
                 const token = el('tg-token-input').value.trim();
@@ -2547,10 +2700,16 @@
                 const user = await getUser();
                 if (!user) { setMsg('Please sign in first.', 'err'); btn.disabled = false; _busy = false; return; }
                 const { error } = await _tgSb.from('profiles').update({ telegram_bot_token: token }).eq('id', user.id);
-                if (error) { setMsg('Could not save your token. Please try again.', 'err'); btn.disabled = false; _busy = false; return; }
-                setMsg('✅ Bot token saved.', 'ok');
+                if (error) {
+                    const limit = /TG_TOKEN_LIMIT_REACHED/.test(error.message || '');
+                    setMsg(limit ? 'You cannot change your bot token any more (limit reached).' : 'Could not save your token. Please try again.', 'err');
+                    btn.disabled = false;
+                    _busy = false;
+                    return;
+                }
                 _busy = false;
                 await loadTelegramPanel(true);
+                setMsg('✅ Bot token saved.', 'ok');
                 return;
             }
 
