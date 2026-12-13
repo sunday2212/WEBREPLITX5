@@ -173,6 +173,38 @@
     .qd-modal .acts button { flex: 1; }
     .qd-modal .cancel { background: var(--qd-card2); color: var(--qd-text); border: 1px solid var(--qd-border); }
     .qd-msg { font-size: .85rem; margin-top: .6rem; min-height: 1rem; }
+
+    /* ── Responsive: tablets / desktops ── */
+    @media (min-width: 900px) {
+      .qd-wrap { max-width: 1040px; }
+      .qd-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
+      .qd-row > .qd-card { margin-bottom: 1rem; }
+      .qd-cell { aspect-ratio: 2 / 1; }
+      .qd-stats + .qd-stats { margin-top: 0; }
+      .qd-stats-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+    }
+    @media (min-width: 600px) and (max-width: 899px) {
+      .qd-wrap { max-width: 760px; }
+    }
+    /* small phones */
+    @media (max-width: 360px) {
+      .qd-wrap { padding: .75rem .6rem 6rem; }
+      .qd-card { padding: .9rem; border-radius: 14px; }
+      .qd-ring { width: 68px; height: 68px; }
+      .qd-ring svg { width: 68px; height: 68px; }
+      .qd-week { gap: .25rem; }
+      .qd-day .n { font-size: .65rem; }
+      .qd-day .dot { width: 15px; height: 15px; }
+      .qd-cal-grid { gap: .22rem; }
+      .qd-cell { font-size: .68rem; border-radius: 6px; }
+      .qd-legend i { width: 16px; height: 16px; }
+      .qd-stat { padding: .75rem .3rem; }
+      .qd-stat b { font-size: 1.05rem !important; }
+      .qd-stat span { font-size: .7rem; }
+      .qd-hist-head h2 { font-size: 1.05rem; }
+      .qd-edit-btn { padding: .3rem .5rem; }
+      header .header-content { padding-right: 7rem; }
+    }
     @media (max-width: 420px) {
       .qd-goal .big { font-size: 2.2rem; }
       .qd-tabs button { font-size: .78rem; }
@@ -225,6 +257,7 @@
       <div id="qdMain" style="display:none;">
         <div id="signedInAs" style="font-size:.8rem;color:var(--qd-muted);margin:0 0 .6rem;text-align:right;" data-testid="dashboard-signed-in-as"></div>
 
+        <div class="qd-row">
         <!-- Daily goal -->
         <div class="qd-card qd-goal" data-testid="daily-goal-card">
           <div>
@@ -251,6 +284,7 @@
             <div class="fire">🔥</div>
           </div>
           <div class="qd-week" id="weekRow"></div>
+        </div>
         </div>
 
         <!-- Calendar heatmap -->
@@ -280,6 +314,7 @@
           <button data-r="month" onclick="setRange('month')" data-testid="history-tab-month">This Month</button>
           <button data-r="3m" onclick="setRange('3m')" data-testid="history-tab-3m">Last 3 Months</button>
         </div>
+        <div class="qd-stats-wrap">
         <div class="qd-stats">
           <div class="qd-stat s1"><b id="hSolved" data-testid="history-solved">0</b><span>Qs Solved</span><br><i class="far fa-question-circle"></i></div>
           <div class="qd-stat s2"><b id="hTime">0.0 s</b><span>Time Per Qs</span><br><i class="far fa-clock"></i></div>
@@ -289,6 +324,7 @@
           <div class="qd-stat s4"><b id="hCorrect">0</b><span>Correct</span></div>
           <div class="qd-stat s5"><b id="hWrong">0</b><span>Incorrect</span></div>
           <div class="qd-stat s6"><b id="hMarks">0</b><span>Test Marks</span></div>
+        </div>
         </div>
 
       </div>
