@@ -13,8 +13,9 @@
   <script src="../../theme.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
-  <script src="neet-test.js"></script>
-  <script src="result-review.js"></script>
+  <!-- ?v= forces phones to download the NEW version after every update -->
+  <script src="neet-test.js?v=20261214"></script>
+  <script src="result-review.js?v=20261214"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="../../supabase-config.js"></script>
   <script src="../../error-handler/link-checker.js"></script>
@@ -250,7 +251,15 @@
     }
 
     function retryQuiz() {
-      window.location.href = `quiz.html?folder=${encodeURIComponent(folderName)}&path=${pathString}`;
+      // Re-open the SAME quiz file (old link had no folderPath, so quiz.html
+      // could not find the files and showed "No quiz files found").
+      const fp = quizData && quizData.filePath ? quizData.filePath : '';
+      const fPath = quizData && quizData.folderPath ? quizData.folderPath : '';
+      if (fp) {
+        window.location.href = `quiz.html?directFile=${encodeURIComponent(fp)}&folderPath=${encodeURIComponent(fPath)}&folder=${encodeURIComponent(folderName)}&path=${encodeURIComponent(pathString)}`;
+      } else {
+        window.location.href = `quiz.html?folder=${encodeURIComponent(folderName)}&folderPath=${encodeURIComponent(fPath)}&path=${pathString}`;
+      }
     }
 
     function loadResults() {
@@ -296,9 +305,11 @@
       const scrollTo = parseInt(urlParams.get('scrollTo'));
       const savedResults = localStorage.getItem('quizResultsData');
       if (savedResults) {
-        quizData = JSON.parse(savedResults);
-        renderNeetSummary();
-        renderReviewList();
+        try { quizData = JSON.parse(savedResults); } catch (e) { quizData = null; }
+      }
+      if (quizData) {
+        try { renderNeetSummary(); } catch (e) { console.warn('NEET summary skipped:', e); }
+        try { renderReviewList(); } catch (e) { console.warn('Answer analysis skipped:', e); }
         if (!isNaN(scrollTo) && scrollTo >= 0) {
           setTimeout(() => {
             const item = document.querySelector(`[data-testid="rr-item-${scrollTo}"]`);
@@ -323,7 +334,7 @@
 
     // Answer analysis: All / Correct / Incorrect / Skipped / Marked / Bookmarked
     function renderReviewList() {
-      if (!quizData || !quizData.questions) return;
+      if (!quizData || !quizData.questions || !window.ResultReview) return;
       const fp = quizData.filePath || '';
       const platform = fp.replace(/^\.\//, '').split('/')[0] || 'Unknown';
 
