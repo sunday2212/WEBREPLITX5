@@ -2012,6 +2012,9 @@
         });
       }
 
+      // Normal mode: "Mark for Review" toggle (test mode has it in the bottom bar)
+      NeetTest.renderMarkToggle(optionsContainer, currentQuestionIndex, quizMode !== 'test' && !isReviewMode);
+
       // Always hide explanation when loading a new question
       document.getElementById('explanation-container').style.display = 'none';
       
@@ -2478,8 +2481,10 @@ Please provide a clear, educational, and concise answer. Use simple language. If
         total: currentQuiz.length,
         mode: quizMode,
         neet: quizMode === 'test' ? NeetTest.summary(currentQuiz, userAnswers) : null,
-        neetVisited: quizMode === 'test' ? NeetTest.visited : null,
-        neetMarked: quizMode === 'test' ? NeetTest.marked : null,
+        neetVisited: NeetTest.visited,
+        neetMarked: NeetTest.marked,
+        filePath: currentFilePath,
+        folderPath: folderPath,
         platform: 'brain',
         subject: folderName,
         chapter: folderName,
