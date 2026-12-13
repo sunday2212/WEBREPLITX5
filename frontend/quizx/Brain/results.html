@@ -13,6 +13,7 @@
   <script src="../../theme.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
+  <script src="neet-test.js"></script>
   <script src="../../error-handler/link-checker.js"></script>
   <style>
     .results-container {
@@ -158,6 +159,14 @@
     .review-status.incorrect i {
       color: #e53e3e;
     }
+
+    .review-item.skipped {
+      border-left: 4px solid #a0aec0;
+    }
+
+    .review-status.skipped i {
+      color: #a0aec0;
+    }
   </style>
 
 
@@ -192,6 +201,7 @@
         <div class="results-message" id="resultsMessage">
           Great job completing the quiz!
         </div>
+        <div id="neetSummaryBox"></div>
         <div class="results-actions">
           <button class="action-btn primary" onclick="retryQuiz()">
             <i class="fas fa-redo"></i> Retry Quiz
@@ -270,6 +280,7 @@
       const savedResults = localStorage.getItem('quizResultsData');
       if (savedResults) {
         quizData = JSON.parse(savedResults);
+        renderNeetSummary();
         renderReviewList();
         if (!isNaN(scrollTo) && scrollTo >= 0) {
           setTimeout(() => {
@@ -284,6 +295,15 @@
       }
     }
 
+    // NEET test-mode result dashboard (+4 / −1 / 0)
+    function renderNeetSummary() {
+      if (!quizData || quizData.mode !== 'test' || !quizData.neet) return;
+      const s = quizData.neet;
+      document.getElementById('resultsScore').textContent = `${s.marks}/${s.maxMarks}`;
+      document.getElementById('resultsPercentage').textContent = `Marks · Accuracy ${s.accuracy}%`;
+      document.getElementById('neetSummaryBox').innerHTML = NeetTest.summaryHtml(s, 'NEET Score (Test Mode)', { light: true });
+    }
+
     function renderReviewList() {
       if (!quizData || !quizData.questions) return;
 
@@ -291,8 +311,9 @@
       const questionsHtml = quizData.questions.map((q, index) => {
         const userAnswer = quizData.userAnswers[index];
         const isCorrect = userAnswer === q.correct_answer;
-        const statusClass = isCorrect ? 'correct' : 'incorrect';
-        const statusIcon = isCorrect ? 'fa-check-circle' : 'fa-times-circle';
+        const notAnswered = userAnswer === null || userAnswer === undefined;
+        const statusClass = isCorrect ? 'correct' : (notAnswered ? 'skipped' : 'incorrect');
+        const statusIcon = isCorrect ? 'fa-check-circle' : (notAnswered ? 'fa-minus-circle' : 'fa-times-circle');
 
         return `
           <div class="review-item ${statusClass}" onclick="reviewQuestion(${index})">
