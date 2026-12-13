@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,59 +6,140 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UNIVERSITY NOTES Subjects - NEXTPULSE | NEET PG Video Lectures</title>
     <meta name="description" content="Access UNIVERSITY NOTES NEET PG video lectures across all medical subjects.">
+
     <link rel="stylesheet" href="../../../styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
     <script src="../../../access-control.js"></script>
     <script src="/ads-loader.js" defer></script>
+
+    <style>
+        .notes-share-notice {
+            margin: 20px 15px 30px;
+            padding: 16px;
+            text-align: center;
+            background: rgba(26, 115, 232, 0.08);
+            border: 1px solid rgba(26, 115, 232, 0.25);
+            border-radius: 12px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .notes-share-notice a {
+            color: #1a73e8;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .notes-share-notice a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
+
 <body>
+
     <script>
-        if (!accessControl.initProtectedPage()) { throw new Error('Access denied - redirecting to index.html'); }
+        if (!accessControl.initProtectedPage()) {
+            throw new Error('Access denied - redirecting to index.html');
+        }
     </script>
+
     <header>
         <div class="header-content">
-            <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
+
+            <button onclick="history.back()"
+                style="position: fixed; top: 20px; left: 20px; background: transparent; color: white; border: none; padding: 10px; cursor: pointer; z-index: 1001; font-size: 20px;">
                 <i class="fas fa-arrow-left"></i>
             </button>
+
             <h1>UNIVERSITY NOTES Subjects</h1>
             <p class="header-subtitle">Expert Faculty Video Lectures</p>
+
             <div class="search-bar">
                 <i class="fas fa-search"></i>
                 <input type="text" placeholder="Search subjects..." id="searchInput">
             </div>
+
         </div>
     </header>
+
     <main>
+        <div class="notes-share-notice">
+            <i class="fas fa-share-alt"></i>
+            <p>
+                If anyone wants to share their university notes
+                (PDFs or Google Drive links), please message us at:
+            </p>
+
+            <a href="https://t.me/Nextpulse_support_bot" target="_blank" rel="noopener">
+                <i class="fab fa-telegram"></i> @Nextpulse_support_bot
+            </a>
+        </div>
+
         <div class="subject-card" onclick="window.location.href='Latur.html'">
             <i class="fas fa-procedures"></i>
             <span>Latur</span>
         </div>
+
         <div class="subject-card" onclick="window.location.href='Yugant.html'">
             <i class="fas fa-file-medical"></i>
             <span>Yugant</span>
         </div>
+
         <div class="subject-card" onclick="window.location.href='SVNGMC.html'">
             <i class="fas fa-book-medical"></i>
             <span>SVNGMC Yavatmal</span>
         </div>
+
+        <div class="subject-card" onclick="window.location.href='Gujrat.html'">
+            <i class="fas fa-book-medical"></i>
+            <span>Gujrat University</span>
+        </div>
+
+        <!-- Share University Notes Notice -->
+        
+
     </main>
+
     <script>
         document.getElementById('searchInput').addEventListener('input', function(e) {
             const query = e.target.value.toLowerCase();
             const subjects = document.querySelectorAll('.subject-card');
+
             subjects.forEach(subject => {
                 const text = subject.textContent.toLowerCase();
                 subject.style.display = text.includes(query) ? 'block' : 'none';
             });
         });
     </script>
+
     <script src="../../../stream-player-utils.js"></script>
     <script src="../../../theme.js"></script>
+
     <nav class="bottom-nav">
-        <a href="../../../appx.html" class="active"><i class="fas fa-lightbulb"></i><span>Home</span></a>
-        <a href="../../../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
-        <a href="../../../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
-        <a href="../../../quizx/index.html"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+
+        <a href="../../../appx.html" class="active">
+            <i class="fas fa-lightbulb"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="../../../00x12345.html">
+            <i class="fas fa-play-circle"></i>
+            <span>Videos</span>
+        </a>
+
+        <a href="../../../searchx.html">
+            <i class="fas fa-search"></i>
+            <span>Search</span>
+        </a>
+
+        <a href="../../../quizx/index.html">
+            <i class="fas fa-question-circle"></i>
+            <span>Q Bank</span>
+        </a>
+
     </nav>
+
 </body>
 </html>
