@@ -18,6 +18,7 @@
   <script src="brain-r2.js"></script>
   <script src="neet-test.js"></script>
   <script src="qbank-tracker.js"></script>
+  <script src="result-review.js"></script>
   <style>
     /* ── Loading ─────────────────────────────────────────────────── */
     .loading-screen {
@@ -287,6 +288,17 @@
     html:not([data-theme="light"]) .error-screen p { color: #8892a4; }
     html:not([data-theme="light"]) .error-screen a { color: #63b3ed; }
 
+    /* results screen responsive */
+    #results-container { width: 100%; box-sizing: border-box; }
+    @media (max-width: 480px) {
+      #results-container > div:first-child { padding: 1.1rem !important; }
+      #resultsScore { font-size: 1.7rem !important; }
+    }
+    @media (min-width: 700px) {
+      .cq-res-actions { flex-direction: row !important; }
+      .cq-res-actions button { flex: 1; }
+    }
+
     /* results screen dark */
     html:not([data-theme="light"]) #results-container > div {
       background: #1a1d2e !important;
@@ -449,7 +461,7 @@
             </div>
           </div>
           <div id="neetSummaryBox"></div>
-          <div style="display:flex;gap:0.75rem;flex-direction:column;">
+          <div class="cq-res-actions" style="display:flex;gap:0.75rem;flex-direction:column;">
             <button onclick="restartQuiz()" style="padding:0.8rem;border-radius:10px;background:linear-gradient(135deg,#2c5282,#3182ce);color:white;border:none;font-weight:700;cursor:pointer;font-size:0.95rem;">
               <i class="fas fa-redo"></i> New Random Set
             </button>
@@ -458,6 +470,8 @@
             </button>
           </div>
         </div>
+        <!-- Answer analysis (All / Correct / Incorrect / Skipped / Marked / Bookmarked) -->
+        <div id="resultReviewBox"></div>
       </div>
     </div>
   </main>
@@ -821,6 +835,9 @@
       });
     }
 
+    // Normal mode: "Mark for Review" toggle (test mode has it in the bottom bar)
+    NeetTest.renderMarkToggle(opts, currentQuestionIndex, quizMode !== 'test');
+
     // Explanation (normal mode)
     if (quizMode === 'normal' && userAnswers[currentQuestionIndex] !== null) {
       showExplanation(q, userAnswers[currentQuestionIndex]);
@@ -1001,6 +1018,15 @@
     } else {
       neetBox.innerHTML = '';
     }
+    ResultReview.render(document.getElementById('resultReviewBox'), {
+      questions: currentQuiz,
+      userAnswers: userAnswers,
+      marked: NeetTest.marked,
+      mode: quizMode
+    }, {
+      bookmarkKey: (q, i) => _bookmarkKey(q, i),
+      bookmarkRef: (q, i) => _bookmarkRef(q, i)
+    });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -1033,25 +1059,29 @@
     if (existingIdx > -1) {
       bookmarks.splice(existingIdx, 1);
     } else {
-      // Build the standard qbkmarks format that bookmarks.html understands
-      const rawFp  = (q._filePath || '').replace(/^\.\//, '');
-      const parts  = rawFp ? rawFp.split('/') : [];
-      const platform   = parts[0] || 'Custom';
-      const topicName  = (parts[parts.length - 1] || '').replace(/\.json$/i, '') || 'Custom';
-      const folderPath = parts.slice(0, -1).join('/');
-      bookmarks.push({
-        id:            key,
-        filePath:      rawFp || '',
-        questionIndex: q._fileQuestionIdx ?? currentQuestionIndex,
-        qNo:           q.q_no || (currentQuestionIndex + 1),
-        platform:      platform,
-        folderPath:    folderPath,
-        topicName:     topicName,
-        bookmarkedAt:  new Date().toISOString()
-      });
+      bookmarks.push(_bookmarkRef(q, currentQuestionIndex));
     }
     saveBookmarks(bookmarks);
     updateBookmarkBtn();
+  }
+
+  // Build the standard qbkmarks format that bookmarks.html understands
+  function _bookmarkRef(q, idx) {
+    const rawFp  = (q._filePath || '').replace(/^\.\//, '');
+    const parts  = rawFp ? rawFp.split('/') : [];
+    const platform   = parts[0] || 'Custom';
+    const topicName  = (parts[parts.length - 1] || '').replace(/\.json$/i, '') || 'Custom';
+    const folderPath = parts.slice(0, -1).join('/');
+    return {
+      id:            _bookmarkKey(q, idx),
+      filePath:      rawFp || '',
+      questionIndex: q._fileQuestionIdx ?? idx,
+      qNo:           q.q_no || (idx + 1),
+      platform:      platform,
+      folderPath:    folderPath,
+      topicName:     topicName,
+      bookmarkedAt:  new Date().toISOString()
+    };
   }
 
   function getBookmarks() {
