@@ -16,9 +16,12 @@
   <script src="../../ai-key-manager.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
-  <script src="brain-r2.js"></script>
-  <script src="neet-test.js"></script>
-  <script src="qbank-tracker.js"></script>
+  <!-- ?v= forces phones to download the NEW version after every update
+       (without it the browser keeps an old cached copy for hours and the
+       quiz breaks with "NeetTest.renderMarkToggle is not a function"). -->
+  <script src="brain-r2.js?v=20261214"></script>
+  <script src="neet-test.js?v=20261214"></script>
+  <script src="qbank-tracker.js?v=20261214"></script>
   <script src="../../error-handler/link-checker.js"></script>
   <style>
     .file-selector {
@@ -1134,6 +1137,12 @@
     let currentFilePath = ''; // path to the active quiz JSON file
     let isReviewMode = false; // true when launched from results analysis
 
+    // Runs an OPTIONAL feature (mark for review, dashboard tracking, NEET chip…).
+    // If it fails (e.g. an old cached neet-test.js) the quiz itself keeps working.
+    function safeRun(fn, fallback) {
+      try { return fn(); } catch (e) { console.warn('[quiz] optional feature skipped:', e); return fallback; }
+    }
+
     // ── Supabase init ──────────────────────────────────────────────
     async function initSupabase() {
       try {
@@ -1397,7 +1406,7 @@
           const ok = a === q.correct_answer;
           rows.push({ mode: 'test', isCorrect: ok, marks: ok ? 4 : -1, timeSec: QBTrack.timeOf(index), filePath: currentFilePath, questionIndex: index });
         });
-        QBTrack.record(rows);
+        safeRun(() => QBTrack.record(rows));
       }
       showQuizResults(); // clearProgress() is called inside showQuizResults
     }
@@ -1977,9 +1986,10 @@
       document.getElementById('current-question').textContent = currentQuestionIndex + 1;
       document.getElementById('total-questions').textContent = currentQuiz.length;
       
-      if (!isReviewMode) QBTrack.enter(currentQuestionIndex);
-      if (quizMode === 'test') NeetTest.visit(currentQuestionIndex);
-      document.getElementById('question-text').innerHTML = `<strong>Q${question.q_no || (currentQuestionIndex + 1)}.</strong> ${question.question}` + (quizMode === 'test' ? NeetTest.markingChipHtml() : '');
+      if (!isReviewMode) safeRun(() => QBTrack.enter(currentQuestionIndex));
+      if (quizMode === 'test') safeRun(() => NeetTest.visit(currentQuestionIndex));
+      const markingChip = quizMode === 'test' ? safeRun(() => NeetTest.markingChipHtml(), '') : '';
+      document.getElementById('question-text').innerHTML = `<strong>Q${question.q_no || (currentQuestionIndex + 1)}.</strong> ${question.question}` + markingChip;
 
       const questionImageDiv = document.getElementById('question-image');
       const questionImg = document.getElementById('question-img');
@@ -2013,10 +2023,29 @@
       }
 
       // Normal mode: "Mark for Review" toggle (test mode has it in the bottom bar)
-      NeetTest.renderMarkToggle(optionsContainer, currentQuestionIndex, quizMode !== 'test' && !isReviewMode);
+      safeRun(() => {
+        if (typeof NeetTest.renderMarkToggle === 'function') {
+          NeetTest.renderMarkToggle(optionsContainer, currentQuestionIndex, quizMode !== 'test' && !isReviewMode);
+        }
+      });
 
       // Always hide explanation when loading a new question
       document.getElementById('explanation-container').style.display = 'none';
+
+      // Normal mode: a question that was already answered (opened again from the
+      // question list / resume / Previous) shows its result + explanation and can't be
+      // answered twice (prevents double scoring).
+      if (quizMode !== 'test' && !isReviewMode && userAnswers[currentQuestionIndex] != null) {
+        const prev = userAnswers[currentQuestionIndex];
+        optionsContainer.querySelectorAll('.option-btn').forEach(btn => {
+          btn.disabled = true;
+          btn.onclick = null;
+          const label = btn.querySelector('.option-label').textContent;
+          if (label === question.correct_answer) btn.classList.add('correct');
+          else if (label === prev) btn.classList.add('incorrect');
+        });
+        showExplanation();
+      }
       
       // Defensive: Ensure test mode classes are maintained during quiz
       if (quizMode === 'test') {
@@ -2125,7 +2154,7 @@
       
       // Dashboard tracking (normal mode: no marks)
       if (!isReviewMode) {
-        QBTrack.record([{ mode: 'normal', isCorrect: selectedOption === correctAnswer, timeSec: QBTrack.timeOf(currentQuestionIndex), filePath: currentFilePath, questionIndex: currentQuestionIndex }]);
+        safeRun(() => QBTrack.record([{ mode: 'normal', isCorrect: selectedOption === correctAnswer, timeSec: QBTrack.timeOf(currentQuestionIndex), filePath: currentFilePath, questionIndex: currentQuestionIndex }]));
       }
       
       // Save progress in normal mode too
@@ -2157,14 +2186,26 @@
       // Show Ask Doubt section and initialise it for this question
       initDoubtSection(question);
       
-      const existingButtons = explanationContainer.querySelectorAll('.next-btn, .finish-btn');
+      const existingButtons = explanationContainer.querySelectorAll('.next-btn, .finish-btn, .qz-nav-row');
       existingButtons.forEach(btn => btn.remove());
       
       const buttonContainer = document.createElement('div');
-      buttonContainer.style.cssText = 'text-align: center; margin-top: 2rem;';
-      
+      buttonContainer.className = 'qz-nav-row';
+      buttonContainer.style.cssText = 'display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap; margin-top: 2rem;';
+
+      if (currentQuestionIndex > 0) {
+        const prevBtn = document.createElement('button');
+        prevBtn.className = 'qz-prev-btn';
+        prevBtn.setAttribute('data-testid', 'normal-prev-btn');
+        prevBtn.style.cssText = 'background: #e2e8f0; color: #2d3748; border: none; padding: 1rem 1.5rem; border-radius: 8px; cursor: pointer; font-size: 1rem; font-weight: 600;';
+        prevBtn.innerHTML = '<i class="fas fa-arrow-left"></i> Previous';
+        prevBtn.onclick = prevQuestion;
+        buttonContainer.appendChild(prevBtn);
+      }
+
       const nextBtn = document.createElement('button');
       nextBtn.className = currentQuestionIndex === currentQuiz.length - 1 ? 'finish-btn' : 'next-btn';
+      nextBtn.setAttribute('data-testid', 'normal-next-btn');
       nextBtn.style.cssText = 'background: #16a34a; color: white; border: none; padding: 1rem 2rem; border-radius: 8px; cursor: pointer; font-size: 1rem; font-weight: 600; transition: all 0.3s ease;';
       nextBtn.innerHTML = currentQuestionIndex === currentQuiz.length - 1 ? 
         '<i class="fas fa-check"></i> Finish Quiz' : 
@@ -2413,7 +2454,7 @@ Please provide a clear, educational, and concise answer. Use simple language. If
       initDoubtSection(question);
 
       // Remove leftover next/finish/review nav buttons and their containers
-      explanationContainer.querySelectorAll('.next-btn, .finish-btn, .review-nav-btn').forEach(b => b.remove());
+      explanationContainer.querySelectorAll('.next-btn, .finish-btn, .review-nav-btn, .qz-nav-row').forEach(b => b.remove());
       // Remove any wrapper divs that only contained those buttons
       explanationContainer.querySelectorAll('div').forEach(d => {
         if (d.children.length === 0 && d.style.textAlign === 'center') d.remove();
@@ -2461,12 +2502,23 @@ Please provide a clear, educational, and concise answer. Use simple language. If
       setTimeout(() => explanationContainer.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
     }
 
+    function prevQuestion() {
+      if (isReviewMode) return; // Review mode uses its own navigation
+      if (currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        saveProgress();
+        loadQuestion();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
     function nextQuestion() {
       if (isReviewMode) return; // Review mode uses its own navigation
       if (currentQuestionIndex < currentQuiz.length - 1) {
         currentQuestionIndex++;
         saveProgress(); // Save position as user advances
         loadQuestion();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {
         showQuizResults();
       }
@@ -2480,7 +2532,7 @@ Please provide a clear, educational, and concise answer. Use simple language. If
         score: score,
         total: currentQuiz.length,
         mode: quizMode,
-        neet: quizMode === 'test' ? NeetTest.summary(currentQuiz, userAnswers) : null,
+        neet: quizMode === 'test' ? safeRun(() => NeetTest.summary(currentQuiz, userAnswers), null) : null,
         neetVisited: NeetTest.visited,
         neetMarked: NeetTest.marked,
         filePath: currentFilePath,
@@ -2490,8 +2542,26 @@ Please provide a clear, educational, and concise answer. Use simple language. If
         chapter: folderName,
         path: pathString
       };
-      localStorage.setItem('quizResultsData', JSON.stringify(resultsData));
-      
+
+      // Big tests (200 Qs with long explanations/images) can be larger than the
+      // phone's storage limit — never let that block the results page.
+      try {
+        localStorage.setItem('quizResultsData', JSON.stringify(resultsData));
+      } catch (e) {
+        try {
+          localStorage.removeItem('quizResultsData');
+          const slim = Object.assign({}, resultsData, {
+            questions: currentQuiz.map(q => ({
+              q_no: q.q_no, question: q.question, options: q.options,
+              correct_answer: q.correct_answer, explanation: '', image: q.image || null
+            }))
+          });
+          localStorage.setItem('quizResultsData', JSON.stringify(slim));
+        } catch (e2) {
+          console.warn('Could not save results for review:', e2);
+        }
+      }
+
       window.location.href = `results.html?folder=${encodeURIComponent(folderName)}&path=${pathString}&score=${score}&total=${currentQuiz.length}`;
     }
 
