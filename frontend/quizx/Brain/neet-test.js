@@ -28,6 +28,8 @@
     .neet-marking-chip{display:flex;width:fit-content;gap:.5rem;align-items:center;font-size:.78rem;font-weight:700;padding:.3rem .65rem;border-radius:999px;background:#ebf8ff;color:#2c5282;margin-top:.8rem}
     html:not([data-theme="light"]) .neet-marking-chip{background:#1a2844;color:#63b3ed}
     html:not([data-theme="light"]) .neet-nav .nn-prev,html:not([data-theme="light"]) .neet-nav .nn-clear{background:#252b3b;color:#e2e8f0}
+    .neet-mark-toggle{display:inline-flex;align-items:center;gap:.45rem;margin:.75rem 0 .25rem;padding:.5rem .9rem;border-radius:999px;border:1.5px solid #805ad5;background:transparent;color:#805ad5;font-weight:600;font-size:.85rem;cursor:pointer}
+    .neet-mark-toggle.on{background:#805ad5;color:#fff}
     .neet-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:10050;display:flex;align-items:center;justify-content:center;padding:1rem}
     .neet-modal{background:#fff;color:#2d3748;border-radius:16px;max-width:480px;width:100%;max-height:88vh;overflow:auto;padding:1.25rem;box-shadow:0 20px 50px rgba(0,0,0,.35)}
     .neet-modal h3{margin:0 0 .9rem;font-size:1.1rem;display:flex;align-items:center;gap:.5rem}
@@ -53,7 +55,9 @@
     .neet-summary .ns-marks{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;margin-bottom:.8rem;flex-wrap:wrap}
     .neet-summary .ns-marks b{font-size:2rem;color:#2c5282}
     .neet-summary .ns-marks small{color:#718096;font-size:.8rem}
-    .neet-summary .ns-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem}
+    .neet-summary .ns-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:.55rem}
+    @media (max-width:340px){.neet-summary .ns-grid{grid-template-columns:1fr 1fr}.neet-summary .ns-cell{padding:.5rem}}
+    @media (max-width:380px){.neet-nav button{font-size:.8rem;padding:.7rem .4rem}}
     .neet-summary .ns-cell{border-radius:10px;padding:.65rem .75rem;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;gap:.6rem}
     .neet-summary .ns-cell .dot{width:12px;height:12px;border-radius:4px;flex-shrink:0}
     .neet-summary .ns-cell b{font-size:1.15rem;display:block;line-height:1.1}
@@ -264,6 +268,27 @@
       nav.querySelector('.nn-submit').onclick = opts.onSubmit;
 
       container.appendChild(nav);
+    },
+
+    /* Normal mode: small "Mark for Review" toggle shown under the options.
+       Pass afterEl = the options container. Pass show=false to hide it. */
+    renderMarkToggle(afterEl, index, show) {
+      injectCss();
+      if (!afterEl) return;
+      let holder = document.getElementById('neetMarkHolder');
+      if (!holder) {
+        holder = document.createElement('div');
+        holder.id = 'neetMarkHolder';
+        afterEl.parentNode.insertBefore(holder, afterEl.nextSibling);
+      }
+      if (show === false) { holder.innerHTML = ''; return; }
+      const on = this.isMarked(index);
+      holder.innerHTML = `<button type="button" class="neet-mark-toggle${on ? ' on' : ''}" data-testid="normal-mark-review-btn">
+        <i class="${on ? 'fas' : 'far'} fa-flag"></i> ${on ? 'Marked for Review' : 'Mark for Review'}</button>`;
+      holder.firstElementChild.onclick = () => {
+        this.toggleMark(index);
+        this.renderMarkToggle(afterEl, index);
+      };
     },
 
     markingChipHtml() {
