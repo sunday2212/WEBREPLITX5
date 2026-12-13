@@ -15,10 +15,11 @@
   <script src="../../supabase-config.js"></script>
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
-  <script src="brain-r2.js"></script>
-  <script src="neet-test.js"></script>
-  <script src="qbank-tracker.js"></script>
-  <script src="result-review.js"></script>
+  <!-- ?v= forces phones to download the NEW version after every update -->
+  <script src="brain-r2.js?v=20261214"></script>
+  <script src="neet-test.js?v=20261214"></script>
+  <script src="qbank-tracker.js?v=20261214"></script>
+  <script src="result-review.js?v=20261214"></script>
   <style>
     /* ── Loading ─────────────────────────────────────────────────── */
     .loading-screen {
@@ -490,6 +491,12 @@
   let remainingTimeSeconds = 0;
   let totalTimeSeconds = 0;
 
+  // Runs an OPTIONAL feature (mark for review, tracking, NEET chip, analysis…).
+  // If it fails (e.g. an old cached .js file) the quiz itself keeps working.
+  function safeRun(fn, fallback) {
+    try { return fn(); } catch (e) { console.warn('[custom-quiz] optional feature skipped:', e); return fallback; }
+  }
+
   // ─── Init ─────────────────────────────────────────────────────────────────
   async function init() {
     try {
@@ -786,12 +793,12 @@
     window._neetSubmitted = false;
     NeetTest.reset(currentQuiz.length);
     QBTrack.reset();
-    document.getElementById('navButtons').style.display = quizMode === 'test' ? 'none' : '';
+    document.getElementById('navButtons').style.display = quizMode === 'test' ? 'none' : 'flex';
     document.getElementById('neetNav').innerHTML = '';
+    document.getElementById('testSubmitBar').style.display = 'none';
+    document.getElementById('explanation-container').style.display = 'none';
     if (quizMode === 'test') {
       startTimer();
-      document.getElementById('testSubmitBar').style.display = 'none'; // NEET nav has its own Submit
-      document.getElementById('explanation-container').style.display = 'none';
     }
     loadQuestion();
   }
@@ -799,11 +806,13 @@
   // ─── Question rendering ───────────────────────────────────────────────────
   function loadQuestion() {
     const q = currentQuiz[currentQuestionIndex];
+    if (!q) return;
     document.getElementById('current-question').textContent = currentQuestionIndex + 1;
     document.getElementById('total-questions').textContent = currentQuiz.length;
-    QBTrack.enter(currentQuestionIndex);
-    if (quizMode === 'test') NeetTest.visit(currentQuestionIndex);
-    document.getElementById('question-text').innerHTML = `<strong>Q${currentQuestionIndex + 1}.</strong> ${q.question}` + (quizMode === 'test' ? NeetTest.markingChipHtml() : '');
+    safeRun(() => QBTrack.enter(currentQuestionIndex));
+    if (quizMode === 'test') safeRun(() => NeetTest.visit(currentQuestionIndex));
+    const chip = quizMode === 'test' ? safeRun(() => NeetTest.markingChipHtml(), '') : '';
+    document.getElementById('question-text').innerHTML = `<strong>Q${currentQuestionIndex + 1}.</strong> ${q.question}` + chip;
 
     // Image
     const imgDiv = document.getElementById('question-image');
@@ -836,7 +845,11 @@
     }
 
     // Normal mode: "Mark for Review" toggle (test mode has it in the bottom bar)
-    NeetTest.renderMarkToggle(opts, currentQuestionIndex, quizMode !== 'test');
+    safeRun(() => {
+      if (typeof NeetTest.renderMarkToggle === 'function') {
+        NeetTest.renderMarkToggle(opts, currentQuestionIndex, quizMode !== 'test');
+      }
+    });
 
     // Explanation (normal mode)
     if (quizMode === 'normal' && userAnswers[currentQuestionIndex] !== null) {
@@ -857,16 +870,23 @@
     if (quizMode === 'test') {
       const go = (i) => { currentQuestionIndex = i; loadQuestion(); scrollToTop(); };
       const last = currentQuestionIndex === currentQuiz.length - 1;
-      NeetTest.renderNav(document.getElementById('neetNav'), {
-        index: currentQuestionIndex,
-        total: currentQuiz.length,
-        onPrev: () => { if (currentQuestionIndex > 0) go(currentQuestionIndex - 1); },
-        onClear: () => { userAnswers[currentQuestionIndex] = null; loadQuestion(); },
-        onMarkNext: () => { const on = NeetTest.toggleMark(currentQuestionIndex); if (on && !last) go(currentQuestionIndex + 1); else loadQuestion(); },
-        onSaveNext: () => { if (!last) go(currentQuestionIndex + 1); else finishTestMode(); },
-        onPalette: () => NeetTest.openPalette(currentQuiz.length, currentQuestionIndex, userAnswers, go),
-        onSubmit: () => finishTestMode()
-      });
+      const navOk = safeRun(() => {
+        NeetTest.renderNav(document.getElementById('neetNav'), {
+          index: currentQuestionIndex,
+          total: currentQuiz.length,
+          onPrev: () => { if (currentQuestionIndex > 0) go(currentQuestionIndex - 1); },
+          onClear: () => { userAnswers[currentQuestionIndex] = null; loadQuestion(); },
+          onMarkNext: () => { const on = NeetTest.toggleMark(currentQuestionIndex); if (on && !last) go(currentQuestionIndex + 1); else loadQuestion(); },
+          onSaveNext: () => { if (!last) go(currentQuestionIndex + 1); else finishTestMode(); },
+          onPalette: () => NeetTest.openPalette(currentQuiz.length, currentQuestionIndex, userAnswers, go),
+          onSubmit: () => finishTestMode()
+        });
+        return true;
+      }, false);
+
+      // Fallback: if the NEET bar could not be drawn, show plain Prev/Next + Submit
+      document.getElementById('navButtons').style.display = navOk ? 'none' : 'flex';
+      document.getElementById('testSubmitBar').style.display = navOk ? 'none' : 'block';
     }
   }
 
@@ -877,7 +897,7 @@
 
     if (quizMode === 'normal') {
       if (key === q.correct_answer) score++;
-      QBTrack.record([{ mode: 'normal', isCorrect: key === q.correct_answer, timeSec: QBTrack.timeOf(currentQuestionIndex), filePath: q._filePath || '', questionIndex: q._fileQuestionIdx ?? currentQuestionIndex, platform: q._filePath ? undefined : 'Custom Module' }]);
+      safeRun(() => QBTrack.record([{ mode: 'normal', isCorrect: key === q.correct_answer, timeSec: QBTrack.timeOf(currentQuestionIndex), filePath: q._filePath || '', questionIndex: q._fileQuestionIdx ?? currentQuestionIndex, platform: q._filePath ? undefined : 'Custom Module' }]));
       // Update option styles
       document.querySelectorAll('.option-btn').forEach(btn => {
         const k = btn.querySelector('.option-label').textContent;
@@ -990,7 +1010,7 @@
       const ok = a === q.correct_answer;
       rows.push({ mode: 'test', isCorrect: ok, marks: ok ? 4 : -1, timeSec: QBTrack.timeOf(i), filePath: q._filePath || '', questionIndex: q._fileQuestionIdx ?? i, platform: q._filePath ? undefined : 'Custom Module' });
     });
-    QBTrack.record(rows);
+    safeRun(() => QBTrack.record(rows));
     // Show all correct/wrong
     showResults();
   }
@@ -1010,22 +1030,26 @@
     document.getElementById('resCorrect').textContent = score;
     document.getElementById('resWrong').textContent = answered - score;
     const neetBox = document.getElementById('neetSummaryBox');
+    neetBox.innerHTML = '';
     if (quizMode === 'test') {
-      const s = NeetTest.summary(currentQuiz, userAnswers);
-      document.getElementById('resultsScore').textContent = `${s.marks}/${s.maxMarks}`;
-      document.getElementById('resultsDetail').textContent = `NEET marks · ${score} of ${currentQuiz.length} correct · ${answered} answered · Accuracy ${s.accuracy}%`;
-      neetBox.innerHTML = NeetTest.summaryHtml(s, 'NEET Score (Test Mode)');
-    } else {
-      neetBox.innerHTML = '';
+      safeRun(() => {
+        const s = NeetTest.summary(currentQuiz, userAnswers);
+        document.getElementById('resultsScore').textContent = `${s.marks}/${s.maxMarks}`;
+        document.getElementById('resultsDetail').textContent = `NEET marks · ${score} of ${currentQuiz.length} correct · ${answered} answered · Accuracy ${s.accuracy}%`;
+        neetBox.innerHTML = NeetTest.summaryHtml(s, 'NEET Score (Test Mode)');
+      });
     }
-    ResultReview.render(document.getElementById('resultReviewBox'), {
-      questions: currentQuiz,
-      userAnswers: userAnswers,
-      marked: NeetTest.marked,
-      mode: quizMode
-    }, {
-      bookmarkKey: (q, i) => _bookmarkKey(q, i),
-      bookmarkRef: (q, i) => _bookmarkRef(q, i)
+    safeRun(() => {
+      if (!window.ResultReview) return;
+      ResultReview.render(document.getElementById('resultReviewBox'), {
+        questions: currentQuiz,
+        userAnswers: userAnswers,
+        marked: NeetTest.marked,
+        mode: quizMode
+      }, {
+        bookmarkKey: (q, i) => _bookmarkKey(q, i),
+        bookmarkRef: (q, i) => _bookmarkRef(q, i)
+      });
     });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
