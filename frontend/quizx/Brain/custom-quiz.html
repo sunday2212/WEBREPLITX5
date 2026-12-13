@@ -16,6 +16,8 @@
   <script src="../../access-control.js"></script>
   <script src="../../block.js"></script>
   <script src="brain-r2.js"></script>
+  <script src="neet-test.js"></script>
+  <script src="qbank-tracker.js"></script>
   <style>
     /* ── Loading ─────────────────────────────────────────────────── */
     .loading-screen {
@@ -362,7 +364,7 @@
               <div class="mode-icon"><i class="fas fa-clock"></i></div>
               <div class="mode-content">
                 <div class="mode-title">Test Mode</div>
-                <div class="mode-desc">Timed quiz (1 min/question). Results at the end</div>
+                <div class="mode-desc">NEET pattern: +4 correct, −1 wrong, 0 skipped · Timed (1 min/question) · Mark for review</div>
               </div>
               <div class="mode-check" id="checkTest"><i class="fas fa-check"></i></div>
             </div>
@@ -410,7 +412,7 @@
         </div>
 
         <!-- Navigation -->
-        <div class="nav-buttons">
+        <div class="nav-buttons" id="navButtons">
           <button onclick="prevQuestion()" id="prev-btn" class="nav-btn prev-btn" disabled>
             <i class="fas fa-chevron-left"></i> Prev
           </button>
@@ -419,6 +421,8 @@
           </button>
         </div>
 
+        <!-- NEET test-mode navigation (filled by neet-test.js) -->
+        <div id="neetNav"></div>
         <!-- Test mode submit -->
         <div id="testSubmitBar" style="display:none;text-align:center;margin-top:1rem;">
           <button onclick="finishTestMode()" style="padding:0.75rem 2rem;background:#e53e3e;color:white;border:none;border-radius:10px;font-weight:700;font-size:0.95rem;cursor:pointer;">
@@ -444,6 +448,7 @@
               <p style="font-size:0.8rem;color:#718096;">Wrong</p>
             </div>
           </div>
+          <div id="neetSummaryBox"></div>
           <div style="display:flex;gap:0.75rem;flex-direction:column;">
             <button onclick="restartQuiz()" style="padding:0.8rem;border-radius:10px;background:linear-gradient(135deg,#2c5282,#3182ce);color:white;border:none;font-weight:700;cursor:pointer;font-size:0.95rem;">
               <i class="fas fa-redo"></i> New Random Set
@@ -764,9 +769,14 @@
     currentQuestionIndex = 0;
     score = 0;
     userAnswers = new Array(currentQuiz.length).fill(null);
+    window._neetSubmitted = false;
+    NeetTest.reset(currentQuiz.length);
+    QBTrack.reset();
+    document.getElementById('navButtons').style.display = quizMode === 'test' ? 'none' : '';
+    document.getElementById('neetNav').innerHTML = '';
     if (quizMode === 'test') {
       startTimer();
-      document.getElementById('testSubmitBar').style.display = 'block';
+      document.getElementById('testSubmitBar').style.display = 'none'; // NEET nav has its own Submit
       document.getElementById('explanation-container').style.display = 'none';
     }
     loadQuestion();
@@ -777,7 +787,9 @@
     const q = currentQuiz[currentQuestionIndex];
     document.getElementById('current-question').textContent = currentQuestionIndex + 1;
     document.getElementById('total-questions').textContent = currentQuiz.length;
-    document.getElementById('question-text').innerHTML = `<strong>Q${currentQuestionIndex + 1}.</strong> ${q.question}`;
+    QBTrack.enter(currentQuestionIndex);
+    if (quizMode === 'test') NeetTest.visit(currentQuestionIndex);
+    document.getElementById('question-text').innerHTML = `<strong>Q${currentQuestionIndex + 1}.</strong> ${q.question}` + (quizMode === 'test' ? NeetTest.markingChipHtml() : '');
 
     // Image
     const imgDiv = document.getElementById('question-image');
@@ -823,6 +835,22 @@
     document.getElementById('next-btn').innerHTML = currentQuestionIndex === currentQuiz.length - 1
       ? 'Finish <i class="fas fa-flag-checkered"></i>'
       : 'Next <i class="fas fa-chevron-right"></i>';
+
+    // NEET test-mode navigation
+    if (quizMode === 'test') {
+      const go = (i) => { currentQuestionIndex = i; loadQuestion(); scrollToTop(); };
+      const last = currentQuestionIndex === currentQuiz.length - 1;
+      NeetTest.renderNav(document.getElementById('neetNav'), {
+        index: currentQuestionIndex,
+        total: currentQuiz.length,
+        onPrev: () => { if (currentQuestionIndex > 0) go(currentQuestionIndex - 1); },
+        onClear: () => { userAnswers[currentQuestionIndex] = null; loadQuestion(); },
+        onMarkNext: () => { const on = NeetTest.toggleMark(currentQuestionIndex); if (on && !last) go(currentQuestionIndex + 1); else loadQuestion(); },
+        onSaveNext: () => { if (!last) go(currentQuestionIndex + 1); else finishTestMode(); },
+        onPalette: () => NeetTest.openPalette(currentQuiz.length, currentQuestionIndex, userAnswers, go),
+        onSubmit: () => finishTestMode()
+      });
+    }
   }
 
   function selectAnswer(key) {
@@ -832,6 +860,7 @@
 
     if (quizMode === 'normal') {
       if (key === q.correct_answer) score++;
+      QBTrack.record([{ mode: 'normal', isCorrect: key === q.correct_answer, timeSec: QBTrack.timeOf(currentQuestionIndex), filePath: q._filePath || '', questionIndex: q._fileQuestionIdx ?? currentQuestionIndex, platform: q._filePath ? undefined : 'Custom Module' }]);
       // Update option styles
       document.querySelectorAll('.option-btn').forEach(btn => {
         const k = btn.querySelector('.option-label').textContent;
@@ -904,7 +933,7 @@
       if (remainingTimeSeconds <= 0) {
         stopTimer();
         alert("Time's up! Submitting your answers.");
-        finishTestMode();
+        finishTestMode(true);
       }
     }, 1000);
   }
@@ -925,11 +954,26 @@
     timer.classList.toggle('warning', pct > 0.1 && pct <= 0.25);
   }
 
-  function finishTestMode() {
+  async function finishTestMode(timeUp) {
+    if (timeUp !== true) {
+      const ok = await NeetTest.confirmSubmit(currentQuiz, userAnswers);
+      if (!ok) return;
+    }
+    if (window._neetSubmitted) return; // never submit twice (timer + button)
+    window._neetSubmitted = true;
     stopTimer();
     document.getElementById('testSubmitBar').style.display = 'none';
     // Score all answers
     score = userAnswers.filter((a, i) => a !== null && a === currentQuiz[i].correct_answer).length;
+    // Dashboard tracking: every attempted question (+4 / −1)
+    const rows = [];
+    currentQuiz.forEach((q, i) => {
+      const a = userAnswers[i];
+      if (a === null || a === undefined) return;
+      const ok = a === q.correct_answer;
+      rows.push({ mode: 'test', isCorrect: ok, marks: ok ? 4 : -1, timeSec: QBTrack.timeOf(i), filePath: q._filePath || '', questionIndex: q._fileQuestionIdx ?? i, platform: q._filePath ? undefined : 'Custom Module' });
+    });
+    QBTrack.record(rows);
     // Show all correct/wrong
     showResults();
   }
@@ -948,6 +992,15 @@
     document.getElementById('resultsDetail').textContent = `${score} of ${currentQuiz.length} correct · ${answered} answered`;
     document.getElementById('resCorrect').textContent = score;
     document.getElementById('resWrong').textContent = answered - score;
+    const neetBox = document.getElementById('neetSummaryBox');
+    if (quizMode === 'test') {
+      const s = NeetTest.summary(currentQuiz, userAnswers);
+      document.getElementById('resultsScore').textContent = `${s.marks}/${s.maxMarks}`;
+      document.getElementById('resultsDetail').textContent = `NEET marks · ${score} of ${currentQuiz.length} correct · ${answered} answered · Accuracy ${s.accuracy}%`;
+      neetBox.innerHTML = NeetTest.summaryHtml(s, 'NEET Score (Test Mode)');
+    } else {
+      neetBox.innerHTML = '';
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
