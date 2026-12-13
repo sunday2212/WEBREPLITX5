@@ -1852,7 +1852,6 @@
             </div>
         </article>
 
-        <!-- add this block inside .news-blog-inner, right after .news-grid and before the closing </div> of .news-blog-inner -->
         <div class="code-generator" style="margin-top: 32px; padding-top: 24px; border-top: 1.5px solid var(--line); display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: center;">
 
             <button id="generateCodeBtn" style="background: var(--maroon); color: white; border: none; padding: 12px 32px; border-radius: 50px; font-family: 'Inter', sans-serif; font-weight: 700; cursor: pointer; transition: all var(--transition); font-size: 0.95rem; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 12px rgba(122, 35, 51, 0.25); min-width: 160px; justify-content: center;">
@@ -1866,20 +1865,53 @@
             <p id="codeHelper" style="font-size: 0.7rem; color: var(--ink-muted); font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.04em; width: 100%; text-align: center; margin: 2px 0 0;">
                 Click the button to start the 30‑second countdown
             </p>
+
+            <!-- ⬇️ NEW: code entry + verification area ⬇️ -->
+            <div style="width: 100%; margin-top: 8px; padding-top: 22px; border-top: 1px dashed var(--line-strong); display: flex; flex-direction: column; align-items: center; gap: 12px;">
+                <label for="codeInput" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700;">
+                    Enter the code above to unlock the link
+                </label>
+
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; width: 100%; max-width: 440px;">
+                    <input id="codeInput" type="text" placeholder="NEXT000" maxlength="12" autocomplete="off" spellcheck="false"
+                        style="flex: 1 1 190px; min-width: 0; padding: 12px 16px; border-radius: 10px; border: 1.5px solid var(--line-strong); font-family: 'IBM Plex Mono', monospace; font-size: 1rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; text-align: center; background: #fff; color: var(--ink); outline: none; transition: border-color var(--transition), box-shadow var(--transition);">
+                    <button id="applyCodeBtn" type="button"
+                        style="background: var(--teal); color: white; border: none; padding: 12px 26px; border-radius: 10px; font-family: 'Inter', sans-serif; font-weight: 700; cursor: pointer; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(28, 110, 99, 0.25); transition: all var(--transition); white-space: nowrap;">
+                        <i class="fas fa-unlock" aria-hidden="true"></i> Apply
+                    </button>
+                </div>
+
+                <p id="applyStatus" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; letter-spacing: 0.04em; color: var(--ink-muted); margin: 0; min-height: 1.2em; text-align: center;"></p>
+
+                <div id="unlockedLinkBox" style="display: none; width: 100%; max-width: 440px; background: var(--teal-light); border: 1px solid rgba(28, 110, 99, 0.25); border-radius: 12px; padding: 18px 20px; text-align: center;">
+                    <p style="margin: 0 0 12px; font-size: 0.75rem; color: var(--teal-deep); font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700;">
+                        ✅ Access Granted
+                    </p>
+                    <a id="unlockedLink" href="https://graph.org/NEXTPULSE-08-02" target="_blank" rel="noopener"
+                        style="display: inline-flex; align-items: center; gap: 8px; background: var(--teal-deep); color: #fff; padding: 12px 26px; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; box-shadow: 0 4px 14px rgba(14, 74, 67, 0.3); transition: all var(--transition);">
+                        <i class="fas fa-external-link-alt" aria-hidden="true"></i> Open NEXTPULSE Link
+                    </a>
+                </div>
+            </div>
         </div>
 
         <script>
             (function() {
-                const btn = document.getElementById('generateCodeBtn');
-                const btnText = document.getElementById('btnText');
-                const display = document.getElementById('generatedCode');
-                const helper = document.getElementById('codeHelper');
+                const btn        = document.getElementById('generateCodeBtn');
+                const btnText    = document.getElementById('btnText');
+                const display    = document.getElementById('generatedCode');
+                const helper     = document.getElementById('codeHelper');
+                const codeInput  = document.getElementById('codeInput');
+                const applyBtn   = document.getElementById('applyCodeBtn');
+                const applyStatus= document.getElementById('applyStatus');
+                const unlockedBox= document.getElementById('unlockedLinkBox');
 
                 if (!btn || !btnText || !display || !helper) return;
 
                 let countdownInterval = null;
                 let isRunning = false;
                 let remaining = 30;
+                let currentCode = null; // holds the last generated code
 
                 function generateCode() {
                     const digits = String(Math.floor(Math.random() * 1000)).padStart(3, '0');
@@ -1887,9 +1919,9 @@
                 }
 
                 function updateDisplay(code) {
+                    currentCode = code;
                     display.textContent = code;
                     display.style.opacity = '1';
-                    display.style.transition = 'opacity 0.4s ease';
                 }
 
                 function resetDisplay() {
@@ -1899,7 +1931,6 @@
 
                 function startCountdown() {
                     if (isRunning) return;
-
                     isRunning = true;
                     remaining = 30;
                     resetDisplay();
@@ -1907,8 +1938,6 @@
                     btn.style.cursor = 'not-allowed';
                     btn.style.opacity = '0.7';
                     helper.textContent = '⏱️ Please wait... code will appear in 30 seconds';
-
-                    // Update button text with timer
                     btnText.textContent = remaining + 's';
 
                     countdownInterval = setInterval(function() {
@@ -1924,31 +1953,70 @@
                             btn.style.opacity = '1';
                             btnText.textContent = 'Code';
 
-                            // Generate and show the code
                             const code = generateCode();
                             updateDisplay(code);
-                            helper.textContent = '✅ Code generated — click again for a new one';
+                            helper.textContent = '✅ Code generated — copy it below and apply';
 
-                            // Copy to clipboard
                             if (navigator.clipboard && navigator.clipboard.writeText) {
                                 navigator.clipboard.writeText(code).catch(() => {});
                             }
 
-                            // Brief flash animation on the button
                             btn.style.background = 'var(--teal)';
-                            setTimeout(() => {
-                                btn.style.background = 'var(--maroon)';
-                            }, 400);
+                            setTimeout(() => { btn.style.background = 'var(--maroon)'; }, 400);
                         }
                     }, 1000);
                 }
 
                 btn.addEventListener('click', function() {
-                    if (isRunning) return; // ignore clicks while timer runs
+                    if (isRunning) return;
                     startCountdown();
                 });
 
-                // Pre‑fill display with a placeholder
+                /* ─── Auto-uppercase the input as the user types ─── */
+                codeInput.addEventListener('input', function() {
+                    const pos = this.selectionStart;
+                    this.value = this.value.toUpperCase();
+                    this.setSelectionRange(pos, pos);
+                });
+
+                /* ─── Apply code & unlock link ─── */
+                function applyCode() {
+                    const entered = (codeInput.value || '').trim().toUpperCase();
+
+                    if (!currentCode) {
+                        applyStatus.textContent = '⏳ Please generate a code first using the button above.';
+                        applyStatus.style.color = 'var(--maroon)';
+                        return;
+                    }
+                    if (!entered) {
+                        applyStatus.textContent = '⚠️ Please enter the code.';
+                        applyStatus.style.color = 'var(--maroon)';
+                        return;
+                    }
+                    if (entered === currentCode) {
+                        applyStatus.textContent = '✅ Code correct — link unlocked below!';
+                        applyStatus.style.color = 'var(--teal-deep)';
+                        unlockedBox.style.display = 'block';
+                        applyBtn.disabled = true;
+                        applyBtn.style.opacity = '0.7';
+                        applyBtn.style.cursor = 'default';
+                        applyBtn.innerHTML = '<i class="fas fa-check" aria-hidden="true"></i> Applied';
+                    } else {
+                        applyStatus.textContent = '❌ Incorrect code. Please try again.';
+                        applyStatus.style.color = 'var(--maroon)';
+                        unlockedBox.style.display = 'none';
+                    }
+                }
+
+                applyBtn.addEventListener('click', applyCode);
+                codeInput.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        applyCode();
+                    }
+                });
+
+                /* initial state */
                 resetDisplay();
                 helper.textContent = 'Click the button to start the 30‑second countdown';
             })();
