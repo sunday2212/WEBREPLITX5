@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Daily Goal - Q Bank Dashboard</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./qbank-main.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <script src="../theme.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../access-control.js"></script>
+  <script src="../block.js"></script>
+  <style>
+    :root {
+      --qd-card: #ffffff;
+      --qd-card2: #f7fafc;
+      --qd-border: #e2e8f0;
+      --qd-text: #2d3748;
+      --qd-muted: #718096;
+      --qd-cell: #edf2f7;
+      --qd-cell-border: #e2e8f0;
+      --qd-accent: #3182ce;
+      --qd-goal-bg: linear-gradient(135deg,#ebf4ff,#f7fafc);
+      --qd-streak-bg: linear-gradient(135deg,#fffaf0,#fff5eb);
+      --qd-h1: #c6f6d5;
+      --qd-h2: #9ae6b4;
+      --qd-h3: #68d391;
+      --qd-h4: #38a169;
+      --qd-h5: #276749;
+    }
+    html:not([data-theme="light"]) {
+      --qd-card: #1a1d2e;
+      --qd-card2: #1e2235;
+      --qd-border: #2a3045;
+      --qd-text: #e2e8f0;
+      --qd-muted: #8892a4;
+      --qd-cell: #151827;
+      --qd-cell-border: #2a3045;
+      --qd-accent: #63b3ed;
+      --qd-goal-bg: linear-gradient(135deg,#1e2a44,#1a1d2e);
+      --qd-streak-bg: linear-gradient(135deg,#2a2220,#1f1d24);
+      --qd-h1: #2f5f45;
+      --qd-h2: #3a8d5e;
+      --qd-h3: #4ade80;
+      --qd-h4: #86efac;
+      --qd-h5: #bbf7d0;
+    }
+    .qd-wrap { max-width: 720px; margin: 0 auto; padding: 1rem 1rem 6rem; color: var(--qd-text); }
+    .qd-card {
+      background: var(--qd-card);
+      border: 1px solid var(--qd-border);
+      border-radius: 18px;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    }
+    .qd-edit-btn {
+      position: absolute; right: .75rem; top: 50%; transform: translateY(-50%);
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+      color: #fff; font-weight: 600; font-size: .8rem; cursor: pointer; z-index: 101;
+      padding: .4rem .65rem; border-radius: 999px; white-space: nowrap;
+    }
+    header .header-content { padding-right: 8.5rem; }
+    header #pageTitle { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @media (max-width: 520px) {
+      header #pageTitle { font-size: 1.15rem; }
+      .qd-edit-btn { font-size: .72rem; }
+    }
+
+    /* Goal card */
+    .qd-goal { background: var(--qd-goal-bg); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .qd-goal .big { font-size: 2.6rem; font-weight: 800; color: var(--qd-accent); line-height: 1; }
+    .qd-goal .big small { font-size: 1.1rem; font-weight: 500; color: var(--qd-muted); }
+    .qd-goal .lbl { color: var(--qd-muted); margin: .5rem 0 .4rem; }
+    .qd-goal .pts { color: #f6ad55; font-weight: 600; display: flex; align-items: center; gap: .4rem; }
+    .qd-goal .pts i { color: #f6ad55; }
+    .qd-ring { position: relative; width: 84px; height: 84px; flex-shrink: 0; }
+    .qd-ring svg { transform: rotate(-90deg); }
+    .qd-ring .bg { stroke: var(--qd-border); }
+    .qd-ring .fg { stroke: var(--qd-accent); transition: stroke-dashoffset .6s; }
+    .qd-ring i { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; color: var(--qd-accent); }
+
+    /* Streak card */
+    .qd-streak { background: var(--qd-streak-bg); }
+    .qd-streak-top { display: flex; justify-content: space-between; align-items: center; }
+    .qd-streak .big { font-size: 2.4rem; font-weight: 800; color: #ed8936; line-height: 1; }
+    .qd-streak .lbl { color: var(--qd-muted); margin-top: .4rem; }
+    .qd-streak .fire { font-size: 2.6rem; }
+    .qd-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: .4rem; margin-top: 1.1rem; }
+    .qd-day { border: 1px solid var(--qd-border); border-radius: 999px; padding: .55rem 0 .5rem; text-align: center; background: rgba(127,127,127,.06); }
+    .qd-day .d { font-size: .8rem; font-weight: 600; }
+    .qd-day .n { font-size: .72rem; color: var(--qd-muted); margin: .1rem 0 .35rem; }
+    .qd-day .dot { width: 18px; height: 18px; border-radius: 50%; margin: 0 auto; background: var(--qd-border); display: flex; align-items: center; justify-content: center; font-size: .6rem; color: #fff; }
+    .qd-day.met .dot { background: #38a169; }
+    .qd-day.part .dot { background: #f6ad55; }
+    .qd-day.today { border-color: #ed8936; }
+
+    /* Calendar */
+    .qd-cal-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .8rem; }
+    .qd-cal-head .t { font-weight: 600; display: flex; align-items: center; gap: .35rem; flex-wrap: wrap; }
+    .qd-select { background: transparent; color: var(--qd-accent); border: none; font-weight: 700; font-size: 1rem; cursor: pointer; padding: .1rem .2rem; }
+    .qd-select option { color: #2d3748; }
+    .qd-marks-btn { display: flex; align-items: center; gap: .35rem; border: 1.5px solid var(--qd-border); background: transparent; color: var(--qd-text); padding: .35rem .65rem; border-radius: 10px; font-weight: 800; font-size: .82rem; cursor: pointer; }
+    .qd-marks-btn i { color: var(--qd-accent); }
+    .qd-marks-btn.on { background: var(--qd-accent); color: #fff; border-color: var(--qd-accent); }
+    .qd-marks-btn.on i { color: #fff; }
+    .qd-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: .35rem; }
+    .qd-cal-grid .wd { text-align: center; font-size: .78rem; color: var(--qd-muted); padding-bottom: .25rem; }
+    .qd-cell { aspect-ratio: 1.6 / 1; border-radius: 8px; background: var(--qd-cell); border: 1px solid var(--qd-cell-border); display: flex; align-items: center; justify-content: center; font-size: .78rem; font-weight: 600; color: var(--qd-muted); cursor: pointer; }
+    .qd-cell.empty { visibility: hidden; }
+    .qd-cell.future { opacity: .45; cursor: default; }
+    .qd-cell.today { outline: 2px solid var(--qd-accent); outline-offset: 1px; }
+    .qd-cell.l1 { background: var(--qd-h1); }
+    .qd-cell.l2 { background: var(--qd-h2); }
+    .qd-cell.l3 { background: var(--qd-h3); color: #1a202c; }
+    .qd-cell.l4 { background: var(--qd-h4); color: #1a202c; }
+    .qd-cell.l5 { background: var(--qd-h5); color: #1a202c; }
+    .qd-legend { display: flex; align-items: center; gap: .35rem; margin-top: 1rem; color: var(--qd-muted); font-size: .85rem; }
+    .qd-legend i { width: 22px; height: 22px; border-radius: 6px; display: inline-block; border: 1px solid var(--qd-cell-border); }
+    .qd-cal-detail { margin-top: .75rem; font-size: .85rem; color: var(--qd-muted); min-height: 1.1rem; }
+    .qd-toggle-row { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--qd-border); }
+    .qd-toggle-row span { display: flex; align-items: center; gap: .6rem; }
+    .qd-switch { position: relative; width: 48px; height: 26px; }
+    .qd-switch input { opacity: 0; width: 0; height: 0; }
+    .qd-switch .sl { position: absolute; inset: 0; background: var(--qd-border); border-radius: 999px; cursor: pointer; transition: .2s; }
+    .qd-switch .sl::before { content: ''; position: absolute; width: 20px; height: 20px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; }
+    .qd-switch input:checked + .sl { background: var(--qd-accent); }
+    .qd-switch input:checked + .sl::before { transform: translateX(22px); }
+
+    /* History */
+    .qd-hist-head { display: flex; justify-content: space-between; align-items: center; margin: 1.4rem 0 .8rem; gap: .5rem; }
+    .qd-hist-head h2 { font-size: 1.25rem; margin: 0; color: var(--qd-text); }
+    .qd-tabs { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--qd-card); border: 1px solid var(--qd-border); border-radius: 999px; padding: .3rem; margin-bottom: 1rem; }
+    .qd-tabs button { border: 2px solid transparent; background: none; color: var(--qd-text); padding: .55rem .3rem; border-radius: 999px; font-weight: 600; font-size: .88rem; cursor: pointer; }
+    .qd-tabs button.on { border-color: var(--qd-accent); color: var(--qd-accent); }
+    .qd-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+    .qd-stat { border-radius: 16px; padding: 1rem .5rem; text-align: center; border: 1px solid var(--qd-border); }
+    .qd-stat b { display: block; font-size: 1.5rem; font-weight: 800; }
+    .qd-stat span { font-size: .8rem; color: var(--qd-muted); }
+    .qd-stat i { font-size: 1.6rem; margin-top: .6rem; opacity: .85; }
+    .qd-stat.s1 { background: rgba(49,130,206,.10); }
+    .qd-stat.s1 b, .qd-stat.s1 i { color: #63b3ed; }
+    .qd-stat.s2 { background: rgba(72,187,120,.10); }
+    .qd-stat.s2 b, .qd-stat.s2 i { color: #48bb78; }
+    .qd-stat.s3 { background: rgba(237,100,166,.10); }
+    .qd-stat.s3 b, .qd-stat.s3 i { color: #ed64a6; }
+    .qd-stat.s4 { background: rgba(56,161,105,.10); }
+    .qd-stat.s4 b { color: #38a169; }
+    .qd-stat.s5 { background: rgba(229,62,62,.10); }
+    .qd-stat.s5 b { color: #e53e3e; }
+    .qd-stat.s6 { background: rgba(246,173,85,.12); }
+    .qd-stat.s6 b { color: #f6ad55; }
+    .qd-stats + .qd-stats { margin-top: .6rem; }
+
+    /* Sign-in / loading */
+    .qd-gate { text-align: center; padding: 2.2rem 1.2rem; }
+    .qd-gate i.big { font-size: 2.6rem; color: var(--qd-accent); margin-bottom: .8rem; }
+    .qd-gate p { color: var(--qd-muted); margin: .4rem 0 1.2rem; }
+    .qd-btn { background: #2c5282; color: #fff; border: none; padding: .8rem 1.6rem; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: .95rem; }
+
+    /* Edit goal modal */
+    .qd-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 10050; display: none; align-items: center; justify-content: center; padding: 1rem; }
+    .qd-overlay.on { display: flex; }
+    .qd-modal { background: var(--qd-card); color: var(--qd-text); border-radius: 16px; padding: 1.25rem; width: 100%; max-width: 380px; }
+    .qd-modal h3 { margin: 0 0 .9rem; }
+    .qd-presets { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .8rem; }
+    .qd-presets button { border: 1.5px solid var(--qd-border); background: var(--qd-card2); color: var(--qd-text); padding: .45rem .8rem; border-radius: 10px; cursor: pointer; font-weight: 600; }
+    .qd-presets button.on { border-color: var(--qd-accent); color: var(--qd-accent); }
+    .qd-modal input { width: 100%; padding: .7rem .8rem; border-radius: 10px; border: 1.5px solid var(--qd-border); background: var(--qd-card2); color: var(--qd-text); font-size: 1rem; box-sizing: border-box; }
+    .qd-modal .acts { display: flex; gap: .6rem; margin-top: 1rem; }
+    .qd-modal .acts button { flex: 1; }
+    .qd-modal .cancel { background: var(--qd-card2); color: var(--qd-text); border: 1px solid var(--qd-border); }
+    .qd-msg { font-size: .85rem; margin-top: .6rem; min-height: 1rem; }
+    @media (max-width: 420px) {
+      .qd-goal .big { font-size: 2.2rem; }
+      .qd-tabs button { font-size: .78rem; }
+      .qd-stat b { font-size: 1.2rem; }
+      .qd-day .d { font-size: .7rem; }
+    }
+  </style>
+  <script src="/ads-loader.js" defer></script>
+</head>
+<body>
+  <script>
+    if (!accessControl.initProtectedPage()) {
+      throw new Error('Access denied - redirecting to index.html');
+    }
+  </script>
+
+  <header>
+    <div class="header-content">
+      <button onclick="history.back()" class="back-button"><i class="fas fa-arrow-left"></i></button>
+      <h1 id="pageTitle">Your Daily Goal</h1>
+      <button class="qd-edit-btn" id="editGoalBtn" onclick="openGoalModal()" style="display:none;" data-testid="edit-daily-goal-btn">Edit Daily Goal</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="qd-wrap">
+
+      <!-- Loading -->
+      <div class="qd-card qd-gate" id="qdLoading">
+        <i class="fas fa-spinner fa-spin big"></i>
+        <p>Loading your progress…</p>
+      </div>
+
+      <!-- Sign-in required -->
+      <div class="qd-card qd-gate" id="qdSignIn" style="display:none;" data-testid="dashboard-signin">
+        <i class="fas fa-user-lock big"></i>
+        <h3>Your session has expired</h3>
+        <p>Please sign in again on the main login page — your dashboard will open with the same account.</p>
+        <button class="qd-btn" onclick="window.location.href='../auth.html'" data-testid="dashboard-signin-btn"><i class="fas fa-sign-in-alt"></i> Sign in</button>
+      </div>
+
+      <!-- Error -->
+      <div class="qd-card qd-gate" id="qdError" style="display:none;">
+        <i class="fas fa-exclamation-triangle big" style="color:#e53e3e"></i>
+        <h3>Could not load your dashboard</h3>
+        <p id="qdErrorMsg">Please check your internet and try again.</p>
+        <button class="qd-btn" onclick="location.reload()">Retry</button>
+      </div>
+
+      <div id="qdMain" style="display:none;">
+        <div id="signedInAs" style="font-size:.8rem;color:var(--qd-muted);margin:0 0 .6rem;text-align:right;" data-testid="dashboard-signed-in-as"></div>
+
+        <!-- Daily goal -->
+        <div class="qd-card qd-goal" data-testid="daily-goal-card">
+          <div>
+            <div class="big"><span id="todaySolved">0</span> <small>/<span id="goalValue">30</span></small></div>
+            <div class="lbl">Qs Solved Today</div>
+            <div class="pts">Points Earned Today: <span id="todayPoints" data-testid="today-points">0</span> <i class="fas fa-coins"></i></div>
+          </div>
+          <div class="qd-ring">
+            <svg width="84" height="84" viewBox="0 0 84 84">
+              <circle class="bg" cx="42" cy="42" r="36" fill="none" stroke-width="7"></circle>
+              <circle class="fg" id="goalRing" cx="42" cy="42" r="36" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="226.2" stroke-dashoffset="226.2"></circle>
+            </svg>
+            <i class="fas fa-running" id="goalRingIcon"></i>
+          </div>
+        </div>
+
+        <!-- Streak -->
+        <div class="qd-card qd-streak" data-testid="streak-card">
+          <div class="qd-streak-top">
+            <div>
+              <div class="big"><span id="streakDays">0</span> Day<span id="streakPlural"></span></div>
+              <div class="lbl">Daily Goal Streak <small id="bestStreak" style="opacity:.75"></small></div>
+            </div>
+            <div class="fire">🔥</div>
+          </div>
+          <div class="qd-week" id="weekRow"></div>
+        </div>
+
+        <!-- Calendar heatmap -->
+        <div class="qd-card" data-testid="calendar-card">
+          <div class="qd-cal-head">
+            <div class="t">Qs Solved in <select class="qd-select" id="monthSelect" onchange="renderCalendar()" data-testid="calendar-month-select"></select> </div>
+            <button class="qd-marks-btn" id="marksBtn" onclick="toggleMarks()" data-testid="calendar-marks-toggle"><i class="fas fa-bookmark"></i> MARKS</button>
+          </div>
+          <div class="qd-cal-grid" id="calGrid"></div>
+          <div class="qd-legend">Less <i style="background:var(--qd-cell)"></i><i style="background:var(--qd-h1)"></i><i style="background:var(--qd-h2)"></i> <i style="background:var(--qd-h3)"></i><i style="background:var(--qd-h4)"></i><i style="background:var(--qd-h5)"></i> More </div>
+          <div class="qd-cal-detail" id="calDetail">Tap a day to see details.</div>
+          <div class="qd-toggle-row">
+            <span><i class="far fa-calendar-alt" style="font-size:1.3rem"></i> Show Dates</span>
+            <label class="qd-switch"><input type="checkbox" id="showDates" onchange="renderCalendar()" data-testid="calendar-show-dates"><span class="sl"></span></label>
+          </div>
+        </div>
+
+        <!-- History -->
+        <div class="qd-hist-head">
+          <h2>History of Qs Solved</h2>
+          <select class="qd-select" id="platformSelect" onchange="loadHistory()" data-testid="history-platform-select">
+            <option value="">All Q Banks</option>
+          </select>
+        </div>
+        <div class="qd-tabs" id="histTabs">
+          <button class="on" data-r="week" onclick="setRange('week')" data-testid="history-tab-week">This Week</button>
+          <button data-r="month" onclick="setRange('month')" data-testid="history-tab-month">This Month</button>
+          <button data-r="3m" onclick="setRange('3m')" data-testid="history-tab-3m">Last 3 Months</button>
+        </div>
+        <div class="qd-stats">
+          <div class="qd-stat s1"><b id="hSolved" data-testid="history-solved">0</b><span>Qs Solved</span><br><i class="far fa-question-circle"></i></div>
+          <div class="qd-stat s2"><b id="hTime">0.0 s</b><span>Time Per Qs</span><br><i class="far fa-clock"></i></div>
+          <div class="qd-stat s3"><b id="hAcc">0.0%</b><span>Accuracy</span><br><i class="fas fa-tachometer-alt"></i></div>
+        </div>
+        <div class="qd-stats">
+          <div class="qd-stat s4"><b id="hCorrect">0</b><span>Correct</span></div>
+          <div class="qd-stat s5"><b id="hWrong">0</b><span>Incorrect</span></div>
+          <div class="qd-stat s6"><b id="hMarks">0</b><span>Test Marks</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Edit daily goal -->
+    <div class="qd-overlay" id="goalOverlay" onclick="if(event.target===this)closeGoalModal()">
+      <div class="qd-modal">
+        <h3><i class="fas fa-bullseye" style="color:var(--qd-accent)"></i> Edit Daily Goal</h3>
+        <div class="qd-presets" id="goalPresets"></div>
+        <input type="number" id="goalInput" min="1" max="1000" placeholder="Questions per day" data-testid="daily-goal-input">
+        <div class="qd-msg" id="goalMsg"></div>
+        <div class="acts">
+          <button class="qd-btn cancel" onclick="closeGoalModal()">Cancel</button>
+          <button class="qd-btn" id="goalSaveBtn" onclick="saveGoal()" data-testid="daily-goal-save">Save</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const TZ = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'Asia/Kolkata';
+    const WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+    let sb = null, user = null;
+    let goal = 30;
+    let byDay = {};       // 'YYYY-MM-DD' -> { solved, correct, time_sec, marks }
+    let showMarks = false;
+    let histRange = 'week';
+
+    const pad = (n) => String(n).padStart(2, '0');
+    const keyOf = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+    const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+    const mondayOf = (d) => addDays(d, -((d.getDay() + 6) % 7));
+    const dayData = (k) => byDay[k] || { solved: 0, correct: 0, time_sec: 0, marks: 0 };
+
+    function show(id) {
+      ['qdLoading', 'qdSignIn', 'qdError', 'qdMain'].forEach(x => {
+        document.getElementById(x).style.display = x === id ? '' : 'none';
+      });
+    }
+
+    // Uses the SAME login session saved by auth.html (same Supabase project,
+    // same browser storage) — no second login is needed.
+    async function getSessionUser() {
+      try {
+        const { data } = await sb.auth.getSession();
+        if (data && data.session && data.session.user) return data.session.user;
+      } catch (e) {}
+      // Session may still be restoring / refreshing — wait briefly for it
+      return await new Promise((resolve) => {
+        let sub = null;
+        const timer = setTimeout(() => {
+          if (sub) sub.unsubscribe();
+          resolve(null);
+        }, 3000);
+        const res = sb.auth.onAuthStateChange((_event, session) => {
+          if (session && session.user) {
+            clearTimeout(timer);
+            if (sub) sub.unsubscribe();
+            resolve(session.user);
+          }
+        });
+        sub = res && res.data ? res.data.subscription : null;
+      });
+    }
+
+    async function init() {
+      try {
+        sb = window._supabase || supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+        window._supabase = sb;
+        user = await getSessionUser();
+      } catch (e) { user = null; }
+
+      if (!user) { show('qdSignIn'); return; }
+      document.getElementById('editGoalBtn').style.display = '';
+      if (user.email) document.getElementById('signedInAs').textContent = 'Signed in as ' + user.email;
+
+      try {
+        // Daily goal
+        const { data: prof } = await sb.from('profiles').select('qbank_daily_goal').eq('id', user.id).maybeSingle();
+        if (prof && prof.qbank_daily_goal) goal = prof.qbank_daily_goal;
+
+        // Last 12 months of daily totals (1 row per day)
+        const from = keyOf(addDays(today(), -370));
+        const { data: rows, error } = await sb.rpc('qbank_daily_stats', { p_from: from, p_tz: TZ, p_platform: null });
+        if (error) throw error;
+
+        byDay = {};
+        (rows || []).forEach(r => {
+          byDay[r.day] = { solved: r.solved, correct: r.correct, time_sec: Number(r.time_sec) || 0, marks: r.marks };
+        });
+
+        buildMonthSelect();
+        renderAll();
+        show('qdMain');
+        loadPlatforms();
+        loadHistory();
+      } catch (e) {
+        document.getElementById('qdErrorMsg').textContent =
+          /qbank_daily_stats|qbank_daily_goal|does not exist|schema cache/i.test(e.message || '')
+            ? 'Dashboard database is not set up yet (run qbank_dashboard.sql in Supabase).'
+            : 'Please check your internet and try again.';
+        show('qdError');
+      }
+    }
+
+    function renderAll() { renderGoal(); renderStreak(); renderCalendar(); }
+
+    // ── Daily goal card ──
+    function renderGoal() {
+      const t = dayData(keyOf(today()));
+      document.getElementById('todaySolved').textContent = t.solved;
+      document.getElementById('goalValue').textContent = goal;
+      document.getElementById('todayPoints').textContent = t.marks;
+      const pct = Math.min(1, t.solved / goal);
+      document.getElementById('goalRing').style.strokeDashoffset = (226.2 * (1 - pct)).toFixed(1);
+      document.getElementById('goalRingIcon').className = pct >= 1 ? 'fas fa-trophy' : 'fas fa-running';
+    }
+
+    // ── Streak + this week ──
+    function renderStreak() {
+      const t = today();
+      let d = dayData(keyOf(t)).solved >= goal ? t : addDays(t, -1);
+      let streak = 0;
+      while (dayData(keyOf(d)).solved >= goal && streak < 400) { streak++; d = addDays(d, -1); }
+
+      // best streak in loaded data
+      let best = 0, run = 0;
+      for (let x = addDays(t, -370); x <= t; x = addDays(x, 1)) {
+        if (dayData(keyOf(x)).solved >= goal) { run++; best = Math.max(best, run); }
+        else run = 0;
+      }
+
+      document.getElementById('streakDays').textContent = streak;
+      document.getElementById('streakPlural').textContent = streak === 1 ? '' : 's';
+      document.getElementById('bestStreak').textContent = best > 0 ? `· Best ${best}` : '';
+
+      const mon = mondayOf(t);
+      document.getElementById('weekRow').innerHTML = WD.map((w, i) => {
+        const day = addDays(mon, i);
+        const dd = dayData(keyOf(day));
+        const future = day > t;
+        const cls = dd.solved >= goal ? 'met' : (dd.solved > 0 ? 'part' : '');
+        return `<div class="qd-day ${cls} ${day.getTime() === t.getTime() ? 'today' : ''}" title="${day.getDate()} ${MONTHS[day.getMonth()]}: ${dd.solved} Qs">
+          <div class="d">${w}</div><div class="n">${future || !dd.solved ? '--' : dd.solved}</div>
+          <div class="dot">${dd.solved >= goal ? '<i class="fas fa-check"></i>' : ''}</div></div>`;
+      }).join('');
+    }
+
+    // ── Calendar heatmap (current + previous 2 months) ──
+    function buildMonthSelect() {
+      const sel = document.getElementById('monthSelect');
+      const t = today();
+      let html = '';
+      for (let i = 0; i < 3; i++) {
+        const m = new Date(t.getFullYear(), t.getMonth() - i, 1);
+        html += `<option value="${m.getFullYear()}-${m.getMonth()}">${MONTHS[m.getMonth()]}'${String(m.getFullYear()).slice(2)}</option>`;
+      }
+      sel.innerHTML = html;
+    }
+
+    function levelOf(dd) {
+      if (!dd.solved) return 0;
+      const ratio = showMarks ? (dd.marks / (goal * 4)) : (dd.solved / goal);
+      if (ratio >= 1) return 5;
+      if (ratio >= .75) return 4;
+      if (ratio >= .5) return 3;
+      if (ratio >= .25) return 2;
+      return 1;
+    }
+
+    function renderCalendar() {
+      const [y, m] = document.getElementById('monthSelect').value.split('-').map(Number);
+      const first = new Date(y, m, 1);
+      const daysIn = new Date(y, m + 1, 0).getDate();
+      const lead = (first.getDay() + 6) % 7;
+      const showDates = document.getElementById('showDates').checked;
+      const t = today();
+
+      let html = WD.map(w => `<div class="wd">${w}</div>`).join('');
+      for (let i = 0; i < lead; i++) html += '<div class="qd-cell empty"></div>';
+      for (let d = 1; d <= daysIn; d++) {
+        const day = new Date(y, m, d);
+        const k = keyOf(day);
+        const dd = dayData(k);
+        const future = day > t;
+        const lv = future ? 0 : levelOf(dd);
+        html += `<div class="qd-cell l${lv} ${future ? 'future' : ''} ${day.getTime() === t.getTime() ? 'today' : ''}" onclick="${future ? '' : `showDay('${k}')`}">${showDates ? d : ''}</div>`;
+      }
+      document.getElementById('calGrid').innerHTML = html;
+    }
+
+    function showDay(k) {
+      const dd = dayData(k);
+      const [y, m, d] = k.split('-').map(Number);
+      const acc = dd.solved ? Math.round(dd.correct / dd.solved * 100) : 0;
+      document.getElementById('calDetail').innerHTML =
+        `<b>${d} ${MONTHS[m - 1]} ${y}:</b> ${dd.solved} Qs solved · ${dd.correct} correct (${acc}%) · ${dd.marks} marks`;
+    }
+
+    function toggleMarks() {
+      showMarks = !showMarks;
+      document.getElementById('marksBtn').classList.toggle('on', showMarks);
+      renderCalendar();
+    }
+
+    // ── History (week / month / 3 months, per Q bank) ──
+    function rangeStart() {
+      const t = today();
+      if (histRange === 'week') return mondayOf(t);
+      if (histRange === 'month') return new Date(t.getFullYear(), t.getMonth(), 1);
+      return addDays(t, -89);
+    }
+
+    function setRange(r) {
+      histRange = r;
+      document.querySelectorAll('#histTabs button').forEach(b => b.classList.toggle('on', b.dataset.r === r));
+      loadHistory();
+    }
+
+    async function loadPlatforms() {
+      try {
+        const { data } = await sb.rpc('qbank_my_platforms', { p_from: keyOf(addDays(today(), -120)) });
+        const sel = document.getElementById('platformSelect');
+        (data || []).forEach(r => {
+          const o = document.createElement('option');
+          o.value = r.platform;
+          o.textContent = r.platform;
+          sel.appendChild(o);
+        });
+      } catch (e) {}
+    }
+
+    async function loadHistory() {
+      const platform = document.getElementById('platformSelect').value || null;
+      const from = rangeStart();
+      let rows = [];
+
+      if (!platform) {
+        rows = Object.keys(byDay).filter(k => k >= keyOf(from)).map(k => byDay[k]);
+      } else {
+        try {
+          const { data } = await sb.rpc('qbank_daily_stats', { p_from: keyOf(from), p_tz: TZ, p_platform: platform });
+          rows = (data || []).map(r => ({ solved: r.solved, correct: r.correct, time_sec: Number(r.time_sec) || 0, marks: r.marks }));
+        } catch (e) { rows = []; }
+      }
+
+      const tot = rows.reduce((a, r) => ({
+        solved: a.solved + r.solved,
+        correct: a.correct + r.correct,
+        time: a.time + r.time_sec,
+        marks: a.marks + r.marks
+      }), { solved: 0, correct: 0, time: 0, marks: 0 });
+
+      document.getElementById('hSolved').textContent = tot.solved;
+      document.getElementById('hTime').textContent = (tot.solved ? tot.time / tot.solved : 0).toFixed(1) + ' s';
+      document.getElementById('hAcc').textContent = (tot.solved ? tot.correct / tot.solved * 100 : 0).toFixed(1) + '%';
+      document.getElementById('hCorrect').textContent = tot.correct;
+      document.getElementById('hWrong').textContent = tot.solved - tot.correct;
+      document.getElementById('hMarks').textContent = tot.marks;
+    }
+
+    // ── Edit daily goal ──
+    function openGoalModal() {
+      document.getElementById('goalInput').value = goal;
+      document.getElementById('goalMsg').textContent = '';
+      document.getElementById('goalPresets').innerHTML = [10, 20, 30, 50, 75, 100, 150, 200].map(n =>
+        `<button class="${n === goal ? 'on' : ''}" onclick="document.getElementById('goalInput').value=${n};this.parentNode.querySelectorAll('button').forEach(b=>b.classList.remove('on'));this.classList.add('on')">${n}</button>`
+      ).join('');
+      document.getElementById('goalOverlay').classList.add('on');
+    }
+
+    function closeGoalModal() {
+      document.getElementById('goalOverlay').classList.remove('on');
+    }
+
+    async function saveGoal() {
+      const v = parseInt(document.getElementById('goalInput').value, 10);
+      const msg = document.getElementById('goalMsg');
+      if (!v || v < 1 || v > 1000) {
+        msg.style.color = '#e53e3e';
+        msg.textContent = 'Enter a number between 1 and 1000.';
+        return;
+      }
+      const btn = document.getElementById('goalSaveBtn');
+      btn.disabled = true;
+      msg.style.color = '';
+      msg.textContent = 'Saving…';
+
+      const { error } = await sb.from('profiles').update({ qbank_daily_goal: v }).eq('id', user.id);
+      btn.disabled = false;
+
+      if (error) {
+        msg.style.color = '#e53e3e';
+        msg.textContent = 'Could not save. Please try again.';
+        return;
+      }
+      goal = v;
+      closeGoalModal();
+      renderAll();
+    }
+
+    window.addEventListener('load', init);
+  </script>
+
+  <nav class="bottom-nav">
+    <a href="../appx.html"><i class="fas fa-lightbulb"></i><span>Home</span></a>
+    <a href="../00x12345.html"><i class="fas fa-play-circle"></i><span>Videos</span></a>
+    <a href="../searchx.html"><i class="fas fa-search"></i><span>Search</span></a>
+    <a href="../quizx/index.html" class="active"><i class="fas fa-question-circle"></i><span>Q Bank</span></a>
+  </nav>
+</body>
+</html>
