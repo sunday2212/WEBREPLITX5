@@ -4,25 +4,22 @@
 update_qbanks_r2.py - R2 Q-bank auto-updater
 =============================================
 
-Scans every Q-bank folder inside a Cloudflare R2 bucket and automatically updates:
+Scans every Q-bank folder inside a Cloudflare R2 bucket and updates:
   1. file-manifest.json      -> list of JSON files for every content folder
   2. website_metadata.json   -> folder tree + Questions / Articles / Items counts
 
-Reads R2 credentials from environment variables (or a .env file):
-  R2_ACCESS_KEY_ID
-  R2_SECRET_ACCESS_KEY
-  R2_ACCOUNT_ID
-  R2_BUCKET_NAME
+Also fixes metadata for folders that already exist in manifest (e.g. created by
+/hbatch) if their metadata node is missing or out of sync.
+
+Env vars (or .env next to script):
+  R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_ACCOUNT_ID, R2_BUCKET_NAME
 
 Usage (Termux):
-  cd ~/WEBREPLITX5/frontend/quizx/Brain
-  # create .env with the 4 R2_* vars (see below)
-  python update_qbanks_r2.py             # scan R2 + update manifest/metadata in R2
-  python update_qbanks_r2.py --dry-run   # only show what would change
-  python update_qbanks_r2.py --no-prune  # do not remove missing files
-  python update_qbanks_r2.py --local     # also save updated files locally (for git)
+  python update_qbanks_r2.py
+  python update_qbanks_r2.py --dry-run
+  python update_qbanks_r2.py --no-prune
   python update_qbanks_r2.py --local --backup
-  python update_qbanks_r2.py --workers 40   # more concurrent downloads
+  python update_qbanks_r2.py --workers 40
 """
 
 import argparse
@@ -109,7 +106,7 @@ def put_json(client, bucket, key, data):
 
 
 def scan_r2(client, bucket):
-    """Return {folder_path: [json filenames]} — only folders with at least one json."""
+    """Return {folder_path: [json filenames]} - folders with at least one json."""
     found = {}
     for key in list_all_keys(client, bucket):
         if "/" not in key:
@@ -134,7 +131,6 @@ def inspect_json_bytes(raw_bytes):
         raw = raw_bytes.decode("utf-8", errors="replace")
     except Exception:
         return "quiz", 0
-
     try:
         data = json.loads(raw)
     except ValueError:
@@ -164,7 +160,6 @@ def inspect_json_bytes(raw_bytes):
         _CONTENT_RE.search(raw[:3000]) and '"questions"' not in raw[:3000]
     ):
         return "article", 0
-
     return "quiz", len(_Q_MARKERS.findall(raw))
 
 
@@ -223,8 +218,11 @@ def find_node(root, key):
 
 
 def ensure_content_node(root, key, stats, log):
+    """Ensure chain exists and leaf is Content Folder with given stats. Returns True if changed."""
     parts = key.split("/")
     node = root
+    changed = False
+
     for i, part in enumerate(parts[:-1]):
         child = find_child(node, part)
         if child is None:
@@ -235,8 +233,10 @@ def ensure_content_node(root, key, stats, log):
             }
             node["children"].append(child)
             log.append("  + category " + "/".join(parts[: i + 1]))
+            changed = True
         elif child.get("type") == "Content Folder":
             child["type"] = "Category"
+            changed = True
         node = child
 
     leaf = find_child(node, parts[-1])
@@ -247,11 +247,18 @@ def ensure_content_node(root, key, stats, log):
         })
         log.append("  + folder %s (%d files, %d Q, %d articles)"
                    % (key, stats["items"], stats["questions"], stats["articles"]))
-    elif leaf.get("type") == "Content Folder":
+        return True
+
+    if leaf.get("type") != "Content Folder":
+        leaf["type"] = "Content Folder"
+        changed = True
+    if leaf.get("stats", {}) != stats:
         leaf["stats"] = stats
-    else:
-        log.append("  ! WARNING: '%s' has files AND sub-folders; its own files are only "
-                   "reachable through search." % key)
+        changed = True
+    if changed:
+        log.append("  ~ synced metadata %s (%d files, %d Q, %d articles)"
+                   % (key, stats["items"], stats["questions"], stats["articles"]))
+    return changed
 
 
 def remove_content_node(root, key):
@@ -304,9 +311,9 @@ def main():
     ap.add_argument("--no-prune", action="store_true",
                     help="keep manifest files/folders missing in R2")
     ap.add_argument("--local", action="store_true",
-                    help="also save updated JSON files into local folder (for git)")
+                    help="also save updated JSON files into local folder")
     ap.add_argument("--backup", action="store_true",
-                    help="with --local, keep .bak copies of old local files")
+                    help="with --local, keep .bak copies")
     ap.add_argument("--workers", type=int, default=20,
                     help="concurrent R2 downloads (default 20)")
     args = ap.parse_args()
@@ -315,12 +322,8 @@ def main():
     if missing:
         sys.exit(
             "ERROR: Missing env vars: " + ", ".join(missing) + "\n"
-            "Create .env in this folder with:\n"
-            "  R2_ACCESS_KEY_ID=...\n"
-            "  R2_SECRET_ACCESS_KEY=...\n"
-            "  R2_ACCOUNT_ID=...\n"
-            "  R2_BUCKET_NAME=brain-questions\n"
-            "or export them in your shell."
+            "Create .env in this folder with R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, "
+            "R2_ACCOUNT_ID, R2_BUCKET_NAME."
         )
 
     bucket = os.environ["R2_BUCKET_NAME"]
@@ -331,12 +334,12 @@ def main():
 
     manifest = get_json(client, bucket, MANIFEST_KEY, default=None)
     if manifest is None:
-        print("WARNING: file-manifest.json missing from R2 — starting fresh.")
+        print("WARNING: file-manifest.json missing from R2 - starting fresh.")
         manifest = {"version": "1.0", "folders": {}}
 
     metadata = get_json(client, bucket, METADATA_KEY, default=None)
     if metadata is None:
-        print("WARNING: website_metadata.json missing from R2 — starting fresh.")
+        print("WARNING: website_metadata.json missing from R2 - starting fresh.")
         metadata = {
             "name": "Root", "type": "Root",
             "stats": {"sub_folders": 0, "items": 0, "questions": 0, "articles": 0},
@@ -350,7 +353,9 @@ def main():
     log = []
     added_folders = changed_folders = removed_folders = 0
     added_files = removed_files = 0
-    to_refresh = []
+    metadata_synced = 0
+    manifest_changed = False
+    metadata_changed = False
 
     for key in sorted(disk, key=natural_key):
         disk_files = disk[key]
@@ -359,10 +364,13 @@ def main():
             files = sorted(disk_files, key=natural_key)
             ftype, stats = folder_stats(client, bucket, key, files, args.workers)
             folders[key] = {"type": ftype, "files": files}
-            ensure_content_node(metadata, key, stats, log)
+            log.append("  + new folder %s: %d files (type=%s)" % (key, len(files), ftype))
             added_folders += 1
             added_files += len(files)
-            log.append("  + folder %s: %d files (type=%s)" % (key, len(files), ftype))
+            manifest_changed = True
+            if ensure_content_node(metadata, key, stats, log):
+                metadata_changed = True
+                metadata_synced += 1
             continue
 
         entry = folders[key]
@@ -370,22 +378,40 @@ def main():
         disk_set, old_set = set(disk_files), set(old)
         new_files = sorted(disk_set - old_set, key=natural_key)
         gone = [f for f in old if f not in disk_set] if not args.no_prune else []
+        files_changed = bool(new_files or gone)
 
-        if not new_files and not gone:
-            continue
+        if files_changed:
+            entry["files"] = [f for f in old if f not in gone] + new_files
+            changed_folders += 1
+            added_files += len(new_files)
+            removed_files += len(gone)
+            log.append("  ~ updated %s (+%d / -%d files)" % (key, len(new_files), len(gone)))
+            for f in new_files[:5]:
+                log.append("      + " + f)
+            if len(new_files) > 5:
+                log.append("      + ... %d more" % (len(new_files) - 5))
+            for f in gone[:5]:
+                log.append("      - " + f)
+            manifest_changed = True
 
-        entry["files"] = [f for f in old if f not in gone] + new_files
-        changed_folders += 1
-        added_files += len(new_files)
-        removed_files += len(gone)
-        log.append("  ~ updated %s (+%d / -%d files)" % (key, len(new_files), len(gone)))
-        for f in new_files[:5]:
-            log.append("      + " + f)
-        if len(new_files) > 5:
-            log.append("      + ... %d more" % (len(new_files) - 5))
-        for f in gone[:5]:
-            log.append("      - " + f)
-        to_refresh.append(key)
+        # Sync metadata if missing / wrong type / items count mismatch
+        node = find_node(metadata, key)
+        node_items = None
+        if node is not None:
+            node_items = node.get("stats", {}).get("items")
+            node_type = node.get("type")
+        else:
+            node_type = None
+
+        if files_changed or node is None or node_type != "Content Folder" or node_items != len(disk_files):
+            ftype, stats = folder_stats(client, bucket, key,
+                                        sorted(disk_files, key=natural_key), args.workers)
+            if ensure_content_node(metadata, key, stats, log):
+                metadata_changed = True
+                metadata_synced += 1
+            if entry.get("type") != ftype:
+                entry["type"] = ftype
+                manifest_changed = True
 
     if not args.no_prune:
         for key in [k for k in folders if k not in disk]:
@@ -393,15 +419,10 @@ def main():
             removed_folders += 1
             remove_content_node(metadata, key)
             log.append("  - removed %s (folder no longer exists in R2)" % key)
+            manifest_changed = True
+            metadata_changed = True
 
     drop_empty_categories(metadata)
-
-    for key in to_refresh:
-        node = find_node(metadata, key)
-        if node is not None and node.get("type") == "Content Folder":
-            ftype, stats = folder_stats(client, bucket, key, folders[key]["files"], args.workers)
-            node["stats"] = stats
-            folders[key]["type"] = ftype
 
     before = json.dumps(metadata.get("stats", {}), sort_keys=True)
     recompute(metadata)
@@ -416,11 +437,12 @@ def main():
     print("  Removed folders :", removed_folders)
     print("  Files added     :", added_files)
     print("  Files removed   :", removed_files)
+    print("  Metadata synced :", metadata_synced)
     print("  TOTAL now       : %d platforms | %d items | %d questions | %d articles"
           % (s.get("sub_folders", 0), s.get("items", 0),
              s.get("questions", 0), s.get("articles", 0)))
 
-    if not (log or totals_changed):
+    if not (manifest_changed or metadata_changed or totals_changed or log):
         return
 
     if args.dry_run:
