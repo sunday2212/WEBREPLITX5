@@ -1,25 +1,48 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-update_qbanks_r2.py - R2 Q-bank auto-updater
-=============================================
+update_qbanks_r2.py - Brain Q-bank updater for files stored in Cloudflare R2
+============================================================================
 
-Scans every Q-bank folder inside a Cloudflare R2 bucket and updates:
-  1. file-manifest.json      -> list of JSON files for every content folder
-  2. website_metadata.json   -> folder tree + Questions / Articles / Items counts
+What it does
+------------
+1. Lists every JSON file in your R2 bucket (brain-questions).
+2. Compares it with the LOCAL file-manifest.json + website_metadata.json
+   (the copies in this folder - these are the ones the website really uses).
+3. Adds NEW folders / NEW files, downloads only the new files to count
+   their questions/articles, and recalculates every category total.
+4. Saves both files here (then you git commit + push -> website updated).
 
-Also fixes metadata for folders that already exist in manifest (e.g. created by
-/hbatch) if their metadata node is missing or out of sync.
+Safe by design
+--------------
+* Existing folders keep their position (old links / bookmarks keep working).
+  New folders are added at the END of their parent category.
+* Nothing is deleted unless you pass --prune.
+* --dry-run shows what would change without saving.
 
-Env vars (or .env next to script):
+Termux usage
+------------
+  cd ~/WEBREPLITX5/frontend/quizx/Brain
+  pip install boto3 python-dotenv
+  python update_qbanks_r2.py --dry-run          # preview
+  python update_qbanks_r2.py --backup           # save (keeps .bak copies)
+  cd ~/WEBREPLITX5 && git add frontend/quizx/Brain/file-manifest.json \
+      frontend/quizx/Brain/website_metadata.json && \
+      git commit -m "Update Q banks" && git push
+
+Options
+-------
+  --dry-run         only show changes
+  --backup          keep file-manifest.json.bak / website_metadata.json.bak
+  --prune           also REMOVE files/folders that are no longer in R2
+  --only PREFIX     only check folders starting with PREFIX (e.g. --only Marrow)
+  --upload-r2       also upload the two JSON files to the R2 bucket root
+  --prefix P        if your R2 keys start with a prefix (e.g. "quizx/Brain/")
+  --workers N       parallel downloads (default 8 - good for phones)
+  --verbose         print every file that is counted
+
+Env vars (in .env next to this script, NEVER commit it):
   R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_ACCOUNT_ID, R2_BUCKET_NAME
-
-Usage (Termux):
-  python update_qbanks_r2.py
-  python update_qbanks_r2.py --dry-run
-  python update_qbanks_r2.py --no-prune
-  python update_qbanks_r2.py --local --backup
-  python update_qbanks_r2.py --workers 40
 """
 
 import argparse
@@ -29,6 +52,7 @@ import os
 import re
 import shutil
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 try:
@@ -36,18 +60,21 @@ try:
     from botocore.config import Config
     from botocore.exceptions import ClientError
 except ImportError:
-    sys.exit("ERROR: boto3 not installed. Run: pip install boto3")
+    sys.exit("ERROR: boto3 not installed. Run: pip install boto3 python-dotenv")
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 try:
     from dotenv import load_dotenv
-    _here = os.path.dirname(os.path.abspath(__file__))
-    load_dotenv(os.path.join(_here, ".env"))
+    load_dotenv(os.path.join(BASE_DIR, ".env"))
     load_dotenv(os.path.join(os.getcwd(), ".env"))
 except ImportError:
     pass
 
-MANIFEST_KEY = "file-manifest.json"
-METADATA_KEY = "website_metadata.json"
+MANIFEST_NAME = "file-manifest.json"
+METADATA_NAME = "website_metadata.json"
+MANIFEST_FILE = os.path.join(BASE_DIR, MANIFEST_NAME)
+METADATA_FILE = os.path.join(BASE_DIR, METADATA_NAME)
 
 IGNORE_FILES = {
     "file-manifest.json",
@@ -59,148 +86,137 @@ IGNORE_FILES = {
 }
 
 
+def empty_stats():
+    return {"sub_folders": 0, "items": 0, "questions": 0, "articles": 0}
+
+
 def natural_key(text):
     return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", text)]
 
 
+# ── R2 ───────────────────────────────────────────────────────────────────────
 def r2_config_missing():
     need = ["R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_ACCOUNT_ID", "R2_BUCKET_NAME"]
-    return [k for k in need if not os.environ.get(k)]
+    return [k for k in need if not os.environ.get(k, "").strip()]
 
 
 def make_client():
     return boto3.client(
         "s3",
-        endpoint_url=f"https://{os.environ['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
-        aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],
-        aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
+        endpoint_url="https://%s.r2.cloudflarestorage.com" % os.environ["R2_ACCOUNT_ID"].strip(),
+        aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"].strip(),
+        aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"].strip(),
         region_name="auto",
-        config=Config(signature_version="s3v4", retries={"max_attempts": 5}),
+        config=Config(
+            signature_version="s3v4",
+            retries={"max_attempts": 5, "mode": "standard"},
+            connect_timeout=20,
+            read_timeout=120,
+            max_pool_connections=32,
+        ),
     )
 
 
-def list_all_keys(client, bucket):
+def list_all_keys(client, bucket, prefix=""):
     keys = []
-    paginator = client.get_paginator("list_objects_v2")
-    for page in paginator.paginate(Bucket=bucket):
+    kw = {"Bucket": bucket}
+    if prefix:
+        kw["Prefix"] = prefix
+    for page in client.get_paginator("list_objects_v2").paginate(**kw):
         for obj in page.get("Contents", []) or []:
             keys.append(obj["Key"])
     return keys
 
 
-def get_json(client, bucket, key, default=None):
-    try:
-        obj = client.get_object(Bucket=bucket, Key=key)
-        return json.loads(obj["Body"].read().decode("utf-8"))
-    except ClientError as e:
-        code = e.response.get("Error", {}).get("Code")
-        if code in ("NoSuchKey", "404", "NotFound"):
-            return default
-        raise
-
-
-def put_json(client, bucket, key, data):
-    body = json.dumps(data, indent=2, ensure_ascii=False).encode("utf-8")
-    client.put_object(Bucket=bucket, Key=key, Body=body,
-                      ContentType="application/json; charset=utf-8")
-
-
-def scan_r2(client, bucket):
-    """Return {folder_path: [json filenames]} - folders with at least one json."""
+def scan_r2(client, bucket, prefix=""):
+    """{ "Marrow/New Folder/Sub": ["a.json", ...] } - folder keys WITHOUT prefix."""
     found = {}
-    for key in list_all_keys(client, bucket):
-        if "/" not in key:
+    for key in list_all_keys(client, bucket, prefix):
+        rel = key[len(prefix):] if prefix and key.startswith(prefix) else key
+        if "/" not in rel or not rel.lower().endswith(".json"):
             continue
-        if not key.lower().endswith(".json"):
+        folder, name = rel.rsplit("/", 1)
+        if name in IGNORE_FILES or name.startswith(".") or not folder:
             continue
-        filename = key.rsplit("/", 1)[-1]
-        if filename in IGNORE_FILES or filename.startswith("."):
-            continue
-        folder = key.rsplit("/", 1)[0]
-        found.setdefault(folder, []).append(filename)
+        found.setdefault(folder, []).append(name)
     return found
 
 
+# ── JSON inspection (question / article counting) ────────────────────────────
 _ARTICLE_RE = re.compile(r'"type"\s*:\s*"article"', re.I)
 _CONTENT_RE = re.compile(r'"content"\s*:')
 _Q_MARKERS = re.compile(r'"(?:correct_answer|correct_choice_id|correct_option|answer)"\s*:')
 
 
 def inspect_json_bytes(raw_bytes):
-    try:
-        raw = raw_bytes.decode("utf-8", errors="replace")
-    except Exception:
-        return "quiz", 0
+    """Return ("quiz", n_questions) or ("article", 0)."""
+    raw = raw_bytes.decode("utf-8-sig", errors="replace")
     try:
         data = json.loads(raw)
     except ValueError:
         data = None
 
-    if data is not None:
-        if isinstance(data, list):
-            return "quiz", len(data)
-        if isinstance(data, dict):
-            qs = data.get("questions")
-            if isinstance(qs, list):
-                return "quiz", len(qs)
-            meta = data.get("meta") if isinstance(data.get("meta"), dict) else {}
-            if str(meta.get("type", data.get("type", ""))).lower() == "article" or "content" in data:
-                return "article", 0
-            for k in ("num_questions", "total_questions"):
-                if isinstance(data.get(k), int):
-                    return "quiz", data[k]
-            for v in data.values():
-                if isinstance(v, list) and v and isinstance(v[0], dict) and (
-                    "options" in v[0] or "choices" in v[0]
-                ):
-                    return "quiz", len(v)
+    if isinstance(data, list):
+        return "quiz", len(data)
+
+    if isinstance(data, dict):
+        qs = data.get("questions")
+        if isinstance(qs, list):
+            return "quiz", len(qs)
+        meta = data.get("meta") if isinstance(data.get("meta"), dict) else {}
+        if str(meta.get("type", data.get("type", ""))).lower() == "article" or "content" in data:
+            return "article", 0
+        for k in ("num_questions", "total_questions"):
+            if isinstance(data.get(k), int):
+                return "quiz", data[k]
+        for v in data.values():
+            if isinstance(v, list) and v and isinstance(v[0], dict) and (
+                "options" in v[0] or "choices" in v[0]
+            ):
+                return "quiz", len(v)
         return "quiz", 0
 
-    if _ARTICLE_RE.search(raw[:3000]) or (
-        _CONTENT_RE.search(raw[:3000]) and '"questions"' not in raw[:3000]
-    ):
+    # Broken / non-standard JSON -> best effort guess
+    head = raw[:3000]
+    if _ARTICLE_RE.search(head) or (_CONTENT_RE.search(head) and '"questions"' not in head):
         return "article", 0
     return "quiz", len(_Q_MARKERS.findall(raw))
 
 
-def inspect_r2_file(client, bucket, key):
-    try:
-        obj = client.get_object(Bucket=bucket, Key=key)
-        return key, inspect_json_bytes(obj["Body"].read())
-    except ClientError:
-        return key, ("quiz", 0)
+def count_files(client, bucket, prefix, folder, files, workers, verbose=False):
+    """Download the given files and return (questions, articles, failed_files)."""
+    q = a = 0
+    failed = []
+    if not files:
+        return q, a, failed
 
+    def one(name):
+        obj = client.get_object(Bucket=bucket, Key="%s%s/%s" % (prefix, folder, name))
+        return inspect_json_bytes(obj["Body"].read())
 
-def folder_stats(client, bucket, folder_key, files, workers=20):
-    results = {}
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        futures = [ex.submit(inspect_r2_file, client, bucket, f"{folder_key}/{f}") for f in files]
-        for fut in as_completed(futures):
+    done = 0
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        futs = {ex.submit(one, f): f for f in files}
+        for fut in as_completed(futs):
+            name = futs[fut]
+            done += 1
             try:
-                key, info = fut.result()
-                results[key] = info
-            except Exception:
-                pass
-
-    questions = articles = quiz_files = 0
-    for f in files:
-        kind, n = results.get(f"{folder_key}/{f}", ("quiz", 0))
-        if kind == "article":
-            articles += 1
-        else:
-            quiz_files += 1
-            questions += n
-
-    ftype = "article" if articles > quiz_files else "quiz"
-    return ftype, {
-        "sub_folders": 0,
-        "items": len(files),
-        "questions": questions,
-        "articles": articles,
-    }
+                kind, n = fut.result()
+                if kind == "article":
+                    a += 1
+                else:
+                    q += n
+                if verbose:
+                    print("    %s -> %s %s" % (name, kind, n if kind == "quiz" else ""), flush=True)
+            except Exception as e:
+                failed.append(name)
+                print("    ! could not read %s/%s (%s)" % (folder, name, e), flush=True)
+            if not verbose and len(files) >= 20 and (done % 20 == 0 or done == len(files)):
+                print("    counted %d/%d files" % (done, len(files)), flush=True)
+    return q, a, failed
 
 
-# ---- metadata tree helpers ----
+# ── metadata tree helpers ────────────────────────────────────────────────────
 def find_child(node, name):
     for c in node.setdefault("children", []):
         if c.get("name") == name:
@@ -217,48 +233,41 @@ def find_node(root, key):
     return node
 
 
-def ensure_content_node(root, key, stats, log):
-    """Ensure chain exists and leaf is Content Folder with given stats. Returns True if changed."""
+def ensure_content_node(root, key, log):
+    """Create missing categories + the content-folder node. Returns the node."""
     parts = key.split("/")
     node = root
-    changed = False
 
     for i, part in enumerate(parts[:-1]):
         child = find_child(node, part)
         if child is None:
-            child = {
-                "name": part, "type": "Category",
-                "stats": {"sub_folders": 0, "items": 0, "questions": 0, "articles": 0},
-                "children": [],
-            }
-            node["children"].append(child)
+            child = {"name": part, "type": "Category", "stats": empty_stats(), "children": []}
+            node["children"].append(child)  # appended at END -> old indices unchanged
             log.append("  + category " + "/".join(parts[: i + 1]))
-            changed = True
         elif child.get("type") == "Content Folder":
+            log.append(
+                "  ! WARNING: '%s' has JSON files AND sub-folders. It becomes a "
+                "category; its own JSON files will not be listed on the site. "
+                "Move them into a sub-folder." % "/".join(parts[: i + 1])
+            )
             child["type"] = "Category"
-            changed = True
         node = child
 
     leaf = find_child(node, parts[-1])
     if leaf is None:
-        node["children"].append({
-            "name": parts[-1], "type": "Content Folder",
-            "stats": stats, "children": [],
-        })
-        log.append("  + folder %s (%d files, %d Q, %d articles)"
-                   % (key, stats["items"], stats["questions"], stats["articles"]))
-        return True
-
-    if leaf.get("type") != "Content Folder":
+        leaf = {"name": parts[-1], "type": "Content Folder", "stats": empty_stats(), "children": []}
+        node["children"].append(leaf)
+    elif leaf.get("type") != "Content Folder":
+        if leaf.get("children"):
+            log.append(
+                "  ! WARNING: '%s' has JSON files AND sub-folders - its own JSON "
+                "files will not be listed on the site. Move them into a sub-folder." % key
+            )
+            return None
         leaf["type"] = "Content Folder"
-        changed = True
-    if leaf.get("stats", {}) != stats:
-        leaf["stats"] = stats
-        changed = True
-    if changed:
-        log.append("  ~ synced metadata %s (%d files, %d Q, %d articles)"
-                   % (key, stats["items"], stats["questions"], stats["articles"]))
-    return changed
+        leaf.setdefault("stats", empty_stats())
+        leaf.setdefault("children", [])
+    return leaf
 
 
 def remove_content_node(root, key):
@@ -274,18 +283,20 @@ def remove_content_node(root, key):
 
 
 def drop_empty_categories(node):
-    kids = node.get("children", [])
-    for c in kids:
+    for c in node.get("children", []):
         drop_empty_categories(c)
     node["children"] = [
-        c for c in kids if not (c.get("type") == "Category" and not c.get("children"))
+        c for c in node.get("children", [])
+        if not (c.get("type") == "Category" and not c.get("children"))
     ]
 
 
 def recompute(node):
+    """Recalculate every Category total from its children."""
     if node.get("type") == "Content Folder":
-        node.setdefault("stats", {"sub_folders": 0, "items": 0, "questions": 0, "articles": 0})
-        return node["stats"]
+        st = node.setdefault("stats", empty_stats())
+        st["sub_folders"] = 0
+        return st
 
     totals = {"items": 0, "questions": 0, "articles": 0}
     children = node.setdefault("children", [])
@@ -303,176 +314,248 @@ def recompute(node):
     return node["stats"]
 
 
-def main():
-    ap = argparse.ArgumentParser(
-        description="Update Brain file-manifest.json and website_metadata.json in R2"
+# ── local files ──────────────────────────────────────────────────────────────
+def load_local(path):
+    if not os.path.isfile(path):
+        return None
+    with open(path, "r", encoding="utf-8-sig") as f:
+        return json.load(f)
+
+
+def save_local(path, data, backup):
+    if backup and os.path.isfile(path):
+        shutil.copy2(path, path + ".bak")
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    os.replace(tmp, path)  # atomic: never leaves a half-written file
+
+
+def get_r2_json(client, bucket, key):
+    try:
+        obj = client.get_object(Bucket=bucket, Key=key)
+        return json.loads(obj["Body"].read().decode("utf-8-sig"))
+    except ClientError:
+        return None
+
+
+def put_r2_json(client, bucket, key, data):
+    body = json.dumps(data, indent=2, ensure_ascii=False).encode("utf-8")
+    client.put_object(
+        Bucket=bucket, Key=key, Body=body,
+        ContentType="application/json; charset=utf-8",
+        CacheControl="no-cache",
     )
-    ap.add_argument("--dry-run", action="store_true", help="show changes, do not save")
-    ap.add_argument("--no-prune", action="store_true",
-                    help="keep manifest files/folders missing in R2")
-    ap.add_argument("--local", action="store_true",
-                    help="also save updated JSON files into local folder")
-    ap.add_argument("--backup", action="store_true",
-                    help="with --local, keep .bak copies")
-    ap.add_argument("--workers", type=int, default=20,
-                    help="concurrent R2 downloads (default 20)")
+
+
+# ── main ─────────────────────────────────────────────────────────────────────
+def main():
+    ap = argparse.ArgumentParser(description="Update Brain file-manifest.json + website_metadata.json from R2")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--backup", action="store_true")
+    ap.add_argument("--prune", action="store_true", help="remove files/folders that are no longer in R2")
+    ap.add_argument("--only", default="", help="only check folders starting with this path (e.g. Marrow)")
+    ap.add_argument("--upload-r2", action="store_true", help="also upload the 2 JSON files to R2")
+    ap.add_argument("--prefix", default="", help="R2 key prefix, e.g. 'quizx/Brain/' (default: none)")
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
     missing = r2_config_missing()
     if missing:
         sys.exit(
-            "ERROR: Missing env vars: " + ", ".join(missing) + "\n"
-            "Create .env in this folder with R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, "
-            "R2_ACCOUNT_ID, R2_BUCKET_NAME."
+            "ERROR: Missing env vars: %s\nPut them in %s"
+            % (", ".join(missing), os.path.join(BASE_DIR, ".env"))
         )
 
-    bucket = os.environ["R2_BUCKET_NAME"]
-    print("R2 bucket    :", bucket)
-    print("Account ID   :", os.environ["R2_ACCOUNT_ID"])
+    prefix = args.prefix.strip().lstrip("/")
+    if prefix and not prefix.endswith("/"):
+        prefix += "/"
+    only = args.only.strip().strip("/")
 
+    t0 = time.time()
+    bucket = os.environ["R2_BUCKET_NAME"].strip()
     client = make_client()
 
-    manifest = get_json(client, bucket, MANIFEST_KEY, default=None)
+    print("R2 bucket :", bucket)
+    print("Local dir :", BASE_DIR)
+
+    # 1) Base = LOCAL files (these are deployed with the website). R2 copy only as fallback.
+    manifest = load_local(MANIFEST_FILE)
+    metadata = load_local(METADATA_FILE)
     if manifest is None:
-        print("WARNING: file-manifest.json missing from R2 - starting fresh.")
-        manifest = {"version": "1.0", "folders": {}}
-
-    metadata = get_json(client, bucket, METADATA_KEY, default=None)
+        print("! local %s not found - trying the copy in R2" % MANIFEST_NAME)
+        manifest = get_r2_json(client, bucket, prefix + MANIFEST_NAME)
     if metadata is None:
-        print("WARNING: website_metadata.json missing from R2 - starting fresh.")
-        metadata = {
-            "name": "Root", "type": "Root",
-            "stats": {"sub_folders": 0, "items": 0, "questions": 0, "articles": 0},
-            "children": [],
-        }
-
+        print("! local %s not found - trying the copy in R2" % METADATA_NAME)
+        metadata = get_r2_json(client, bucket, prefix + METADATA_NAME)
+    if manifest is None:
+        manifest = {"version": "1.0", "folders": {}}
+    if metadata is None:
+        metadata = {"name": "NEXTPULSE", "type": "Category", "stats": empty_stats(), "children": []}
     folders = manifest.setdefault("folders", {})
-    disk = scan_r2(client, bucket)
-    print("Scanning     : %d content folders found in R2\n" % len(disk))
+    print("Manifest  : %d folders already listed" % len(folders))
 
-    log = []
-    added_folders = changed_folders = removed_folders = 0
-    added_files = removed_files = 0
-    metadata_synced = 0
-    manifest_changed = False
-    metadata_changed = False
+    # 2) What is in R2 right now
+    print("Listing R2 ... (can take a minute)", flush=True)
+    try:
+        r2 = scan_r2(client, bucket, prefix)
+    except ClientError as e:
+        sys.exit("ERROR: could not list the bucket - check the keys / bucket name.\n%s" % e)
+    except Exception as e:
+        sys.exit("ERROR: could not reach R2 (internet / account id?).\n%s" % e)
 
-    for key in sorted(disk, key=natural_key):
-        disk_files = disk[key]
+    if only:
+        r2 = {k: v for k, v in r2.items() if k == only or k.startswith(only + "/")}
+
+    print(
+        "R2        : %d content folders, %d JSON files%s\n"
+        % (len(r2), sum(len(v) for v in r2.values()), (" (only '%s')" % only) if only else ""),
+        flush=True,
+    )
+    if not r2:
+        sys.exit(
+            "Nothing found in R2%s. Check the folder name / --prefix."
+            % ((" under '%s'" % only) if only else "")
+        )
+
+    log, warnings = [], []
+    new_folders = upd_folders = rem_folders = add_files = rem_files = 0
+    changed = False
+
+    keys = sorted(r2, key=natural_key)
+    for idx, key in enumerate(keys, 1):
+        r2_files = sorted(r2[key], key=natural_key)
+        r2_set = set(r2_files)
 
         if key not in folders:
-            files = sorted(disk_files, key=natural_key)
-            ftype, stats = folder_stats(client, bucket, key, files, args.workers)
-            folders[key] = {"type": ftype, "files": files}
-            log.append("  + new folder %s: %d files (type=%s)" % (key, len(files), ftype))
-            added_folders += 1
-            added_files += len(files)
-            manifest_changed = True
-            if ensure_content_node(metadata, key, stats, log):
-                metadata_changed = True
-                metadata_synced += 1
+            # ── brand-new folder ──
+            print("[%d/%d] NEW %s (%d files)" % (idx, len(keys), key, len(r2_files)), flush=True)
+            q, a, failed = count_files(client, bucket, prefix, key, r2_files, args.workers, args.verbose)
+            node = ensure_content_node(metadata, key, log)
+            if node is None:
+                warnings.extend(l for l in log if l.startswith("  !"))
+                continue
+            ftype = "article" if a > (len(r2_files) - a) else "quiz"
+            folders[key] = {"type": ftype, "files": r2_files}
+            node["stats"] = {"sub_folders": 0, "items": len(r2_files), "questions": q, "articles": a}
+            log.append(
+                "  + folder %s : %d files, %d questions, %d articles (type=%s)"
+                % (key, len(r2_files), q, a, ftype)
+            )
+            if failed:
+                warnings.append(
+                    "  ! %s: %d file(s) could not be read - counts may be low, run again"
+                    % (key, len(failed))
+                )
+            new_folders += 1
+            add_files += len(r2_files)
+            changed = True
             continue
 
+        # ── existing folder ──
         entry = folders[key]
         old = entry.get("files", [])
-        disk_set, old_set = set(disk_files), set(old)
-        new_files = sorted(disk_set - old_set, key=natural_key)
-        gone = [f for f in old if f not in disk_set] if not args.no_prune else []
-        files_changed = bool(new_files or gone)
-
-        if files_changed:
-            entry["files"] = [f for f in old if f not in gone] + new_files
-            changed_folders += 1
-            added_files += len(new_files)
-            removed_files += len(gone)
-            log.append("  ~ updated %s (+%d / -%d files)" % (key, len(new_files), len(gone)))
-            for f in new_files[:5]:
-                log.append("      + " + f)
-            if len(new_files) > 5:
-                log.append("      + ... %d more" % (len(new_files) - 5))
-            for f in gone[:5]:
-                log.append("      - " + f)
-            manifest_changed = True
-
-        # Sync metadata if missing / wrong type / items count mismatch
+        new_files = [f for f in r2_files if f not in set(old)]
+        gone = [f for f in old if f not in r2_set] if args.prune else []
         node = find_node(metadata, key)
-        node_items = None
-        if node is not None:
-            node_items = node.get("stats", {}).get("items")
-            node_type = node.get("type")
+
+        if not new_files and not gone:
+            if args.verbose:
+                print("[%d/%d] ok %s" % (idx, len(keys), key), flush=True)
+            continue  # unchanged -> never touch it
+
+        print("[%d/%d] UPD %s (+%d / -%d files)" % (idx, len(keys), key, len(new_files), len(gone)), flush=True)
+        entry["files"] = [f for f in old if f not in gone] + new_files
+        add_files += len(new_files)
+        rem_files += len(gone)
+        changed = True
+
+        if node is None or node.get("type") != "Content Folder":
+            warnings.append(
+                "  ! %s: file list updated, but its counts were not changed "
+                "(name differs in website_metadata.json)" % key
+            )
+            upd_folders += 1
+            continue
+
+        st = node.setdefault("stats", empty_stats())
+        if gone or not st.get("items"):
+            q, a, _ = count_files(client, bucket, prefix, key, entry["files"], args.workers, args.verbose)
+            st.update({"items": len(entry["files"]), "questions": q, "articles": a})
         else:
-            node_type = None
+            q, a, _ = count_files(client, bucket, prefix, key, new_files, args.workers, args.verbose)
+            st["items"] = len(entry["files"])
+            st["questions"] = int(st.get("questions", 0) or 0) + q
+            st["articles"] = int(st.get("articles", 0) or 0) + a
+        log.append("  ~ updated %s (+%d / -%d files, +%d questions)" % (key, len(new_files), len(gone), q))
+        upd_folders += 1
 
-        if files_changed or node is None or node_type != "Content Folder" or node_items != len(disk_files):
-            ftype, stats = folder_stats(client, bucket, key,
-                                        sorted(disk_files, key=natural_key), args.workers)
-            if ensure_content_node(metadata, key, stats, log):
-                metadata_changed = True
-                metadata_synced += 1
-            if entry.get("type") != ftype:
-                entry["type"] = ftype
-                manifest_changed = True
-
-    if not args.no_prune:
-        for key in [k for k in folders if k not in disk]:
-            del folders[key]
-            removed_folders += 1
-            remove_content_node(metadata, key)
-            log.append("  - removed %s (folder no longer exists in R2)" % key)
-            manifest_changed = True
-            metadata_changed = True
-
-    drop_empty_categories(metadata)
+    # Folders listed in the manifest but not in R2 (only check in scope)
+    scope = [k for k in folders if not only or k == only or k.startswith(only + "/")]
+    missing_in_r2 = [k for k in scope if k not in r2]
+    if missing_in_r2:
+        if args.prune:
+            for k in missing_in_r2:
+                del folders[k]
+                remove_content_node(metadata, k)
+                log.append("  - removed %s (not in R2)" % k)
+                rem_folders += 1
+            drop_empty_categories(metadata)
+            changed = True
+        else:
+            print("\nNote: %d folder(s) in the manifest are not in R2 (kept; use --prune to remove):"
+                  % len(missing_in_r2))
+            for k in missing_in_r2[:15]:
+                print("   ?", k)
+            if len(missing_in_r2) > 15:
+                print("   ... and %d more" % (len(missing_in_r2) - 15))
 
     before = json.dumps(metadata.get("stats", {}), sort_keys=True)
     recompute(metadata)
-    totals_changed = before != json.dumps(metadata.get("stats", {}), sort_keys=True)
+    if before != json.dumps(metadata.get("stats", {}), sort_keys=True):
+        changed = True
 
+    print("\nChanges")
     print("\n".join(log) if log else "  Nothing new - everything is already up to date.")
+    if warnings:
+        print("\n".join(sorted(set(warnings))))
 
     s = metadata["stats"]
     print("\nSummary")
-    print("  New folders     :", added_folders)
-    print("  Updated folders :", changed_folders)
-    print("  Removed folders :", removed_folders)
-    print("  Files added     :", added_files)
-    print("  Files removed   :", removed_files)
-    print("  Metadata synced :", metadata_synced)
-    print("  TOTAL now       : %d platforms | %d items | %d questions | %d articles"
-          % (s.get("sub_folders", 0), s.get("items", 0),
-             s.get("questions", 0), s.get("articles", 0)))
+    print("  New folders     :", new_folders)
+    print("  Updated folders :", upd_folders)
+    print("  Removed folders :", rem_folders)
+    print("  Files added     :", add_files)
+    print("  Files removed   :", rem_files)
+    print(
+        "  TOTAL now       : %s platforms | %s items | %s questions | %s articles"
+        % (s.get("sub_folders", 0), s.get("items", 0), s.get("questions", 0), s.get("articles", 0))
+    )
+    print("  Elapsed         : %.1fs" % (time.time() - t0))
 
-    if not (manifest_changed or metadata_changed or totals_changed or log):
+    if not changed:
         return
-
     if args.dry_run:
         print("\n[DRY RUN] Nothing saved. Run again without --dry-run to save.")
         return
 
     manifest["lastUpdated"] = datetime.date.today().isoformat()
+    save_local(MANIFEST_FILE, manifest, args.backup)
+    save_local(METADATA_FILE, metadata, args.backup)
+    print("\n✅ Saved:\n   %s\n   %s" % (MANIFEST_FILE, METADATA_FILE))
 
-    put_json(client, bucket, MANIFEST_KEY, manifest)
-    put_json(client, bucket, METADATA_KEY, metadata)
-    print("\n✅ Updated in R2:")
-    print(f"   {MANIFEST_KEY}")
-    print(f"   {METADATA_KEY}")
+    if args.upload_r2:
+        put_r2_json(client, bucket, prefix + MANIFEST_NAME, manifest)
+        put_r2_json(client, bucket, prefix + METADATA_NAME, metadata)
+        print("✅ Also uploaded both files to R2 (%s)" % bucket)
 
-    if args.local:
-        base = os.path.dirname(os.path.abspath(__file__))
-        mpath = os.path.join(base, MANIFEST_KEY)
-        mpath2 = os.path.join(base, METADATA_KEY)
-        if args.backup:
-            for p in (mpath, mpath2):
-                if os.path.isfile(p):
-                    shutil.copy2(p, p + ".bak")
-        with open(mpath, "w", encoding="utf-8") as f:
-            json.dump(manifest, f, indent=2, ensure_ascii=False); f.write("\n")
-        with open(mpath2, "w", encoding="utf-8") as f:
-            json.dump(metadata, f, indent=2, ensure_ascii=False); f.write("\n")
-        print(f"   Saved locally: {mpath}")
-        print(f"   Saved locally: {mpath2}")
-        print('   Next: git add -A && git commit -m "Update Q banks" && git push')
+    print("\nNext: git add + commit + push so the website shows the new folders.")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit("\nStopped - nothing was saved.")
