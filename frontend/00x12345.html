@@ -39,7 +39,15 @@
     }
   </style>
 
- <script src="/ads-loader.js" defer></script>
+  <!-- Google Ad Manager Auto ads -->
+  <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+    googletag.cmd.push(function() {
+      googletag.pubads().enableSingleRequest();
+      googletag.enableServices();
+    });
+  </script>
 </head>
 <body>
   <script>
