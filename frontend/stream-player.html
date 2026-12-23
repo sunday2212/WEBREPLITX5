@@ -17,6 +17,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="./supabase-config.js"></script>
   <script src="./last-watched.js"></script>
+  <script src="./np-ratings.js"></script>
     <style>
         * {
             margin: 0;
@@ -1969,6 +1970,16 @@
             // Stream Online is the default tab → kick off the 30s gate right away.
             // Telegram panel content loads lazily the first time its tab is tapped.
             switchPlayerTab('stream');
+            // ── Lecture rating popup (shown when req.html reports 90% / ended) ──
+            if (window.NPRatings) {
+                let _rateTitle = videoTitle;
+                try { _rateTitle = decodeURIComponent(videoTitle); } catch (_) {}
+                NPRatings.initPlayerRating({
+                    streamUrl: streamUrl,
+                    title: _rateTitle,
+                    isPdf: contentType === 'pdf'
+                });
+            }
         };
 
         // No additional initialization needed - callbacks are set via data attributes
