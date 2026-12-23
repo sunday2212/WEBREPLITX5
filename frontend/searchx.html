@@ -12,6 +12,9 @@
   <script src="./theme.js"></script>
   <script src="./access-control.js"></script>
   <script src="./block.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase-config.js"></script>
+  <script src="./np-ratings.js"></script>
 
 
  <script src="/ads-loader.js" defer></script>
@@ -270,6 +273,7 @@
     function createVideoCard(lecture) {
       const card = document.createElement('div');
       card.className = 'video-card';
+      const ratingKey = window.NPRatings ? NPRatings.lectureKey(lecture.streamingUrl) : '';
       card.dataset.testid = 'card-video-' + lecture.title.replace(/[^a-z0-9]/gi, '-').toLowerCase();
       
       card.innerHTML =
@@ -279,9 +283,11 @@
           '<div class="video-card-meta">' +
             '<span><i class="fas fa-book-medical"></i>' + lecture.subject + '</span>' +
             '<span><i class="fas fa-building"></i>' + lecture.platform + '</span>' +
+            (ratingKey ? '<span class="np-rating-inline" data-testid="search-card-rating" data-np-rating-key="' + ratingKey + '"></span>' : '') +
           '</div>' +
         '</div>';
       
+      if (window.NPRatings) NPRatings.paint(card);
       card.addEventListener('click', () => openVideo(lecture));
       
       return card;
@@ -491,7 +497,15 @@
         return { lecture, score };
       })
       .filter(item => item.score > 0)
-      .sort((a, b) => b.score - a.score)
+      .map(item => {
+        // Relevance band first (strong / partial / weak match), then Bayesian weighted rating
+        const key = window.NPRatings ? NPRatings.lectureKey(item.lecture.streamingUrl) : '';
+        item.band = item.score >= 800 ? 3 : (item.score >= 80 ? 2 : 1);
+        item.wr = key ? NPRatings.weightedRating(key) : 0;
+        item.votes = key ? NPRatings.ratingCount(key) : 0;
+        return item;
+      })
+      .sort((a, b) => (b.band - a.band) || (b.wr - a.wr) || (b.score - a.score) || (b.votes - a.votes))
       .map(item => item.lecture);
       
       displaySearchResults(results);
@@ -565,6 +579,15 @@
     // ── Call directly (no DOMContentLoaded wrapper) ──────────────────────
     // DOM is already ready because this script is at end of <body>
     loadLectureData();
+    // Ratings: load once, then re-rank any visible search and paint stars
+    if (window.NPRatings) {
+      NPRatings.injectStyles();
+      NPRatings.loadAllStats().then(() => {
+        NPRatings.paint();
+        const q = searchInput.value.trim();
+        if (q.length >= 2 && searchResultsSection.style.display === 'block') performSearch(q);
+      });
+    }
   </script>
 
   <nav class="bottom-nav">
