@@ -4,6 +4,25 @@
  * that redirects to the new stream-player.html with reCAPTCHA verification
  */
 
+// ── Lecture ratings + subject likes (loads np-ratings.js from the site root) ──
+var NP_UTILS_BASE = ((document.currentScript && document.currentScript.src) || '').replace(/[^/]*$/, '') || '/';
+function npRatingsReady(callback) {
+    if (window.NPRatings) {
+        try { callback(); } catch (e) { console.warn(e); }
+        return;
+    }
+    var queue = window.__npRatingsQueue = window.__npRatingsQueue || [];
+    queue.push(callback);
+    if (queue.length > 1) return;
+    var script = document.createElement('script');
+    script.src = NP_UTILS_BASE + 'np-ratings.js';
+    script.onload = function () {
+        var q = window.__npRatingsQueue || [];
+        window.__npRatingsQueue = [];
+        q.forEach(function (fn) { try { fn(); } catch (e) { console.warn(e); } });
+    };
+    document.head.appendChild(script);
+}
 // Function to extract platform path and subject from current page URL and context
 // Returns: { platformPath: 'dams/damsb2benglish', subject: 'anatomy' }
 // This allows handling nested subfolders like 1234xx/dams/damsb2benglish/anatomy.html
@@ -200,7 +219,12 @@ function replaceStreamDownloadButtons(container) {
         // Replace button container content
         buttonContainer.innerHTML = '';
         buttonContainer.appendChild(openBtn);
+
+        // Lecture ratings: remember which lecture this card is
+        card.setAttribute('data-np-stream-url', streamUrl);
     });
+
+    npRatingsReady(function () { NPRatings.decorateLectureCards(); });
 }
 
 // Helper function to extract URL from onclick attribute
@@ -372,6 +396,7 @@ function addOpenButtonStyles() {
     window.renderLectures = function (lectures) {
         orig.call(this, lectures);
         postProcessPdfCards(lectures);
+        npRatingsReady(function () { NPRatings.decorateLectureCards(lectures); });
     };
 })();
 
@@ -380,10 +405,12 @@ if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
         addOpenButtonStyles();
         replaceStreamDownloadButtons();
+        npRatingsReady(function () { NPRatings.initSubjectLikes(); });
     });
 } else {
     addOpenButtonStyles();
     replaceStreamDownloadButtons();
+    npRatingsReady(function () { NPRatings.initSubjectLikes(); });
 }
 
 // Export for manual use
