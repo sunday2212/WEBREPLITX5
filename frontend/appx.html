@@ -23,7 +23,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="./supabase-config.js"></script>
     <script src="./ai-key-manager.js"></script>
-    
+    <script src="./access-control.js"></script>
     <script src="./blockX.js"></script>
     <script src="./push-subscribe.js" defer></script>
 
@@ -1330,52 +1330,6 @@
             background: #38a169;
         }
 
-        /* ── Donation Section ── */
-        .donation-wrap {
-            padding: 1.2rem 1rem 0;
-        }
-        .donation-card {
-            background: linear-gradient(135deg, #fff5f7, #fef3f7);
-            border: 1.5px dashed #f6a5c0;
-            border-radius: 16px;
-            padding: 1.2rem 1rem;
-            text-align: center;
-            box-shadow: 0 4px 18px rgba(214, 69, 116, 0.1);
-        }
-        .donation-heading {
-            font-size: 1rem;
-            font-weight: 700;
-            color: #b83280;
-            margin-bottom: 0.4rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-        }
-        .donation-text {
-            font-size: 0.82rem;
-            color: #6b4a5a;
-            margin-bottom: 0.9rem;
-            line-height: 1.5;
-        }
-        .donation-card form {
-            display: flex;
-            justify-content: center;
-            margin: 0;
-        }
-        /* Dark Mode: Donation */
-        html:not([data-theme="light"]) .donation-card {
-            background: linear-gradient(135deg, #2d1a24, #2a1f28);
-            border-color: #7a3f5a;
-            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
-        }
-        html:not([data-theme="light"]) .donation-heading {
-            color: #f6a5c0;
-        }
-        html:not([data-theme="light"]) .donation-text {
-            color: #c9a5b8;
-        }
-
         /* ═══════════════════════════════════════════
            ── Daily MCQ Challenge (FIXED CSS) ──
            ═══════════════════════════════════════════ */
@@ -1705,18 +1659,6 @@
             <p class="vps-status" id="vpsStatus" role="status" aria-live="polite"></p>
         </div>
     </div>
-
-    <!-- ── Donation Section (Razorpay) ── -->
-    <div class="donation-wrap">
-        <div class="donation-card">
-            <h2 class="donation-heading"><i class="fas fa-heart"></i> Support NextPulse</h2>
-            <p class="donation-text">Love using NextPulse? You can support the project by making a small donation. Every contribution helps us keep the servers running and content free. 💖</p>
-            <form>
-                <script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_UFa5pSavTGP5Mg" async> </script>
-            </form>
-        </div>
-    </div>
-
     <!-- ── Continue Watching Section ── -->
     <div id="continue-watching-wrap" class="cw-wrap">
         <h2 class="cw-heading"><i class="fas fa-history"></i> Continue Watching</h2>
