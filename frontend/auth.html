@@ -133,12 +133,32 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
         }
 
-        /* ── HIDDEN: Facebook & Email (code kept, visually hidden) ── */
-        .btn-facebook,
-        .email-divider,
-        #toggle-email-btn,
-        .email-form-wrap {
+        /* ── HIDDEN: Facebook (code kept, visually hidden) ── */
+        .btn-facebook {
             display: none !important;
+        }
+
+        /* ── Email OTP ── */
+        .email-divider {
+            text-align: center;
+            color: #94a3b8;
+            font-size: .8rem;
+            margin: .4rem 0 1rem;
+        }
+        .btn-email {
+            background: #fff;
+            color: #334155;
+            border: 1.5px solid #e2e8f0;
+        }
+        .btn-email:hover {
+            background: #f8fafc;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+        }
+        .email-form-wrap {
+            display: none;
+        }
+        .email-form-wrap.open {
+            display: block;
         }
 
         .ms-logo {
@@ -388,16 +408,16 @@
                 Continue with Facebook
             </button>
 
-            <!-- ── HIDDEN: Email divider ── -->
+            <!-- ── Email divider ── -->
             <div class="email-divider">or</div>
 
-            <!-- ── HIDDEN: Email button ── -->
+            <!-- ── Email button ── -->
             <button class="social-btn btn-email" id="toggle-email-btn" onclick="toggleEmailForm()">
                 <i class="fas fa-envelope"></i>
                 Continue with Email
             </button>
 
-            <!-- ── HIDDEN: Email form ── -->
+            <!-- ── Email form ── -->
             <div class="email-form-wrap" id="email-form-wrap">
                 <form onsubmit="event.preventDefault(); sendOtp()">
                     <div class="field" style="margin-top:.6rem;">
@@ -558,7 +578,7 @@
         document.getElementById('view-' + name).classList.add('active');
     }
 
-    /* ── Toggle email form (kept for completeness, but button is hidden) ── */
+    /* ── Toggle email form ── */
     function toggleEmailForm() {
         _emailFormOpen = !_emailFormOpen;
         const wrap = document.getElementById('email-form-wrap');
@@ -628,23 +648,26 @@
     const _isCodeCallback = window.location.search.includes('code=');
     const _isOAuthCallback = _isHashCallback || _isCodeCallback;
 
-    _supabase.auth.onAuthStateChange(async (event, session) => {
-        // 🔒 BLOCK CHECK: if a user signs in and is blocked, kick out immediately
-        if (event === 'SIGNED_IN' && session?.user?.email) {
-            const email = session.user.email.toLowerCase();
-            if (BLOCKED_EMAILS.includes(email)) {
-                await blockUser(session.user);
-                return;
+    // setTimeout avoids a supabase-js deadlock when calling Supabase inside this listener
+    _supabase.auth.onAuthStateChange((event, session) => {
+        setTimeout(async () => {
+            // 🔒 BLOCK CHECK: if a user signs in and is blocked, kick out immediately
+            if (event === 'SIGNED_IN' && session?.user?.email) {
+                const email = session.user.email.toLowerCase();
+                if (BLOCKED_EMAILS.includes(email)) {
+                    await blockUser(session.user);
+                    return;
+                }
             }
-        }
 
-        if (event === 'INITIAL_SESSION') {
-            if (_isOAuthCallback && !session) return;
-            await handleSession(session);
-        } else if (event === 'SIGNED_IN') {
-            _sessionHandled = false;
-            await handleSession(session);
-        }
+            if (event === 'INITIAL_SESSION') {
+                if (_isOAuthCallback && !session) return;
+                await handleSession(session);
+            } else if (event === 'SIGNED_IN') {
+                _sessionHandled = false;
+                await handleSession(session);
+            }
+        }, 0);
     });
 
     if (_isCodeCallback) {
@@ -682,7 +705,7 @@
         if (error) alert(provider + ' sign-in failed: ' + error.message);
     }
 
-    /* ── Send OTP (kept for completeness) ── */
+    /* ── Send OTP ── */
     async function sendOtp() {
         const email = document.getElementById('user-email').value.trim();
         const status = document.getElementById('email-status');
@@ -788,7 +811,7 @@
         setTimeout(() => {
             btn.disabled = false;
             btn.textContent = 'Resend code';
-        }, 30000);
+        }, 60000);
     }
 
     /* ── Check if profile exists ── */
